@@ -1,0 +1,11 @@
+Liquipedia Rocket League team page images for dark backgrounds, 23 December 2026.
+The logos belong to their respective owners.
+
+eu-15.png   Detect Esports
+https://liquipedia.net/commons/images/thumb/3/30/Detect_Esports_2024_darkmode.png/600px-Detect_Esports_2024_darkmode.png
+na-06.png   Next2Nu Esports
+https://liquipedia.net/commons/images/thumb/8/87/Next2Nu_Esports_2026_full_darkmode.png/600px-Next2Nu_Esports_2026_full_darkmode.png
+mena-01.png   Team Vision (MENA)
+https://liquipedia.net/commons/images/thumb/e/eb/Team_Vision_2025_full_darkmode.png/600px-Team_Vision_2025_full_darkmode.png
+
+Pirate Token (eu-06) always uses the standard missing-logo graphic.

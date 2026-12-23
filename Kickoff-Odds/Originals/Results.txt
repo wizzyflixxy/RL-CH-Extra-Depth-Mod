@@ -1,0 +1,1596 @@
+mena-01	Team Vision	Existing image
+mena-02	5Head	Saved 1353x930 https://liquipedia.net/commons/images/7/7e/5Head_lightmode.png
+mena-03	Team X	Saved 886x963 https://liquipedia.net/commons/images/5/57/Team_X_RL_lightmode.png
+mena-04	b3den nsme	No matching full-size image
+mena-05	shmn8a mr7	No matching full-size image
+mena-06	Room Mate London	No matching full-size image
+mena-07	1v1	No matching full-size image
+mena-08	The white horse	No matching full-size image
+mena-09	ΞØN Esports	Saved 116x255 https://liquipedia.net/commons/images/1/14/EON_Esports_lightmode.png
+mena-10	Buried	No matching full-size image
+mena-11	yarb 100 8drat w algnh	No matching full-size image
+mena-12	Vorpal Sword	No matching full-size image
+mena-13	TheFirst	No matching full-size image
+mena-14	ASTRION ESPORT	No matching full-size image
+mena-15	We don't know	No matching full-size image
+mena-16	Nihil	No matching full-size image
+mena-17	MWF	No matching full-size image
+mena-18	Not bad	No matching full-size image
+mena-19	team ala7lam	No matching full-size image
+mena-20	Nashmi	No matching full-size image
+mena-21	Mdmryn	No matching full-size image
+mena-22	SQ	No matching full-size image
+mena-23	ELITE	No matching full-size image
+mena-24	Unreal	No matching full-size image
+mena-25	Shadow	No matching full-size image
+mena-26	ZZN	No matching full-size image
+mena-27	team alm9d3en	No matching full-size image
+mena-28	DAMS	No matching full-size image
+mena-29	Don't Underestimate	No matching full-size image
+mena-30	kakak	No matching full-size image
+mena-31	SXB	No matching full-size image
+mena-32	sit down	No matching full-size image
+mena-33	SDA	No matching full-size image
+mena-34	TLN	No matching full-size image
+mena-35	Team Neon	No matching full-size image
+mena-36	To Be Determined	No matching full-size image
+mena-37	No mercy!	No matching full-size image
+mena-38	MMA	No matching full-size image
+mena-39	Nov 5th	No matching full-size image
+mena-40	8maile	No matching full-size image
+mena-41	G3bog	No matching full-size image
+mena-42	asad	No matching full-size image
+mena-43	3mesh	No matching full-size image
+mena-44	Fast Esport	No matching full-size image
+mena-45	rj	No matching full-size image
+mena-46	just miss no fake	No matching full-size image
+mena-47	360	No matching full-size image
+mena-48	MFM	No matching full-size image
+mena-49	Twenty One After Dark	No matching full-size image
+mena-50	Whispers in the Dark	No matching full-size image
+mena-51	Team Void.	No matching full-size image
+mena-52	Halal ball	No matching full-size image
+mena-53	Three Bears	No matching full-size image
+mena-54	2 harissa 1 koshari	No matching full-size image
+mena-55	Jaz1	No matching full-size image
+mena-56	Team ITZ	No matching full-size image
+mena-57	Lex	No matching full-size image
+mena-58	67	No matching full-size image
+mena-59	Antbhlk	No matching full-size image
+mena-60	klna darwn	No matching full-size image
+mena-61	2MS	No matching full-size image
+mena-62	NYR	No matching full-size image
+eu-01	Geekay Esports	Saved 2250x1673 https://liquipedia.net/commons/images/e/e1/Geekay_Esports_2024_allmode.png
+eu-02	BIG	Existing image
+eu-03	Radosin Corp	No matching full-size image
+eu-04	Ikkaku	No matching full-size image
+eu-05	Rotation Station	Existing image
+eu-06	Pirate Token	Standard missing-logo graphic
+eu-07	WLT Gaming	Existing image
+eu-08	Hey, its me, its joshyv.	No matching full-size image
+eu-10	TheCollector	No matching full-size image
+eu-12	RMH EZ	No matching full-size image
+eu-09	CKA	No matching full-size image
+eu-11	Oxalys Bunch	Existing image
+eu-13	Frites Esports Club	Existing image
+eu-15	Detect Esports	Existing image
+eu-14	OGC FC	Existing image
+eu-16	joseadores	No matching full-size image
+eu-20	RRG	Saved 913x410 https://liquipedia.net/commons/images/c/cc/RRG_allmode.png
+eu-17	Seleçao	Existing image
+eu-18	Phoenix Esports	Existing image
+eu-21	No Balls Just Chase	Saved 480x480 https://images.start.gg/images/team/3212844/image-9be30401f93ac3018344f7f5144bd881-optimized.png
+eu-19	Kundalini	No matching full-size image
+eu-22	NOKAR Esport	Existing image
+eu-26	The Great Grizzlies	No matching full-size image
+eu-23	mommy asmr	No matching full-size image
+eu-28	PxR Team	Saved 428x209 https://liquipedia.net/commons/images/7/7b/PxR_Team_lightmode.png
+eu-24	SniR Esport	Saved 480x480 https://images.start.gg/images/team/3221412/image-02179c13df3663bb5465d15de9fef844-optimized.png
+eu-25	Reijin Corp	Saved 507x480 https://images.start.gg/images/team/3224912/image-8f577bd6e8f49c99047475e1bfdf61fc-optimized.png
+eu-27	Kaydop Corp	No matching full-size image
+eu-29	NVS EV8	Saved 1653x1096 https://liquipedia.net/commons/images/5/59/NVS_EV8_lightmode.png
+eu-31	NOVO Esports	Saved 480x586 https://images.start.gg/images/team/3224706/image-733e1eb32c1fba41b8fbda65615ae540-optimized.png
+eu-30	ola me llamo arturo y tu?	No matching full-size image
+eu-32	Aucune Chance Esports	Saved 508x317 https://images.start.gg/images/team/3223779/image-a06abbd02dfd8d129892b55cc03f7efc-optimized.jpg
+eu-33	ASV	Saved 480x480 https://images.start.gg/images/team/3197162/image-e523320b038bb2071dad467d1102e49f-optimized.png
+eu-47	hunter bob with 7mm rifle	No matching full-size image
+eu-38	TAS	No matching full-size image
+eu-35	goopdy goop goop goop	Saved 415x739 https://images.start.gg/images/team/3225175/image-cea1abbe1e4aef6d90b9c5a51b1ee5ce-optimized.jpg
+eu-36	pigeons	Saved 480x480 https://images.start.gg/images/team/2942297/image-762df86152e7cf6a10e789ba2433d3fa-optimized.png
+eu-39	erg of mnu?	No matching full-size image
+eu-40	Crunchyzz	Saved 480x480 https://images.start.gg/images/team/3223879/image-5ff356c95592305b0816322a3ee933bf-optimized.webp
+eu-43	Power Puff Girls	Saved 480x720 https://images.start.gg/images/team/3225028/image-bb61059017db786907078d436686b32b-optimized.jpg
+eu-48	Omen reapers	Saved 480x480 https://images.start.gg/images/team/3225430/image-bd8678fb2b6cac8ae5079d911205cdf3-optimized.png
+eu-45	RB Corp	Saved 480x480 https://images.start.gg/images/team/3219283/image-f9e1f8a26a8bf51a10f71f9fb712cf3f-optimized.jpg
+eu-44	Next Generation	No matching full-size image
+eu-42	WWLC (Winners Win Losers Complain)	No matching full-size image
+eu-37	Tak bojuj ne	No matching full-size image
+eu-34	3 kebab lovers	No matching full-size image
+eu-41	Toon esport	Saved 480x1041 https://images.start.gg/images/team/3218182/image-6023961bebc541bba2f857642a2737a4-optimized.png
+eu-46	the gegen boys are coming through	No matching full-size image
+eu-52	Enisorail	Saved 480x480 https://images.start.gg/images/team/3222530/image-4af2217caa32897469fdaf56717dcc38-optimized.png
+eu-53	Old AF	No matching full-size image
+eu-55	gooby goobers	No matching full-size image
+eu-59	d middle of chown (part 2)	No matching full-size image
+eu-61	Ruthless Unity	Saved 3082x1716 https://images.start.gg/images/team/3124560/image-4b576461e9c33d0ecec028fcd7ba1fa3-optimized.jpg
+eu-62	ABS Esports	Saved 1061x819 https://liquipedia.net/commons/images/7/7c/ABS_Esports_lightmode.png
+eu-60	Silent Reign	HTTP 404
+eu-56	Fenerbahlers	Saved 1169x1443 https://images.start.gg/images/team/3127922/image-84176abc3618679f4da1826584f3d980-optimized.jpg
+eu-50	Vörtex	No matching full-size image
+eu-63	2 Uncs 1 Baby	No matching full-size image
+eu-64	Team Very Good Job	No matching full-size image
+eu-57	run it back	No matching full-size image
+eu-58	Leveling Esport	Saved 720x480 https://images.start.gg/images/team/3221968/image-a579575f9aa077d3ec7eddb066751658-optimized.png
+eu-51	Tripple B's	No matching full-size image
+eu-49	el Manipulator's	Saved 480x480 https://images.start.gg/images/team/3224666/image-330d324672c3ce5cc4aed9aafe619480-optimized.jpg
+eu-54	Glizzy	No matching full-size image
+eu-065	TSK Odin	No matching full-size image
+eu-066	Trazza	Saved 275x170 https://images.start.gg/images/team/3224186/image-7fbfab610f3c9ec27a3415bb3ca2ab65-optimized.png
+eu-067	PMR	No matching full-size image
+eu-068	IceHorde	Existing image
+eu-069	Sidewalk sniffa	Saved 480x480 https://images.start.gg/images/team/3100518/image-e312025bf9d70db0619e67f9134e2bef-optimized.png
+eu-070	DayLight ESC	Saved 400x400 https://images.start.gg/images/team/3224078/image-1b9fcaf5c34402a2634baf4a74b3b6a5-optimized.webp
+eu-071	DOMUS Oblivion	Saved 480x1128 https://images.start.gg/images/team/3222961/image-ed613c3ed019ce06a7af2b3794c5e24f-optimized.png
+eu-072	Godalions	Existing image
+eu-073	FLY5 Esports	Existing image
+eu-074	Wooka Esport	Existing image
+eu-075	cloumsage tactique	No matching full-size image
+eu-076	Cheeky Tarts	Saved 235x214 https://images.start.gg/images/team/3224417/image-6a5aee25cef69555b04d4585b21a09d9-optimized.jpg
+eu-077	smartizz company	Saved 400x400 https://images.start.gg/images/team/3189627/image-af2a7fd57a9477056b7ce40eb6d792cc-optimized.jpg
+eu-078	Last Three Stars	Saved 320x320 https://images.start.gg/images/team/3212696/image-db971970024bf247104b84d967253975-optimized.png
+eu-079	KEBAB FTW	No matching full-size image
+eu-080	Galaxy Gaming	Saved 480x480 https://images.start.gg/images/team/3224149/image-f051603b00c5c425d850f0e313d97e21-optimized.png
+eu-081	Esport BERG	Saved 320x320 https://images.start.gg/images/team/3218248/image-0c69f1114567af1d6ebb15a01e8f3670-optimized.png
+eu-082	Play that funky music white boy	No matching full-size image
+eu-083	EmporX Esports	No matching full-size image
+eu-084	G2	Saved 320x320 https://images.start.gg/images/team/3214416/image-d29a6d17b09d1d3b1a3800e3489d3e7d-optimized.png
+eu-085	Boinas Bravas	No matching full-size image
+eu-086	chkoun is bro	No matching full-size image
+eu-087	Aran try	No matching full-size image
+eu-088	TimeToShine | Quartz	Saved 480x480 https://images.start.gg/images/team/3225087/image-4d88190c05e99c97274b148ce8c48396-optimized.png
+eu-089	Laima	No matching full-size image
+eu-090	Visentra eSports	Saved 3021x4052 https://images.start.gg/images/team/3199037/image-43512c7270a5bdea1215c02e7ab36132-optimized.png
+eu-091	AW67 esports	No matching full-size image
+eu-092	mental gates	No matching full-size image
+eu-093	Lionera esport	No matching full-size image
+eu-094	LKK	No matching full-size image
+eu-095	Charlie´s Angels	No matching full-size image
+eu-096	Drafted Late Esports	No matching full-size image
+eu-097	TSK Valkyrie	No matching full-size image
+eu-098	Nätverket E-sport	No matching full-size image
+eu-099	DSQ Esports	Existing image
+eu-100	Bulgaria	No matching full-size image
+eu-101	Lilmix Esports	No matching full-size image
+eu-102	The Dirty Dawgs	Saved 639x480 https://images.start.gg/images/team/3224904/image-83d095643cb632da8c3ee628dfc191a6-optimized.webp
+eu-103	Les boosted	No matching full-size image
+eu-104	ssl sans aim	No matching full-size image
+eu-105	TimeToShine | Moonstone	Saved 480x480 https://images.start.gg/images/team/3224891/image-ca802d7f1dc655760665ee9a7a7d2a76-optimized.png
+eu-106	Vafan gör min bil	No matching full-size image
+eu-107	Team Brute	Saved 447x447 https://images.start.gg/images/team/3164836/image-e77bd66c7952a3f123a2c33fb99ebd56-optimized.jpg
+eu-108	Team Deluxe	Saved 480x360 https://images.start.gg/images/team/3221544/image-132ee6063850a05121834567d97890c2-optimized.jpg
+eu-109	Rex Esports	Existing image
+eu-110	Goat Esports	No matching full-size image
+eu-111	Reapzi Esport	No matching full-size image
+eu-112	DeadRiZe	No matching full-size image
+eu-113	Atom Esport	No matching full-size image
+eu-114	Enisorail ACA	Saved 447x447 https://images.start.gg/images/team/3164699/image-368ade181adb95892d08518fb71886dc-optimized.jpg
+eu-115	NightWolves Éclipse	Saved 320x320 https://images.start.gg/images/team/3208710/image-25c0dc91869fcdb80ac903c0036d060c-optimized.png
+eu-116	Golden Horde	Saved 569x320 https://images.start.gg/images/team/3214088/image-fcd35b5b772fa4eef1d2864a9fc13f52-optimized.png
+eu-117	Bancosoam	No matching full-size image
+eu-118	DBZ Gaming	No matching full-size image
+eu-119	OH! TENGO SUERTE	Saved 452x428 https://images.start.gg/images/team/3154345/image-be90b45db0fc621ed9f46ef3c9e8f200-optimized.png
+eu-120	ZRASIK	No matching full-size image
+eu-121	Obsidian-Phoenix	No matching full-size image
+eu-122	Mbappi Twizzy	No matching full-size image
+eu-123	Valkor Community	Saved 480x480 https://images.start.gg/images/team/3225682/image-70d590e1cadd8166165d7c327f34d8c4-optimized.png
+eu-124	NGF	No matching full-size image
+eu-125	idk team	No matching full-size image
+eu-126	The Purge	Saved 480x480 https://images.start.gg/images/team/3225489/image-dfdf7e1950de1b0995cca7d66ce2b940-optimized.jpg
+eu-127	SKITTLIZZ	Saved 480x480 https://images.start.gg/images/team/3199699/image-009ae10d196d7aa233f7d09b7a821bf4-optimized.png
+eu-128	Chupapi Gaming	Saved 480x480 https://images.start.gg/images/team/3225644/image-bf81dc10241d1bffb29528e1f6a55b26-optimized.png
+eu-129	yensae corp	No matching full-size image
+eu-130	qore	Saved 480x480 https://images.start.gg/images/team/3225740/image-2189ed1b9a42e9a5073818b115adc517-optimized.webp
+eu-131	GhostWhite	Saved 853x480 https://images.start.gg/images/team/3224043/image-d976f279b50990fe9267907aa4a4b084-optimized.png
+eu-132	ZURA E-Sports	Saved 480x504 https://images.start.gg/images/team/3224434/image-1a0261d4aeb587059500ab168acaee5e-optimized.png
+eu-133	DBK Esport	No matching full-size image
+eu-134	IDM	No matching full-size image
+eu-135	MME	No matching full-size image
+eu-136	FISK	Saved 335x320 https://images.start.gg/images/team/3218277/image-35e8c23976047169619367ab29d96fc8-optimized.png
+eu-137	Rhovyx	No matching full-size image
+eu-138	Ham Sandwich	No matching full-size image
+eu-139	Roman Empire Biscuit	Saved 320x320 https://images.start.gg/images/team/3213542/image-2daf8a07f561aca00e70e544e15335b5-optimized.png
+eu-140	Team Inertia	No matching full-size image
+eu-141	KDT Corp	No matching full-size image
+eu-142	First Try 67	Saved 300x300 https://images.start.gg/images/team/3222975/image-d7dfe332ab478f6bd362ac03d54ed633-optimized.jpg
+eu-143	2 PS5´s and 1 Xbox	No matching full-size image
+eu-144	MSUP Academy XXL Black	Saved 300x300 https://images.start.gg/images/team/3224523/image-8f5b807f013502ec75b54eeafc7713d6-optimized.png
+eu-145	HoloFyrn Esports	Saved 480x480 https://images.start.gg/images/team/3190435/image-65547e224867ad845466e2ca8a7e3955-optimized.png
+eu-146	RHOVYX ELYGIO	No matching full-size image
+eu-147	projeto max	No matching full-size image
+eu-148	Melon river by ivyteal & more	No matching full-size image
+eu-149	Tengen	Saved 480x480 https://images.start.gg/images/team/3222658/image-d6256e9cc97e83ce0a4cdac1ca69da3f-optimized.png
+eu-150	Les 3 Esquinteurs	No matching full-size image
+eu-151	Oi anergoi	No matching full-size image
+eu-152	20yx esport	No matching full-size image
+eu-153	Exode	Saved 480x480 https://images.start.gg/images/team/3223941/image-92e8f022df85631e0adf573a483c886b-optimized.png
+eu-154	Socio hand Connpaniss	No matching full-size image
+eu-155	Shinobu	Saved 480x480 https://images.start.gg/images/team/3223197/image-7975e3313ff3a3ad7009ac5529893aff-optimized.png
+eu-156	Chavi & co	No matching full-size image
+eu-157	Night Wolves Vortex	Saved 957x956 https://images.start.gg/images/team/3112010/image-9cc67a4abd78432a6158626ed07d3cc1-optimized.png
+eu-158	psychol enjoyer-1	No matching full-size image
+eu-159	Losh Tresh	No matching full-size image
+eu-160	Dumb, Dumber and Dumbest	No matching full-size image
+eu-161	BED zzz	Saved 900x900 https://images.start.gg/images/team/2732899/image-4619a7ecd1d1cf9b84eb16790aad4863-optimized.jpg
+eu-162	Hamar	No matching full-size image
+eu-163	NFJM	Saved 480x480 https://images.start.gg/images/team/3223946/image-6b14991dccc34849a67c09adae671fb7-optimized.jpg
+eu-164	DAWN	Saved 300x300 https://images.start.gg/images/team/3217591/image-7ab2817c8aa6c46443de001e9a6491cc-optimized.jpg
+eu-165	The Burgers.	No matching full-size image
+eu-166	LVW	Saved 480x480 https://images.start.gg/images/team/3222092/image-20101171ba7136cf957c5009bd721c26-optimized.png
+eu-167	Zenyx	Saved 480x480 https://images.start.gg/images/team/3224415/image-c85015b3024e8ef81790556a2ed6f303-optimized.jpg
+eu-168	KSR	No matching full-size image
+eu-169	Oblivion	No matching full-size image
+eu-170	Malyce	Saved 480x480 https://images.start.gg/images/team/3224022/image-93ee3126fbb54ced71c3ead43f355c40-optimized.png
+eu-171	Minkz Gaming	Saved 480x480 https://images.start.gg/images/team/3128867/image-25150055f12b99704a2a1961bbf45816-optimized.jpg
+eu-172	Dönerhändler	Saved 320x477 https://images.start.gg/images/team/3213483/image-6015cd9953ae7dc3e3ab5281b051c366-optimized.jpg
+eu-173	Mozart Corp	No matching full-size image
+eu-174	Fennex Esport	Saved 538x464 https://images.start.gg/images/team/3189760/image-2e0e5d5612ff1a37a29f3bc95ee64316-optimized.png
+eu-175	We don't know	Saved 639x480 https://images.start.gg/images/team/3224328/image-1e4223bbc38a0e3bdf39ebfbf10399ca-optimized.jpg
+eu-176	AKYBA	No matching full-size image
+eu-177	Team Ruff	No matching full-size image
+eu-178	RedBlood Esport	No matching full-size image
+eu-179	SAAAAAJTOS GOLYOOOOK	No matching full-size image
+eu-180	Mutual custody of Unitz	Saved 828x468 https://images.start.gg/images/team/3222570/image-9fbb75b69890859f4e8cd3a1ba864043-optimized.jpg
+eu-181	blaze_rl.'s team	No matching full-size image
+eu-182	idk name.	No matching full-size image
+eu-183	ORB Esports	No matching full-size image
+eu-184	SniR Académie	No matching full-size image
+eu-185	The Flying Dutchman	No matching full-size image
+eu-186	ELYSIUM-1	Saved 480x480 https://images.start.gg/images/team/3225686/image-2d2909298c08331418a5d8f5ffa827ad-optimized.png
+eu-187	Wocket Liege	No matching full-size image
+eu-188	lo siento	Saved 360x311 https://images.start.gg/images/team/3118035/image-f9b089c72799293703811e855492322a-optimized.png
+eu-189	FAMILLE RECOMPOSÉE	Saved 476x498 https://images.start.gg/images/team/2320295/image-e698bfd7928a4fcb9d02b741d48f6373-optimized.jpg
+eu-190	Kami-1	No matching full-size image
+eu-191	Backboardbenders	Saved 291x173 https://images.start.gg/images/team/2882385/image-55eb4ea208a23e16316be21cdee831a6-optimized.jpg
+eu-192	AToM KYU	No matching full-size image
+eu-193	Dachdecker	Saved 548x320 https://images.start.gg/images/team/3196302/image-a399e9b269364adeb51f4277959402c6-optimized.png
+eu-194	Love For That	Saved 480x480 https://images.start.gg/images/team/3225373/image-139d55ca2d98e48b0b2ba1d4ea859e7a-optimized.jpg
+eu-195	Kuro Neko Esport	No matching full-size image
+eu-196	3DG Academy	Saved 1080x1080 https://images.start.gg/images/team/2912723/image-8702388df06feeb5ef1bfc81f095aadd-optimized.png
+eu-197	Binary	Saved 480x480 https://images.start.gg/images/team/3211989/image-d1589e7634e73fcd52ffab89e1c0f640-optimized.png
+eu-198	saturlity2	No matching full-size image
+eu-199	m&m's esport	No matching full-size image
+eu-200	Vezyn	No matching full-size image
+eu-201	super team	No matching full-size image
+eu-202	NightWatch	Saved 499x499 https://images.start.gg/images/team/3029771/image-c50954385fc65febed586fa56243e2b1-optimized.png
+eu-203	MoonLab Galaxy	Saved 4000x4000 https://images.start.gg/images/team/2312623/image-f9d8a6fa5ddae066cbfa01396ced0a09-optimized.png
+eu-204	Les Baraki	No matching full-size image
+eu-205	Gael force	No matching full-size image
+eu-206	VZN	Saved 480x480 https://images.start.gg/images/team/3214340/image-3fc5b27cd626fc09004d09d6c2613b20-optimized.png
+eu-207	Bokadi	Saved 320x320 https://images.start.gg/images/team/3214223/image-1a3d53812ea9daed8bd004463c1397e1-optimized.jpg
+eu-208	Satella	No matching full-size image
+eu-209	Badonkadonk	No matching full-size image
+eu-210	Koya Esport	Saved 400x400 https://images.start.gg/images/team/3225467/image-6174ad0ce4913652521d389bba9c63d8-optimized.jpg
+eu-211	LCE Rouge	Saved 1120x1242 https://images.start.gg/images/team/2040243/image-e0f24653f2f0547f617d9ec9b016b3d2-optimized.png
+eu-212	TLL Mechanicals Abuses	No matching full-size image
+eu-213	Booty Bouncers	No matching full-size image
+eu-214	NFD	No matching full-size image
+eu-215	bring back prize money	No matching full-size image
+eu-216	Elerix-Esport	Saved 400x400 https://images.start.gg/images/team/3224527/image-0ece4ab0e25a6397ea5e9c585472dd34-optimized.png
+eu-217	joseo2k	No matching full-size image
+eu-218	Billy Bob and jerry	No matching full-size image
+eu-219	UncNation	No matching full-size image
+eu-220	VANTA	Saved 645x480 https://images.start.gg/images/team/3224531/image-ec9071117ddf1f52f3eacee61ccf02ae-optimized.jpg
+eu-221	ZRAALL	Saved 184x184 https://images.start.gg/images/team/3225532/image-e1cb519ef37c42045e10f4141e6bc427-optimized.jpg
+eu-222	AFE	No matching full-size image
+eu-223	💅Rocket League Baddies💅	Saved 283x167 https://images.start.gg/images/team/3209602/image-acf1954b6f2e70b3c10d833a1b057ea0-optimized.png
+eu-224	Retirement home	Saved 250x231 https://images.start.gg/images/team/3021860/image-9cb3f402c66a6fc2261ddff594ecfaa6-optimized.jpg
+eu-225	Spartans	No matching full-size image
+eu-226	XenoCorp 511	Saved 2048x2048 https://images.start.gg/images/team/2884008/image-e6a0d1f165fd7daa16bffc7d7697329d-optimized.png
+eu-227	Vantex eSport	Saved 320x321 https://images.start.gg/images/team/3208581/image-45490f0dc1ed59e0017ad223aed28313-optimized.png
+eu-228	2 dropkicks 1 fountain boy	No matching full-size image
+eu-229	Noctiv Lairon	Saved 487x480 https://images.start.gg/images/team/3224207/image-da042074b7808a485d46800069452934-optimized.jpg
+eu-230	Kierrätetyt mielet	No matching full-size image
+eu-231	no u	No matching full-size image
+eu-232	Crow 6	Rejected dimensions 4800x4800
+eu-233	EC Alsace	No matching full-size image
+eu-234	Sandwock Gaming	Saved 770x622 https://images.start.gg/images/team/2214621/image-ff4c64cb4e795d7c886b7f8c151af868-optimized.png
+eu-235	Youkoso	Saved 480x480 https://images.start.gg/images/team/1992629/image-6e0ccb2f2eaf756f26029a1dcf625edd-optimized.jpg
+eu-236	BOP HOUSE ON TOP	No matching full-size image
+eu-237	Papaoutai	No matching full-size image
+eu-238	OCEAN MEN ESPORTS	Saved 400x400 https://images.start.gg/images/team/3201350/image-46dec5f462f6b8b1a6e92dfbe0f340ba-optimized.jpg
+eu-239	Hyper Raze	Saved 480x480 https://images.start.gg/images/team/3224908/image-c56ca30deb4b272f60bddeb02a67f137-optimized.png
+eu-240	Team Mentality	No matching full-size image
+eu-241	Top right (Never back down)	Saved 238x371 https://images.start.gg/images/team/2847594/image-f1e3507027b25a3c13b4f6fd33035c72-optimized.png
+eu-242	dobre chłopaki	No matching full-size image
+eu-243	Friction	No matching full-size image
+eu-244	Le Refuge	Saved 480x480 https://images.start.gg/images/team/3224069/image-119c91dc875b89def06e8e07913afa9c-optimized.png
+eu-245	Tripple T	No matching full-size image
+eu-246	Noir E-Sport	Saved 320x320 https://images.start.gg/images/team/2437990/image-aafc03e0aeb0409564973241bc4a1f83-optimized.png
+eu-247	Powerpuff girls	No matching full-size image
+eu-248	Tu as tort	Rejected dimensions 100x100
+eu-249	Azure Dragons	No matching full-size image
+eu-250	TPS Main	No matching full-size image
+eu-251	#needthat	No matching full-size image
+eu-252	Fennec Airlines	No matching full-size image
+eu-253	abdukodir khusanov	No matching full-size image
+eu-254	No money all honey	No matching full-size image
+eu-255	PUH	Saved 184x174 https://images.start.gg/images/team/2499708/image-9f53a1ad8cac46ebd81821f481461607-optimized.png
+eu-256	Alvin i wiewiórki	No matching full-size image
+eu-257	Promiscuous Girl's	Saved 480x480 https://images.start.gg/images/team/3225657/image-f0d31c3a356a3fd5a569a353955642e7-optimized.jpg
+eu-258	No Clue	No matching full-size image
+eu-259	Team ReVere	Saved 480x480 https://images.start.gg/images/team/3224744/image-035162aab7dabbcf10030ca63cefa8e3-optimized.png
+eu-260	V1-Esport -2	No matching full-size image
+eu-261	Spanish Boys	No matching full-size image
+eu-262	RLGym	No matching full-size image
+eu-263	La Secte	No matching full-size image
+eu-264	KFC Lovers	No matching full-size image
+eu-265	spacestation GAYming	No matching full-size image
+eu-266	TEAM SOA	Saved 480x480 https://images.start.gg/images/team/3225744/image-0482ad403519d90b5262549fd1141309-optimized.jpg
+eu-267	100 Boost Still Lost	Saved 480x480 https://images.start.gg/images/team/3225587/image-a19d737e0c5e9783f288fb6dcc0988f7-optimized.webp
+eu-268	Sina	Saved 474x424 https://images.start.gg/images/team/2954963/image-1f110955740c779a55566bb6c1f38f77-optimized.jpg
+eu-269	Kuro Neko 1K7	No matching full-size image
+eu-270	chill guys-1	No matching full-size image
+eu-271	Starköl mains	No matching full-size image
+eu-272	Radon E-Sports	No matching full-size image
+eu-273	Brick Wallz	No matching full-size image
+eu-274	Azura	Saved 480x480 https://images.start.gg/images/team/3224818/image-bb5793df0127f5682a12299d7248e121-optimized.jpg
+eu-275	The fat squad	No matching full-size image
+eu-276	die trying	Saved 320x402 https://images.start.gg/images/team/3210577/image-c0660b86b259c92302c5dcaa331f0741-optimized.jpg
+eu-277	currantes	Saved 320x371 https://images.start.gg/images/team/3214230/image-f4b22f8503ea77fa2a137ad5352b4458-optimized.png
+eu-278	Tipico main	Saved 480x481 https://images.start.gg/images/team/3224449/image-719d77ae98e6197fbfd0510abb3af95d-optimized.png
+eu-279	ZX9 Katsumaru	Saved 500x500 https://images.start.gg/images/team/2873448/image-bdf0995223461e73457a4ddbe7a07715-optimized.png
+eu-280	Team Vision	Saved 480x480 https://images.start.gg/images/team/3225584/image-22c84fd0b2f33f9b5f1b2742d8f42650-optimized.png
+eu-281	FC Brighton	Saved 225x225 https://images.start.gg/images/team/3029334/image-b1e09bb81175d590afa0e9d821f9c12f-optimized.png
+eu-282	Elisium	No matching full-size image
+eu-283	Team Glowstar	Saved 501x480 https://images.start.gg/images/team/3219220/image-d88ca138c1f465e34cc9eac08cda5fb9-optimized.png
+eu-284	i just packed tradable jude bellingham	Saved 493x480 https://images.start.gg/images/team/3222274/image-d120f806fbafa1f040a2e1258331299e-optimized.jpg
+eu-285	PEC HUMANt	No matching full-size image
+eu-286	eSport Line Horizon	Saved 189x266 https://images.start.gg/images/team/3210809/image-ad0ec6ea0396dc53fc43ddd7aa6b5be1-optimized.png
+eu-287	eSport Line Erebos	No matching full-size image
+eu-288	goats in boats	No matching full-size image
+eu-289	BNB FC	Saved 320x271 https://images.start.gg/images/team/3130015/image-cfaed82c2b4a6783f0c1091ba8c95ee0-optimized.png
+eu-290	y que fouette	No matching full-size image
+eu-291	DZMafia	Saved 600x700 https://images.start.gg/images/team/2257564/image-f44e836d42db77a2f6c1246404604bf9-optimized.jpg
+eu-292	jamal66156157	No matching full-size image
+eu-293	Kuro Neko	Saved 480x480 https://images.start.gg/images/team/3224095/image-d2a59b0841e4797e9b80544141482d12-optimized.png
+eu-294	SLR Académique	Saved 320x320 https://images.start.gg/images/team/3217576/image-4a13b2c322a785d2fcda2d2dbc829c60-optimized.png
+eu-295	Hashtag Fairs	Saved 322x320 https://images.start.gg/images/team/3213438/image-da558d0d589d178079d12fd4e9ef2ee5-optimized.png
+eu-296	Lightning Eleven Esports	Saved 480x480 https://images.start.gg/images/team/3218974/image-43e5be3c27a0fcb51c191369d5c38afc-optimized.png
+eu-297	Mediocre Cheddah	No matching full-size image
+eu-298	Team Flype	Saved 480x480 https://images.start.gg/images/team/3222125/image-4883ac1d27102558fbbcf88c032d6f4a-optimized.png
+eu-299	EXALTIA CORP	No matching full-size image
+eu-300	BEOWULF	No matching full-size image
+eu-301	2 crumpets 1 waffle	Saved 320x320 https://images.start.gg/images/team/3217298/image-c5dcc9d3ec499c6b1d8f4a0c88bd6c6d-optimized.png
+eu-302	Pink Fluffy Unicorns	No matching full-size image
+eu-303	OikawaSR4	Saved 400x267 https://images.start.gg/images/team/3225725/image-4f4cb3e3f21bbfbd201af1d161f96859-optimized.webp
+eu-304	Karmine Dort	No matching full-size image
+eu-305	The Domesday Book	No matching full-size image
+eu-306	3 Moggeteers	No matching full-size image
+eu-307	Nautic A	No matching full-size image
+eu-308	train sim enthusiasts	No matching full-size image
+eu-309	Oryx-1	No matching full-size image
+eu-310	burger buns	No matching full-size image
+eu-311	Tiguidou	Saved 480x480 https://images.start.gg/images/team/3222415/image-1f09528596cea16cf2c6335f4d329e9e-optimized.jpg
+eu-312	Atom 5G-A	Saved 480x480 https://images.start.gg/images/team/3224889/image-26f7fe5131071848f53ee81d03fbe62a-optimized.png
+eu-313	Knapp On Money	Saved 814x791 https://images.start.gg/images/team/2938172/image-ee79e1e6669e2252e5c2cc02ab5860ad-optimized.png
+eu-314	Nocturne Gale	Saved 354x320 https://images.start.gg/images/team/2519522/image-3ff3c2c8bee435a8e8da5c016ac348c6-optimized.png
+eu-315	Power Keeper	No matching full-size image
+eu-316	Godalions Traze	Saved 256x256 https://images.start.gg/images/team/3217656/image-ce6e6d2b415abd496e104c9dc4bd94ae-optimized.png
+eu-317	TRP	No matching full-size image
+eu-318	CCP	No matching full-size image
+eu-319	Vertex	No matching full-size image
+eu-320	Umbrella	No matching full-size image
+eu-321	Team Justice	Saved 1080x1080 https://images.start.gg/images/team/2448519/image-2c7a94e1339a5d243b5cfe16fe69d859-optimized.png
+eu-322	5M Marítimo	No matching full-size image
+eu-323	ZAP ZAP	No matching full-size image
+eu-324	Galactica	No matching full-size image
+eu-325	Gabrielli Martinelli	No matching full-size image
+eu-326	Austrian Force	No matching full-size image
+eu-327	K2	No matching full-size image
+eu-328	Vanguards	No matching full-size image
+eu-329	Binary B	No matching full-size image
+eu-330	Sweild	Saved 320x320 https://images.start.gg/images/team/3216585/image-3fe344f291b584473b41ea9d873a2a1f-optimized.jpg
+eu-331	Obesiktas	Saved 480x480 https://images.start.gg/images/team/3220795/image-8f799950471f52ce2b1044dfe1dd3269-optimized.png
+eu-332	Chi Latte	Saved 320x320 https://images.start.gg/images/team/3201185/image-1df01dbeaeb209f749dbc883d89f57bb-optimized.png
+eu-333	APOKEFALOS B	No matching full-size image
+eu-334	V1Bomen	No matching full-size image
+eu-335	Eclipse VX	Saved 320x320 https://images.start.gg/images/team/3212006/image-1de2c89efef38d37e188f14b5975586b-optimized.png
+eu-336	I'm Steel Standing	No matching full-size image
+eu-337	LCE Blanc	Saved 990x1242 https://images.start.gg/images/team/3199102/image-93a9f8cfa452e2144ab5996dafcc8bdc-optimized.png
+eu-338	TimeToShine | Umbrix	No matching full-size image
+eu-339	LMN Lynqor	Saved 496x480 https://images.start.gg/images/team/2743665/image-803e78f1abedd7a3587b9a79da4daa4d-optimized.jpg
+eu-340	Brexit, Bikes & Bagpipes	Saved 480x480 https://images.start.gg/images/team/3218692/image-5d698a95b8cec3331ba5c8fbc572e8e7-optimized.png
+eu-341	I got up out my Birkin	No matching full-size image
+eu-342	speedy rice cookers	No matching full-size image
+eu-343	cosmic esport	No matching full-size image
+eu-344	ELU Esport	No matching full-size image
+eu-345	Nexora	Saved 480x540 https://images.start.gg/images/team/3215900/image-acd4d69fe37528121041d5fae0856b00-optimized.jpg
+eu-346	Northampton Kinetix	Saved 500x500 https://images.start.gg/images/team/2837985/image-2074af4593feca9755deee811d4524ba-optimized.png
+eu-347	1FA eSports	No matching full-size image
+eu-348	FAMtastik	No matching full-size image
+eu-349	FC Hors Jeu	No matching full-size image
+eu-350	Zx9 Bubble	Saved 480x480 https://images.start.gg/images/team/3223906/image-74cbdca6435702d56d51a7507fd9ccea-optimized.png
+eu-351	EYS Esports	Saved 294x339 https://images.start.gg/images/team/3217372/image-a8c7b39bd5b777f5305c11cefe7e6431-optimized.webp
+eu-352	OUTLAW	No matching full-size image
+eu-353	Aerial Taker	No matching full-size image
+eu-354	No Boost No Brain	No matching full-size image
+eu-355	No Limit 999	Saved 480x480 https://images.start.gg/images/team/3015626/image-2898ea53654ad07fc7db5cc73b754686-optimized.png
+eu-356	Ministarstvo vanjskih poslova	Saved 1254x1254 https://images.start.gg/images/team/3189259/image-fec2d6e1e9519f12a5b6d27a41334e4e-optimized.png
+eu-357	Mushroom Esports	Saved 1024x1024 https://images.start.gg/images/team/2784723/image-771220708d3d80fc7b8d57345b272a61-optimized.png
+eu-358	Zgegos Prime	No matching full-size image
+eu-359	valkor ragnakor	No matching full-size image
+eu-360	Zbub	No matching full-size image
+eu-361	Free sigeon	No matching full-size image
+eu-362	Baldys a nerd	No matching full-size image
+eu-363	Foward	Saved 720x720 https://images.start.gg/images/team/2663509/image-49a5415cf21901b09a568fb889f30e41-optimized.jpg
+eu-364	Doordashers	No matching full-size image
+eu-365	Vexium Esport	Saved 480x480 https://images.start.gg/images/team/3225539/image-c5afe2e495034b749ef230c66811447b-optimized.png
+eu-366	winuh	No matching full-size image
+eu-367	Scuti	Saved 672x679 https://images.start.gg/images/team/2595329/image-1a841bec7f0c76004f56f2c4fe117417-optimized.png
+eu-368	Crimson Bloom	Saved 480x480 https://images.start.gg/images/team/3223358/image-b9363df33154c497fd4a89ac3a7c3687-optimized.png
+eu-369	V1	Saved 736x736 https://images.start.gg/images/team/2900756/image-7cf28867a04888ea48a3e7af906c523d-optimized.jpg
+eu-370	Atletico de la Barra del Bar	No matching full-size image
+eu-371	BREXIT MEANS BREXIT	Saved 447x447 https://images.start.gg/images/team/3225123/image-2f66b76408192028988bd4503b5b626d-optimized.jpg
+eu-372	Skôll	Saved 599x480 https://images.start.gg/images/team/3221239/image-43046e7109728edc5e2c35305e0985a4-optimized.png
+eu-373	The Avengers	Saved 480x571 https://images.start.gg/images/team/3225075/image-7218ea7bf3741358930e87b32f0dd303-optimized.jpg
+eu-374	Rhovyx Apex	No matching full-size image
+eu-375	Vantyx Esport	Saved 482x480 https://images.start.gg/images/team/3223810/image-eee1887e20dbdf92ee9d5072b54da7d9-optimized.png
+eu-376	CrazeGaming	No matching full-size image
+eu-377	Vengeance Experts	Saved 916x1189 https://images.start.gg/images/team/2888280/image-9a1f1811bc2454d3f79bf57d4f5855b7-optimized.png
+eu-378	Croustille corp	No matching full-size image
+eu-379	Exaltia Vega	Saved 320x320 https://images.start.gg/images/team/2932267/image-5de7bc6025e9aa05bb5929e967f61fad-optimized.png
+eu-380	ADAM SQUARED	Saved 480x480 https://images.start.gg/images/team/3224072/image-f7c02fe22e8d5c80459ce97b3c1f6498-optimized.png
+eu-381	Gitanos primes fc	No matching full-size image
+eu-382	GentleBoys	No matching full-size image
+eu-383	Sky Académique	Saved 480x553 https://images.start.gg/images/team/3222563/image-be59d9c99731306e4a44ed7937f288ed-optimized.jpg
+eu-384	Yo les bg j'espère que c'était Notix埉 Ciao !!!!	Saved 480x725 https://images.start.gg/images/team/3225097/image-6c633a440606d060547176518be4fb95-optimized.jpg
+eu-385	Manginho	Saved 480x480 https://images.start.gg/images/team/2728092/image-a88ab232eb3baa58e6832760d0a68f91-optimized.png
+eu-386	Kovarg	Saved 480x480 https://images.start.gg/images/team/3215827/image-c26e07d6678dee623f360291651e86fb-optimized.png
+eu-387	Team NeGan	No matching full-size image
+eu-388	Zoldyck esport	Saved 761x480 https://images.start.gg/images/team/3024201/image-7617cb64e2ad8f43e8222764a96b1932-optimized.jpg
+eu-389	Valkor Académie	No matching full-size image
+eu-390	Moonlab Crescent	No matching full-size image
+eu-391	FJV	Saved 480x709 https://images.start.gg/images/team/3224760/image-4b137e76ec40d11ba673a7fa7c4f10b3-optimized.png
+eu-392	No Fake Only Miss	Saved 494x320 https://images.start.gg/images/team/3209200/image-0e4b58a9903505c2daca9829ea472ab4-optimized.png
+eu-393	Västerås Esports	Saved 2049x1792 https://images.start.gg/images/team/2329362/image-a4eeabc5e3b68d9932a561d2d12e5d7d-optimized.png
+eu-394	Triple Ronzi	Saved 1024x1024 https://images.start.gg/images/team/2950328/image-5cfe29946fc00740996fdc26455390cf-optimized.png
+eu-395	UNIcos	Saved 1024x1024 https://images.start.gg/images/team/2327700/image-ac79cce3beadfb15c174f05661205784-optimized.png
+eu-396	Biomix's kittens	No matching full-size image
+eu-397	Zenyx eSports	Saved 480x480 https://images.start.gg/images/team/3222380/image-8eab90fdb96efa7ad58820d0a5cd9aa6-optimized.jpg
+eu-398	Zx9	Saved 499x480 https://images.start.gg/images/team/3223035/image-5ed8c6f16a447b7e9d293da2d2f82dfc-optimized.jpg
+eu-399	UnculturedPoultry	No matching full-size image
+eu-400	Els Torracollons	No matching full-size image
+eu-401	Néit Esports	Saved 871x837 https://images.start.gg/images/team/2619573/image-1885381464d5c38f5f79daec0d6d1219-optimized.png
+eu-402	NOVACAIN	No matching full-size image
+eu-403	Woletin	No matching full-size image
+eu-404	Esport prout	No matching full-size image
+eu-405	9f1	Saved 480x774 https://images.start.gg/images/team/3221481/image-0ed6725f9d8af32916bbc0f2c42187d6-optimized.jpg
+eu-406	IP Esport	Saved 320x320 https://images.start.gg/images/team/3213294/image-e8768801ab026a8a4fd1cef24c7686ef-optimized.png
+eu-407	Lallarna	No matching full-size image
+eu-408	Japko Esport	Saved 320x320 https://images.start.gg/images/team/3214412/image-d03a108d2caeb71a91fb06ece16b558f-optimized.png
+eu-409	les troubadours	Saved 1039x480 https://images.start.gg/images/team/3214251/image-f6077081239456af1a20038a1ee1c7e1-optimized.png
+eu-410	trent/uon	No matching full-size image
+eu-411	DSQ Academy	Saved 480x480 https://images.start.gg/images/team/3225139/image-04e188cc6edcf980691fe0427ca1f158-optimized.png
+eu-412	zero boost and a dream	No matching full-size image
+eu-413	Electium eS	Saved 480x480 https://images.start.gg/images/team/3219092/image-01f18af8649ac60f29b515c95446d2d9-optimized.png
+eu-414	Jova Esp.	No matching full-size image
+eu-415	Angelic	No matching full-size image
+eu-416	League Of Potatoes	No matching full-size image
+eu-417	Mushu’s Unpaid Interns	Saved 320x320 https://images.start.gg/images/team/3201634/image-74050725c9e82146c6f40864697de03c-optimized.png
+eu-418	All Hate'M	Saved 480x480 https://images.start.gg/images/team/3224464/image-263ec49d688f2beaf9d58ed7d2baa422-optimized.png
+eu-419	ORIGINS ECLIPSE	No matching full-size image
+eu-420	Mirage	Saved 320x320 https://images.start.gg/images/team/3208635/image-621bf227cdd114cae8ae45d1d567f32a-optimized.png
+eu-421	What Would Jesus Do? Esport	No matching full-size image
+eu-422	Predicators	No matching full-size image
+eu-423	Los Canariones eSports	Saved 537x480 https://images.start.gg/images/team/3225640/image-63ebdef8bcd32cb54d478f7d71978502-optimized.jpg
+eu-424	NDC	No matching full-size image
+eu-425	Thefastroute.	Saved 400x400 https://images.start.gg/images/team/3211663/image-f594b9263aa1b9d0de8e97b260c955b2-optimized.png
+eu-426	TBD Under Review	No matching full-size image
+eu-427	Aran zenitsu	No matching full-size image
+eu-428	Gracz Spocuch	Saved 282x194 https://images.start.gg/images/team/3222425/image-5ab029c8ec85735b73bac5241cf14602-optimized.png
+eu-429	london's saviours	No matching full-size image
+eu-430	Edam in Brazil	Saved 480x480 https://images.start.gg/images/team/3223124/image-7023b2ce94e65ac377ef92917e88f3ec-optimized.png
+eu-431	Les Exilés	No matching full-size image
+eu-432	DM Harpie	Saved 196x202 https://images.start.gg/images/team/2896054/image-c49b432510ea5584449887176cfbd216-optimized.jpg
+eu-433	idk bro	Saved 673x360 https://images.start.gg/images/team/3222128/image-9311df660dd057fb1b32906ed9790427-optimized.jpg
+eu-434	Wallix E-sport	Saved 320x320 https://images.start.gg/images/team/3209118/image-4820f38cc3f7b7a9c7d9deacf6cfb060-optimized.png
+eu-435	MERICLESS GAMING	Saved 480x720 https://images.start.gg/images/team/3212002/image-a4bda135e4165bc2b9487ce8d2a6a6d7-optimized.png
+eu-436	Delta Garuda	No matching full-size image
+eu-437	SBR Esports	No matching full-size image
+eu-438	rosko mafia	Saved 320x320 https://images.start.gg/images/team/3213975/image-294c7064ae21f0a6fa3a2d93517596cb-optimized.png
+eu-439	Hamaqua	Saved 1024x1024 https://images.start.gg/images/team/3095257/image-c282f6d2872a569871eb9a586d499fe2-optimized.png
+eu-440	PKU eSports e.V.	No matching full-size image
+eu-441	PSP MOON	No matching full-size image
+eu-442	Shadow Esport	No matching full-size image
+eu-443	TRIPLE F	No matching full-size image
+eu-444	ATOM IDC	No matching full-size image
+eu-445	#wifedat	Saved 320x347 https://images.start.gg/images/team/3212710/image-7129801f4d9cf7607420c29251e89e8e-optimized.png
+eu-446	Les ténèbres	No matching full-size image
+eu-447	Team Complex	Saved 351x351 https://images.start.gg/images/team/3224981/image-7123dfd1b05251a82c0935d302e68682-optimized.png
+eu-448	Three Hungry Hogs	No matching full-size image
+eu-449	LOFI Esports	Saved 480x480 https://images.start.gg/images/team/3221637/image-69460c1c3f91628eed80d6706bd135ea-optimized.png
+eu-450	ROC eSports	No matching full-size image
+eu-451	Rocket Losers	Saved 1254x1254 https://images.start.gg/images/team/2874553/image-979f2415f19e299df9d945861db7f2df-optimized.png
+eu-452	Team Urgent	No matching full-size image
+eu-453	MDU	No matching full-size image
+eu-454	Lechia Gdańsk	Saved 1500x1500 https://images.start.gg/images/team/3189643/image-2054bc735eb0cad5531e98d31076dde9-optimized.png
+eu-455	La Team du Peuple	No matching full-size image
+eu-456	idk	No matching full-size image
+eu-457	SCB Reign	No matching full-size image
+eu-458	Vantyx 1	No matching full-size image
+eu-459	fury corp	No matching full-size image
+eu-460	Team HZ	Saved 853x480 https://images.start.gg/images/team/3224336/image-704a465b64619d1728d11d4ecf88dd10-optimized.jpg
+eu-461	NCKS	Saved 480x480 https://images.start.gg/images/team/3223948/image-5d09469d75d930f81fc9ade1fdc6e2b8-optimized.png
+eu-462	Whiff Khalifa	Saved 1242x2208 https://images.start.gg/images/team/2894493/image-2b429896e39e4d24f8c85cf691448cbb-optimized.jpg
+eu-463	Team Vapitra	Saved 320x320 https://images.start.gg/images/team/3209174/image-a683aadb79185e77d226c05058dba51f-optimized.png
+eu-464	Team TXR	Saved 2000x2000 https://images.start.gg/images/team/3126401/image-fb8b688c89b9940eb8b6e1f17cd50763-optimized.png
+eu-465	PapisSinPijama eSports	Saved 320x320 https://images.start.gg/images/team/3187957/image-b303ce57e5a26edeb87f80a09bb73c33-optimized.jpg
+eu-466	zhma on scrim	No matching full-size image
+eu-467	oreilly's pawns	No matching full-size image
+eu-468	No Luck Just Clutch	No matching full-size image
+eu-469	just spain	No matching full-size image
+eu-470	Sharkz	Saved 480x480 https://images.start.gg/images/team/2997000/image-85cf7a329882000c12394f1f9e9089cc-optimized.png
+eu-471	NFA	No matching full-size image
+eu-472	NWUN	Saved 306x489 https://images.start.gg/images/team/3169131/image-6b1c12d4b180857e9239824d011d88a0-optimized.jpg
+eu-473	Vernon gang	No matching full-size image
+eu-474	Uncs of Norway	Saved 480x480 https://images.start.gg/images/team/3224469/image-bcab2ee34f9f75b7bd02a7d24822061c-optimized.png
+eu-475	Valoria Esport	No matching full-size image
+eu-476	NOVA Eclipse	Saved 257x290 https://images.start.gg/images/team/3125266/image-c136225a048d685b6c02f27e06f4620f-optimized.png
+eu-477	FAN	No matching full-size image
+eu-478	Kortlings goodboys	No matching full-size image
+eu-479	Jörmungand	No matching full-size image
+eu-480	ICE_ESPORTS	No matching full-size image
+eu-481	HSP eSports	No matching full-size image
+eu-482	OL Ignition Dynasty A	Saved 1280x1024 https://images.start.gg/images/team/2655911/image-b60d98cf29341e59e1f0b10633c67ae5-optimized.jpg
+eu-483	ULL FOR THE WIN	No matching full-size image
+eu-484	Ruthless	No matching full-size image
+eu-485	No Fake Just Miss-2	No matching full-size image
+eu-486	Chronix	No matching full-size image
+eu-487	Las Caritas	No matching full-size image
+eu-488	Exe Dynasty	Saved 400x400 https://images.start.gg/images/team/3213966/image-0af424aa99cb01dad184b4efc826aa04-optimized.jpg
+eu-489	Lionera Persica	No matching full-size image
+eu-490	Lumina !	No matching full-size image
+eu-491	podyaK Corp	No matching full-size image
+eu-492	legends	No matching full-size image
+eu-493	DeadRiZe X Team	Saved 480x480 https://images.start.gg/images/team/3220618/image-11629ead79f9833c1d9309a6fef5c6f1-optimized.png
+eu-494	LKS	No matching full-size image
+eu-495	♠ On est la l'équipe ♠	No matching full-size image
+eu-496	Leader Drive	Saved 480x480 https://images.start.gg/images/team/3223692/image-1ed752b54ed6d429c9427cb22eb39f82-optimized.png
+eu-497	Faqzy Esports | Fryqxest	Saved 320x320 https://images.start.gg/images/team/3216510/image-a3274b2c5216a636c481fbf0c386e49e-optimized.png
+eu-498	Dies Das Ananas	Saved 570x574 https://images.start.gg/images/team/3128106/image-9143ecdc6fa24df5342def9d0214dc5e-optimized.jpg
+eu-499	ww team	No matching full-size image
+eu-500	SWL Legacy	Saved 320x320 https://images.start.gg/images/team/3212151/image-826d4139bc358da02146a5d1008e1c87-optimized.png
+eu-501	Team Vz	No matching full-size image
+eu-502	Et Boom Boom Boom!!	No matching full-size image
+eu-503	Elysium	Saved 480x480 https://images.start.gg/images/team/3222877/image-50e460fd33c81c6238ef23d3bc7c840a-optimized.png
+eu-504	Brilliant Esport	No matching full-size image
+eu-505	FCL écureuil	Saved 636x876 https://images.start.gg/images/team/2875919/image-03edbf717f79b25418c9b4e5de961ad7-optimized.jpg
+eu-506	FC Counia Mawmaw	No matching full-size image
+eu-507	Team HB	No matching full-size image
+eu-508	Electium eS B	Saved 400x400 https://images.start.gg/images/team/3223434/image-acf37351f9f60d1c0ef750d3ac8cfbb0-optimized.png
+eu-509	Reverb's team	No matching full-size image
+eu-510	OH GANG	No matching full-size image
+eu-511	Rocket Dojo	No matching full-size image
+eu-512	Electium eS G	Saved 400x400 https://images.start.gg/images/team/3224726/image-d1df879a388482884eb0972db663013a-optimized.png
+eu-513	les fruits	No matching full-size image
+eu-514	PaNier Delice	Saved 320x344 https://images.start.gg/images/team/3210926/image-ffdb6c8b563a2cc9b7287cf82640a55b-optimized.png
+eu-515	Become Legends	Saved 384x384 https://images.start.gg/images/team/3223740/image-46f71542b8633e268f456d1a4b302498-optimized.webp
+eu-516	regnum4games Elite	Saved 480x480 https://images.start.gg/images/team/2448458/image-11bc1ffd2659d416f56a0074fcf2fd36-optimized.png
+eu-517	Al barkah	No matching full-size image
+eu-518	Baguette Dragon	No matching full-size image
+eu-519	Antonio Recio	No matching full-size image
+eu-520	KEP KREW	No matching full-size image
+eu-521	Roman bananas	No matching full-size image
+eu-522	good question homie	No matching full-size image
+eu-523	Asnero eSports II	Saved 256x256 https://images.start.gg/images/team/3129900/image-f3b0d38c2e7857c2a69a62221e45aa31-optimized.png
+eu-524	Synergy Esport	No matching full-size image
+eu-525	Team Desire	Saved 320x320 https://images.start.gg/images/team/3213235/image-3d48a129e4e846955108766ef5c87aa1-optimized.png
+eu-526	On est là ça suffit	No matching full-size image
+eu-527	Ghent	No matching full-size image
+eu-528	whatever	No matching full-size image
+eu-529	Oryx	No matching full-size image
+eu-530	Cierzo Academy	Saved 300x227 https://images.start.gg/images/team/3213467/image-a174f1d31b583768cc904743f805b61d-optimized.png
+eu-531	We Overslept	Saved 220x274 https://images.start.gg/images/team/3224658/image-67ca79cfe3634d3b756aa9ef647f9f5d-optimized.jpg
+eu-532	Karhujen kopla	Saved 569x320 https://images.start.gg/images/team/3212069/image-2f97f3fcdaf7e2e1249fe53587d871c4-optimized.png
+eu-533	Iberos	No matching full-size image
+eu-534	ISR	No matching full-size image
+eu-535	Nautic B	No matching full-size image
+eu-536	Throat Goats	No matching full-size image
+eu-537	The Big Three.	No matching full-size image
+eu-538	3DG NoBoostSlowi	Saved 320x320 https://images.start.gg/images/team/3195210/image-ef53d9922fef8e9d0fa07c74f09cf00a-optimized.png
+eu-539	La Guilde	No matching full-size image
+eu-540	Nopepperoid	No matching full-size image
+eu-541	AAM Esports	No matching full-size image
+eu-542	Rhovyx Error	Saved 480x480 https://images.start.gg/images/team/3225094/image-31d219e5a4d12e5c09f8b48d58ed38a9-optimized.png
+eu-543	Boulickers	Saved 320x320 https://images.start.gg/images/team/3216498/image-66bf83fb548f2fa2998ecebdd534fd40-optimized.jpg
+eu-544	PxR Sith	No matching full-size image
+eu-545	Triple Trouble	No matching full-size image
+eu-546	R.I.M	No matching full-size image
+eu-547	HSP ACADEMY B	No matching full-size image
+eu-548	Lightning E-sport	No matching full-size image
+eu-549	Curveball Cartel	Saved 320x330 https://images.start.gg/images/team/3216911/image-b9489dc347cffe03987818b053e93bb8-optimized.jpg
+eu-550	Shadow force	No matching full-size image
+eu-551	UL	No matching full-size image
+eu-552	TITAN TEAM	No matching full-size image
+eu-553	Artificial Team	Saved 1280x853 https://images.start.gg/images/team/2890133/image-174396979a86283de1060ed23a32ebe7-optimized.png
+eu-554	Tom Pearls	No matching full-size image
+eu-555	Greecy Flavourless Baguetti	Saved 480x480 https://images.start.gg/images/team/3010873/image-cb5977ffbe958da0cf2c01d799ae6b41-optimized.png
+eu-556	Taco Rebellion	No matching full-size image
+eu-557	THEskittles	No matching full-size image
+eu-558	NO FAKE JUST MISS-2	No matching full-size image
+eu-559	NISH COUZ TEAM	No matching full-size image
+eu-560	Ctrl Alt Défaite	No matching full-size image
+eu-561	Final Form (FFM)	Saved 480x320 https://images.start.gg/images/team/3213514/image-130ccd31052371f136015e0d128dbac1-optimized.png
+eu-562	Lock In Tm8	No matching full-size image
+eu-563	The Arthystical Black Sheep	No matching full-size image
+eu-564	Akuku	No matching full-size image
+eu-565	Lightning Light Esports	Saved 320x320 https://images.start.gg/images/team/3216896/image-22528bcf2f03a99b3a3b8cab0bfcda3c-optimized.png
+eu-566	Gardeners	Saved 320x320 https://images.start.gg/images/team/3212132/image-a9b1dba138e213a7d9ce4c30d472d26a-optimized.png
+eu-567	austrian force academy	No matching full-size image
+eu-568	Team Gremory	No matching full-size image
+eu-569	moskoog	No matching full-size image
+eu-570	NameLess E-Sports	No matching full-size image
+eu-571	SP Satyr	Saved 550x480 https://images.start.gg/images/team/3219190/image-715ac4fbee9d225b653f0d8a15133019-optimized.jpg
+eu-572	Apex Genesis Exotics	Saved 573x480 https://images.start.gg/images/team/3055174/image-08aadeddad98728090fd2ad83b4ccf8c-optimized.png
+eu-573	Shabab Rocket	No matching full-size image
+eu-574	KESITOX	Saved 1024x1024 https://images.start.gg/images/team/2763542/image-da04ec6d4e40d3adf60f987060038fad-optimized.png
+eu-575	Atlantic RL	No matching full-size image
+eu-576	ASTRA	No matching full-size image
+eu-577	The 6m Deniers	Saved 498x414 https://images.start.gg/images/team/3224421/image-5df391035df449c519fba87ec5f34871-optimized.png
+eu-578	The Last Night	No matching full-size image
+eu-579	Luftverkehrskontrolle	No matching full-size image
+eu-580	Lumina esport (Astra)	Saved 480x480 https://images.start.gg/images/team/3224710/image-db9d39bada8e0cf4e8efce119863c7b3-optimized.png
+eu-581	Raddia Dictator	Saved 320x320 https://images.start.gg/images/team/3212658/image-c310fd8af4939d3a7ce2d51c6bc39897-optimized.jpg
+eu-582	AERYX	No matching full-size image
+eu-583	Sunrise	Saved 168x299 https://images.start.gg/images/team/1876735/image-30825bdc3a495892f243a6cf673d8834-optimized.jpg
+eu-584	CTT	No matching full-size image
+eu-585	Blindspot	No matching full-size image
+eu-586	OVGU REAPERS	Saved 625x480 https://images.start.gg/images/team/3088017/image-58dc9fcf7489edc1e6df13382ba6e54c-optimized.jpg
+eu-587	Los Chicos	No matching full-size image
+eu-588	Los Multiculturales	Saved 320x320 https://images.start.gg/images/team/3211739/image-e84b6304a668fa8c9b258e65b839e076-optimized.png
+eu-589	Kassadinha2's team	No matching full-size image
+eu-590	TMate	Saved 300x300 https://images.start.gg/images/team/3222248/image-6c45d30135d8d3a82b0df84d80ef08be-optimized.png
+eu-591	Raze Esport	No matching full-size image
+eu-592	NoBak	Saved 480x480 https://images.start.gg/images/team/3224426/image-ddf7cefb871518ec8a6739f31d8a08d2-optimized.png
+eu-593	3DG Seahwaks	Saved 300x300 https://images.start.gg/images/team/3225549/image-cea05ed0a139af4ea5aaadef33654c26-optimized.png
+eu-594	ODL Esports	No matching full-size image
+eu-595	GIOGGIO AMMANI ESPORTS	No matching full-size image
+eu-596	No Fake Just Miss	No matching full-size image
+eu-597	SJK	No matching full-size image
+eu-598	Nafe	Saved 480x480 https://images.start.gg/images/team/3199097/image-d3f533075a3fb12e51723a777f123c03-optimized.png
+eu-599	SBF	No matching full-size image
+eu-600	tiktokerki	No matching full-size image
+eu-601	HSP Academy A-1	No matching full-size image
+eu-602	DOMUS Astra	Saved 480x480 https://images.start.gg/images/team/3223830/image-31b608ff38cd27c116a8948ec02d4b57-optimized.png
+eu-603	Cordon Bleu Penders	No matching full-size image
+eu-604	Bracelet électronique	No matching full-size image
+eu-605	Golden Snitch	Saved 1501x1501 https://images.start.gg/images/team/2683689/image-59d61e278d168555e678377c7fb475f4-optimized.png
+eu-606	London Legion	No matching full-size image
+eu-607	Pulpe Clan	No matching full-size image
+eu-608	Team UKI	Saved 320x320 https://images.start.gg/images/team/2448919/image-6db6a1dad033caf7fceee1023f240d60-optimized.png
+eu-609	Chill Guys-1	No matching full-size image
+eu-610	Sklejka	Saved 266x180 https://images.start.gg/images/team/3224833/image-11c25e4cdfb633bd776bc939e822fb92-optimized.webp
+eu-611	Canarios	No matching full-size image
+eu-612	AEROWISP ESPORTS	No matching full-size image
+eu-613	VANTAGE	Saved 247x323 https://images.start.gg/images/team/3222858/image-7ce182f776154b4a5ddf3a785f9a933b-optimized.png
+eu-614	RLS	No matching full-size image
+eu-615	HATED	Saved 480x480 https://images.start.gg/images/team/3225036/image-8536d1124246a5a55a9935d3aea85553-optimized.jpg
+eu-616	Zok corp	No matching full-size image
+eu-617	DOSE	Saved 1024x1024 https://images.start.gg/images/team/2882186/image-dbd3072dc876f8b882b9a88f2b6bb02b-optimized.png
+eu-618	One Piece	Saved 320x711 https://images.start.gg/images/team/3210706/image-feb8c155e3734e977965fb63dabf7564-optimized.jpg
+eu-619	Apex Genesis Vanguard	No matching full-size image
+eu-620	2goats1joe-1	No matching full-size image
+eu-621	Trinity	Saved 500x480 https://images.start.gg/images/team/3225678/image-76f701ff809c122f363295a4cb77e8be-optimized.jpg
+eu-622	ZeroX	Saved 480x480 https://images.start.gg/images/team/3224473/image-e6164839001e16c74f6ca031b2a7163e-optimized.png
+eu-623	LD Legacy	Saved 480x480 https://images.start.gg/images/team/3225340/image-3733d74837935480a146e5274531e97a-optimized.png
+eu-624	MFR	Saved 960x480 https://images.start.gg/images/team/2524527/image-029475ae055b71311056b91ad5ecd048-optimized.png
+eu-625	Garu karosszéria	No matching full-size image
+eu-626	SBQ	No matching full-size image
+eu-627	Gorpus	No matching full-size image
+eu-628	7&7 Frost	Saved 500x500 https://images.start.gg/images/team/2716791/image-fb6bd7e92c5ece858e280f64a7a6ceb2-optimized.png
+eu-629	les mécréants	No matching full-size image
+eu-630	ATOM VDC	No matching full-size image
+eu-631	TAP sports	No matching full-size image
+eu-632	Team W1n	Saved 480x480 https://images.start.gg/images/team/3224962/image-d00f9518f1450b91938267aa324730f3-optimized.png
+eu-633	PxR Heisenberg	No matching full-size image
+eu-634	Novaris Esports	Saved 432x578 https://images.start.gg/images/team/2509674/image-e7bc9967987b0c39e5756eff64bbd408-optimized.png
+eu-635	Los Picha	No matching full-size image
+eu-636	Wiertarka spalinowa	No matching full-size image
+eu-637	MKD	No matching full-size image
+eu-638	GKG	No matching full-size image
+eu-639	The Unemployed	No matching full-size image
+eu-640	Wwarden	No matching full-size image
+eu-641	Golditos	Saved 480x320 https://images.start.gg/images/team/3209434/image-6d7ee6f3d28659a6d79e72af3d662365-optimized.png
+eu-642	last min	Saved 460x575 https://images.start.gg/images/team/3225753/image-0f75df56ffb378c33cdd547f3d9530a1-optimized.jpg
+eu-643	apex genesis	No matching full-size image
+eu-644	Blackfennec Glazing	Saved 320x320 https://images.start.gg/images/team/3211475/image-d3b21b6b05d61f8f0e72e98149a0f1c0-optimized.png
+eu-645	whiff merchants	No matching full-size image
+eu-646	HandicapRL	No matching full-size image
+eu-647	Tuga Esports	Saved 612x408 https://images.start.gg/images/team/3025252/image-7948522a6e681cc865d625d1ff3bfdbc-optimized.png
+eu-648	cl4sh on top	No matching full-size image
+eu-649	RECKON	No matching full-size image
+eu-650	CKF	Saved 320x368 https://images.start.gg/images/team/3215019/image-41dd9d25025b27da6474232d80967470-optimized.png
+eu-651	HORYA	No matching full-size image
+eu-652	Keilat	No matching full-size image
+eu-653	Void clan	Saved 1177x942 https://images.start.gg/images/team/2253579/image-be4c3b1f5b52027447980c37b91b85c4-optimized.png
+eu-654	Palomeros	No matching full-size image
+eu-655	LAS TEAM	No matching full-size image
+eu-656	Burger Burger Big Mac	No matching full-size image
+eu-657	No Fake Just Miss-1	No matching full-size image
+eu-658	Passenger Princess’s	No matching full-size image
+eu-659	PsychoTacosAddict	Saved 480x620 https://images.start.gg/images/team/3219061/image-b9597ac599528c03c0929c0ddb24d19e-optimized.jpg
+eu-660	ARDOR CREW	Saved 542x480 https://images.start.gg/images/team/3222620/image-670deffbdb48ddc61221ff083b9f8ba4-optimized.jpg
+eu-661	SKS	Saved 480x320 https://images.start.gg/images/team/3216660/image-6152c91385e66780a153487894552348-optimized.png
+eu-662	Drakvenesports	Saved 569x320 https://images.start.gg/images/team/3208997/image-337133349796c3c8cd540b43d7df16fa-optimized.png
+eu-663	NPO RL	Saved 500x500 https://images.start.gg/images/team/2876534/image-09268fa53d2e8b82a4862d5e342ca8d3-optimized.png
+eu-664	xs family	No matching full-size image
+eu-665	supersonic shadows	Saved 480x480 https://images.start.gg/images/team/3212661/image-5bac5acb993a41a26ea3bc7a6a926cb4-optimized.png
+eu-666	Weird Car Guys	No matching full-size image
+eu-667	squrcz	No matching full-size image
+eu-668	Team Rosè	Saved 506x480 https://images.start.gg/images/team/3214229/image-be412f102159419a1b2fa04ff351a012-optimized.jpg
+eu-669	Trabalhadores da obra	No matching full-size image
+eu-670	Neuille Corp	No matching full-size image
+eu-671	Elora	Saved 1080x1080 https://images.start.gg/images/team/2921865/image-61faaa88c80d988c7684ee79bb4f10be-optimized.png
+eu-672	No Licensed Drivers	No matching full-size image
+eu-673	mal dies mal das	No matching full-size image
+eu-674	Team Phase	No matching full-size image
+eu-675	Space Corp	Saved 560x480 https://images.start.gg/images/team/3224691/image-acddb0aa7b28f361048e37e75d8d0dee-optimized.png
+eu-676	Exerticus	Saved 320x320 https://images.start.gg/images/team/2683196/image-de3d03a882b0891d5daa342a20e5e0b0-optimized.jpg
+eu-677	SP F.Blitz	Saved 180x188 https://images.start.gg/images/team/3222509/image-4006b3271c7f24430a605e545105d9e1-optimized.jpg
+eu-678	Boost Before Ball	No matching full-size image
+eu-679	Emperior eSports	No matching full-size image
+eu-680	ReplayLabs	Saved 480x480 https://images.start.gg/images/team/3222971/image-6e2c5bcc377124f55e31bf3796c11fad-optimized.png
+eu-681	CNS	No matching full-size image
+eu-682	WhiteDragon	No matching full-size image
+eu-683	Revault Esports	No matching full-size image
+eu-684	NovaCore	Saved 480x720 https://images.start.gg/images/team/3224857/image-c3bec1e6fb885d1731199df6e8e4a793-optimized.png
+eu-685	Shadow Unite	Saved 635x678 https://images.start.gg/images/team/2882768/image-6fc904172bd1f3492f057f9e98f73142-optimized.jpg
+eu-686	Honored	No matching full-size image
+eu-687	Team Baller	No matching full-size image
+eu-688	Altarion Esports (eclipse)	Saved 480x494 https://images.start.gg/images/team/3208636/image-513f2532c4eedd10f600e592a314d50b-optimized.png
+eu-689	Noxera eSport	No matching full-size image
+eu-690	Good Game	No matching full-size image
+eu-691	Bonzai	Saved 320x451 https://images.start.gg/images/team/3214196/image-f3f9519005f73cf350c7dac4f11851a4-optimized.png
+eu-692	Evil Mates	No matching full-size image
+eu-693	paleta	No matching full-size image
+eu-694	K-Team	No matching full-size image
+eu-695	La Meute RC	Saved 320x365 https://images.start.gg/images/team/2873709/image-28459f246c114eb548532c5a043ba25d-optimized.jpg
+eu-696	JOVA Clarity Esport	No matching full-size image
+eu-697	Limitless Esports	Saved 324x320 https://images.start.gg/images/team/3212136/image-0e62a8775e53b2522ea4f8aea306ed5a-optimized.jpg
+eu-698	YCK	No matching full-size image
+eu-699	big mac enjoyers	No matching full-size image
+eu-700	APFSDS	No matching full-size image
+eu-701	Vision	No matching full-size image
+eu-702	Vorpal Esport	No matching full-size image
+eu-703	101%	No matching full-size image
+eu-704	Ionik V	No matching full-size image
+eu-705	Polaris Gaming	No matching full-size image
+eu-706	ZyberCorp Esports	Saved 483x480 https://images.start.gg/images/team/3219357/image-06708986bbc4287fb31f8d52b71e5071-optimized.png
+eu-707	Trap Boys	No matching full-size image
+eu-708	Leganés RL	Saved 587x320 https://images.start.gg/images/team/3217718/image-f99986241b6ff2d4685267cef7fa32f0-optimized.jpg
+eu-709	White Star line	Saved 480x480 https://images.start.gg/images/team/3223314/image-ad6e34c584b535615a4bd44f949b4469-optimized.webp
+eu-710	team CYBER	No matching full-size image
+eu-711	WBC	No matching full-size image
+eu-712	GC MENTAL	Saved 256x256 https://images.start.gg/images/team/2795795/image-35fdaa853b9040672b2986038836be67-optimized.png
+eu-713	Pitogyro	No matching full-size image
+eu-714	AOL	No matching full-size image
+eu-715	BRUH	No matching full-size image
+eu-716	RHY CHAOS	No matching full-size image
+eu-717	Genesis 1x	Saved 678x452 https://images.start.gg/images/team/3210123/image-0a3f79d3910ba051083f98d8def33c74-optimized.jpg
+eu-718	MRV	No matching full-size image
+eu-719	Casually Better	Saved 480x480 https://images.start.gg/images/team/3225597/image-159391408d22779237ceef1dbcb655db-optimized.jpg
+eu-720	Peanut Butter Jelly Time	Saved 500x500 https://images.start.gg/images/team/3013997/image-bbb712c06dd68aeb5ab4984ccb522f34-optimized.jpg
+eu-721	Big Woo	Saved 406x408 https://images.start.gg/images/team/3225486/image-a150cd4f5ba500b73cd45028a415e8fd-optimized.png
+eu-722	The Mediatok Alliance	Saved 539x480 https://images.start.gg/images/team/3222427/image-5906b8fcf5cca20ad740b1204ddfd1be-optimized.webp
+eu-723	pasta al ragu	No matching full-size image
+eu-724	Fear our Pops	Saved 600x480 https://images.start.gg/images/team/3224182/image-6094a0315061772c152714fc1605085d-optimized.png
+eu-725	CRUSTACIO CRUJIENTE	No matching full-size image
+eu-726	BPS	No matching full-size image
+eu-727	LKR	No matching full-size image
+eu-728	Nova esport	Saved 320x320 https://images.start.gg/images/team/3208632/image-d13fa7ac1b9466231e9e785cd4664c26-optimized.png
+eu-729	Lunaria Esport	Saved 314x314 https://images.start.gg/images/team/3215822/image-1a59ea16b35636c653cef3ab79df36b6-optimized.jpg
+eu-730	4Fun	No matching full-size image
+eu-731	Newcomers	No matching full-size image
+eu-732	Obesiktas B	Saved 480x480 https://images.start.gg/images/team/3222253/image-0b2a45dff5e00aae72d3872044515d7a-optimized.jpg
+eu-733	Stół z Powyłamywanymi Nogami	No matching full-size image
+eu-734	Team MT	No matching full-size image
+eu-735	Claire de Lune	Saved 480x480 https://images.start.gg/images/team/3221501/image-2881a84e245ae4dfa8f7edbdf8ce84e2-optimized.png
+eu-736	Free Title	No matching full-size image
+eu-737	Nie Pojem	No matching full-size image
+eu-738	Octane Fuel Gaming	Saved 510x539 https://images.start.gg/images/team/2767761/image-73f8479be77b36924acf0ed7e52abdbf-optimized.png
+eu-739	Arqon	Saved 336x320 https://images.start.gg/images/team/3212244/image-60743d509c696d6d5b8e770120434174-optimized.png
+eu-740	Bums	No matching full-size image
+eu-741	NBR	No matching full-size image
+eu-742	Team Vortex	No matching full-size image
+eu-743	On the top	No matching full-size image
+eu-744	Low Cortisol Bellakos	Saved 320x320 https://images.start.gg/images/team/3209167/image-c529a2d27295240a79731c720ab97ad2-optimized.webp
+eu-745	Academy Show Esport	Saved 322x320 https://images.start.gg/images/team/3209574/image-bf7b57ff4e9661bf99e60371320f369c-optimized.png
+eu-746	No Fake Just Miss-2	Saved 480x480 https://images.start.gg/images/team/3224734/image-073496ef9f48f3669b4eff74d0aaa4dd-optimized.png
+eu-747	N4tty Esports	Saved 140x148 https://images.start.gg/images/team/3224236/image-9c709f7fc24079e9a7e24407112f9f7b-optimized.jpg
+eu-748	Noxious	Saved 1650x1134 https://images.start.gg/images/team/2716982/image-2139208513ac717f87c21f1b527a4e1c-optimized.png
+eu-749	Triple amenaza	Saved 320x320 https://images.start.gg/images/team/3040317/image-85f03f53a9f8c5759e53345dc9b7a3b5-optimized.png
+eu-750	KSB	No matching full-size image
+eu-751	Fenrir	No matching full-size image
+eu-752	sons of stick	Saved 1024x1024 https://images.start.gg/images/team/2842305/image-4ba311f43803f5e80d8be13d317f7fb9-optimized.png
+eu-753	Shawerma	No matching full-size image
+eu-754	The Killierz	No matching full-size image
+eu-755	Geordie Giants	No matching full-size image
+eu-756	e7d	No matching full-size image
+eu-757	Panique au Plafond	No matching full-size image
+eu-758	M7byn 67	No matching full-size image
+eu-759	Nova Esports	No matching full-size image
+eu-760	Wooden Spoon Limited	No matching full-size image
+eu-761	Team Kairos	No matching full-size image
+eu-762	Team Nexus	Saved 487x480 https://images.start.gg/images/team/3215490/image-351da80ccd88eed08798ab8e76da3b68-optimized.png
+eu-763	Blocus Modbus	Saved 225x225 https://images.start.gg/images/team/3216577/image-ea275c0a3d9bf04ade26474ef16a3ed3-optimized.png
+eu-764	Team Nitroze	Saved 480x480 https://images.start.gg/images/team/3220632/image-ad9725d2ce32212807daeb675dd7ff50-optimized.png
+eu-765	Saluuuut	No matching full-size image
+eu-766	KRYSA ESPORTS	No matching full-size image
+eu-767	Paskosen kipinä esport	No matching full-size image
+eu-768	Tini Ninja Rats	Saved 1572x1636 https://images.start.gg/images/team/3005734/image-24ed523252306e6342405e7d560ca529-optimized.jpg
+eu-769	GET UALED	No matching full-size image
+eu-770	Eclipse	Saved 481x480 https://images.start.gg/images/team/3225601/image-59bfdba5322f46ea5a00fe7e6cd57186-optimized.jpg
+eu-771	OskiRL	No matching full-size image
+eu-772	7LTITA team	No matching full-size image
+eu-773	Maghreb esports	No matching full-size image
+eu-774	ESPORT LEMELE	Saved 480x576 https://images.start.gg/images/team/3223119/image-2325198a8b458020678303ff4eb5c749-optimized.jpg
+eu-775	Atropelleiros	No matching full-size image
+eu-776	Nexus	Saved 480x480 https://images.start.gg/images/team/3225630/image-5425c59097f4caa851a8efa57a9d8f77-optimized.jpg
+eu-777	WWW	No matching full-size image
+eu-778	RG Twilight	No matching full-size image
+eu-779	yes i miss no fake	No matching full-size image
+eu-780	G2 x C&K	No matching full-size image
+eu-781	jajeczka fc	No matching full-size image
+eu-782	MTBT	No matching full-size image
+eu-783	Moon Walkers	Saved 320x320 https://images.start.gg/images/team/3208583/image-8e391ddbf3b364376e19dcc243ff4d13-optimized.jpg
+eu-784	Fluorite Esports	No matching full-size image
+eu-785	Caked up Caveliers	No matching full-size image
+eu-786	Errand Boys	No matching full-size image
+eu-787	Anchoa eSports	Saved 491x480 https://images.start.gg/images/team/3222112/image-4b4c5ea1048f89cf2e7ae80e6ed82a9c-optimized.png
+eu-788	PxR Venom	Saved 320x427 https://images.start.gg/images/team/3208666/image-3f7cc1aca1bebb90ee21d8202de8b057-optimized.png
+eu-789	Buxton defenders	No matching full-size image
+eu-790	Road to Title	Saved 320x386 https://images.start.gg/images/team/3211377/image-e49b5a825aa40ba85edce1d559f57c34-optimized.png
+eu-791	Lostres12345	No matching full-size image
+eu-792	iNeRT	Saved 612x408 https://images.start.gg/images/team/3199041/image-8edde0104436c82824a641791dfcb38a-optimized.png
+eu-793	MR8	No matching full-size image
+eu-794	Touché Noir	Saved 533x320 https://images.start.gg/images/team/3216127/image-f613db2b8239462034f5f300fc45c28b-optimized.jpg
+eu-795	Team Mind Second main	Saved 480x480 https://images.start.gg/images/team/3224673/image-d22897deeeed14ff0f3f4f69f9e9fc42-optimized.png
+eu-796	Kamikaze	Saved 320x397 https://images.start.gg/images/team/2220250/image-2e0b1a723d69d1088dae145bdc6b5910-optimized.png
+eu-797	Kors R Esport	Saved 320x320 https://images.start.gg/images/team/3211897/image-d57e1f74d3c873516f69dd72079c4a3e-optimized.png
+eu-798	Covadongä	No matching full-size image
+eu-799	Bmw	No matching full-size image
+eu-800	Duxx RL	Saved 320x320 https://images.start.gg/images/team/3212673/image-cb250adc82c7a66cb214f004571bb9da-optimized.png
+eu-801	Kovalt Rocket Core (KRC)	Saved 480x1038 https://images.start.gg/images/team/3208992/image-c09f2491a96f70206574ddc64aacf221-optimized.png
+eu-802	The ragebaiters	No matching full-size image
+eu-803	Psy od Renty	Saved 320x320 https://images.start.gg/images/team/3090994/image-a28a9301fdd272e8b41ff09eea86f854-optimized.jpg
+eu-804	La Subsistance	Saved 320x320 https://images.start.gg/images/team/2420093/image-4ef2c69708a8047b5b4cb388e30b81fc-optimized.png
+eu-805	MHRL	No matching full-size image
+eu-806	Pinguteam	No matching full-size image
+eu-807	Potato E-Sports	No matching full-size image
+eu-808	NG Ascenders	No matching full-size image
+eu-809	Breizh Legacy	No matching full-size image
+eu-810	ATM	No matching full-size image
+eu-811	QWQ	No matching full-size image
+eu-812	HSP Academy A	No matching full-size image
+eu-813	NavySeals	No matching full-size image
+eu-814	MILK HUNTERS 420	Saved 1024x1024 https://images.start.gg/images/team/2320676/image-0b443c5fc4b24463691fc966ece5b4d0-optimized.jpg
+eu-815	Minavo de kiev	Saved 486x480 https://images.start.gg/images/team/3224902/image-13c2deeecdc7849bf4c71a54389619ed-optimized.jpg
+eu-816	Sosig Roll FC	No matching full-size image
+eu-817	Extra Gaming	No matching full-size image
+eu-818	Yuta e-sport	Saved 183x189 https://images.start.gg/images/team/3209909/image-be81356947cece166214c6ef4b2735f3-optimized.png
+eu-819	Voidline	No matching full-size image
+eu-820	FC WE TRIED	Saved 320x320 https://images.start.gg/images/team/3208573/image-023cc58c64aec0753402a0361b30a8d6-optimized.png
+eu-821	GOAT ESPORT	No matching full-size image
+eu-822	SP Phantom	No matching full-size image
+eu-823	table salt	Saved 602x602 https://images.start.gg/images/team/2337886/image-1c7b084be0e58f943bb954d1e1e1faf8-optimized.png
+eu-824	Paletones	Saved 587x320 https://images.start.gg/images/team/3209319/image-b8da19d3b4994436c5b62d3b36ceffaf-optimized.jpg
+eu-825	Karmine Porc	No matching full-size image
+eu-826	MALAGUISTASFC	No matching full-size image
+eu-827	Frotti Frottas	Saved 480x480 https://images.start.gg/images/team/3224489/image-438c9c3ee9af3c1296fad6a06df62e05-optimized.png
+eu-828	SSC Napoli	No matching full-size image
+eu-829	The Kwigglers	Saved 2000x2000 https://images.start.gg/images/team/3020843/image-5a03d239d87bcbc17d5f63607873d715-optimized.png
+eu-830	Cromosomicals	Saved 640x480 https://images.start.gg/images/team/3218976/image-fbdb0840fdc35272f81f62cfc010963f-optimized.jpg
+eu-831	MONOS PERJUDICADOS	No matching full-size image
+eu-832	f band + i band	Saved 498x480 https://images.start.gg/images/team/3210710/image-484fbc4f353cac2578083a7751dc8306-optimized.jpg
+eu-833	Team jade	Saved 320x324 https://images.start.gg/images/team/3208560/image-70722a2e489b79d4dc1c3d4101e3cc56-optimized.jpg
+eu-834	Austrian Force Ersatzbank	Saved 480x480 https://images.start.gg/images/team/3220671/image-e3c4053a54a652f993ea0c77b862aa23-optimized.jpg
+eu-835	ComebCk	No matching full-size image
+eu-836	MMZ	No matching full-size image
+eu-837	nebulx e-sports	No matching full-size image
+eu-838	BBV	No matching full-size image
+eu-839	OHKO	No matching full-size image
+eu-840	Team BR	No matching full-size image
+eu-841	MVP	No matching full-size image
+eu-842	Ana meeyt	No matching full-size image
+eu-843	Team FlyHigh	Saved 392x392 https://images.start.gg/images/team/3211511/image-358af11a9a7405ef4694107c28fed706-optimized.jpg
+eu-844	BravoSix eSports	Saved 480x480 https://images.start.gg/images/team/3149406/image-2374eb1de78448dcb887516435033c61-optimized.png
+eu-845	Ninis 0 job	Saved 320x374 https://images.start.gg/images/team/3209055/image-2e57b54d8f17f75fb522f0673625f378-optimized.jpg
+eu-846	E'2Ms	Saved 775x480 https://images.start.gg/images/team/3207022/image-38c9d66790080a88786f889ab4c85601-optimized.png
+eu-847	4letters	Saved 569x320 https://images.start.gg/images/team/3210236/image-ce3abfcc4a9fb9b79d91a8d3c12b86bb-optimized.png
+eu-848	Gadir Esports	Saved 1024x1024 https://images.start.gg/images/team/2674538/image-16147128485cedb85744e3f7b992e38c-optimized.png
+eu-849	Les Trois Poteaux	Saved 320x320 https://images.start.gg/images/team/3215263/image-0fae63f107f83b6a75d89b59970ee1ff-optimized.png
+eu-850	Cierzo Esports	Saved 412x407 https://images.start.gg/images/team/2293741/image-f29098916616869e9c40900c0fe4b407-optimized.png
+eu-851	Ophion E-sports	No matching full-size image
+eu-852	TFC	No matching full-size image
+eu-853	Cornish Catboys	No matching full-size image
+eu-854	Munkanélküliek eSport Team	Saved 880x480 https://images.start.gg/images/team/3217522/image-3492ac50265d0a2b2409bebf871d8e65-optimized.jpg
+eu-855	ZRA Magnifique	Saved 2000x2100 https://images.start.gg/images/team/3190627/image-3ab37b0dea1154dfdd47774f44cf3ef2-optimized.png
+eu-856	EUSBTJ	No matching full-size image
+eu-857	Team Titan	Saved 320x320 https://images.start.gg/images/team/3213244/image-6bc5124258c639702ce29ccb66455c15-optimized.jpg
+eu-858	Ceuta Defenders	No matching full-size image
+eu-859	Ctrl Alt Defeat	No matching full-size image
+eu-860	RADNICKI KG ESPORTS	Saved 480x480 https://images.start.gg/images/team/3214955/image-7cf414af2dfe0182d9b4579d4d3900ad-optimized.jpg
+eu-861	UAB Esports	No matching full-size image
+eu-862	NOXIAN ESPORT	No matching full-size image
+eu-863	Cortiños	No matching full-size image
+eu-864	ORX	No matching full-size image
+eu-865	Red RUBY	Saved 450x450 https://images.start.gg/images/team/1944937/image-e060cfa9722596a4b30b1a5aa4bb9203-optimized.jpg
+eu-866	MJC	Saved 480x480 https://images.start.gg/images/team/3225636/image-b7fc6e404537e0e8398f9579618341d5-optimized.png
+eu-867	Oblivion Esports	Saved 480x853 https://images.start.gg/images/team/3223818/image-87ff4921235539e7088478a73856a84c-optimized.jpg
+eu-868	worldss	No matching full-size image
+eu-869	Simply Relentless	No matching full-size image
+eu-870	NGCP TEAM	No matching full-size image
+eu-871	SR ESPOIR	No matching full-size image
+eu-872	3DG Desire	Saved 256x256 https://images.start.gg/images/team/3223994/image-9379979dfce3679a0e6146c99828fcbe-optimized.png
+eu-873	Team Mentality	No matching full-size image
+eu-874	poczekaj	No matching full-size image
+eu-875	KoulaCorp	Saved 480x480 https://images.start.gg/images/team/3224008/image-dd7325120b2a5e3cf6b5db8574950c1a-optimized.png
+eu-876	The Republic Of The Four Chairs	Saved 480x480 https://images.start.gg/images/team/3213897/image-16274be8d3fdc82eee9d3a88e3ec166b-optimized.png
+eu-877	HeX9 Team	Saved 320x320 https://images.start.gg/images/team/3217116/image-f87e6c6c42eb67a01aca70afc1976e1f-optimized.png
+eu-878	Black Pill	Saved 1200x630 https://images.start.gg/images/team/3017068/image-38965d91a4853c331ede5eadf03a261c-optimized.jpg
+eu-879	TIRA Y REZA	No matching full-size image
+eu-880	Lardon fc	Saved 320x320 https://images.start.gg/images/team/3216778/image-4d812532810070bc87c4314b0869f27b-optimized.png
+eu-881	Vortex	No matching full-size image
+eu-882	Eskleboss	No matching full-size image
+eu-883	Nova Apex	Saved 1254x1254 https://images.start.gg/images/team/3159923/image-ef1bd65fdfc1039001ab05d4e3e143be-optimized.png
+eu-884	nan bread	Saved 320x320 https://images.start.gg/images/team/3212110/image-4eecc03201a25e2ba0f0c03c6a573aab-optimized.png
+eu-885	Strasbourg RL Club	Saved 480x481 https://images.start.gg/images/team/3213843/image-2cd0dd960ede23fa2a338885ffda2ebf-optimized.jpg
+eu-886	PHANTOM	No matching full-size image
+eu-887	FDL	No matching full-size image
+eu-888	Mango Bangos FC	Saved 320x320 https://images.start.gg/images/team/3020122/image-f4e6228ccf3f2886a660a04a916b2b24-optimized.png
+eu-889	Quantum-1	No matching full-size image
+eu-890	JNR	No matching full-size image
+eu-891	Team Phantoms	No matching full-size image
+eu-892	Washed Stars	No matching full-size image
+eu-893	Vectro AMS	No matching full-size image
+eu-894	Howls Esports	Rejected dimensions 4498x4498
+eu-895	La Plateforme	No matching full-size image
+eu-896	Electium eS	Saved 400x400 https://images.start.gg/images/team/3219232/image-2ef1ae7ce2a44d082042ff7a4c741cc1-optimized.png
+eu-897	Bitchless FC	No matching full-size image
+eu-898	Nexora-1	No matching full-size image
+eu-899	PapisSinPijama B	No matching full-size image
+eu-900	GiveWinPlease	No matching full-size image
+eu-901	Axumites	No matching full-size image
+eu-902	RSC Cuhh	No matching full-size image
+eu-903	Masters Salchichon	No matching full-size image
+eu-904	EX Team	Saved 320x320 https://images.start.gg/images/team/3215777/image-bb9c0da1d2c9d58a3d56fd943b07bbfe-optimized.png
+eu-905	FreeCompresas (1,96 m)	Saved 396x361 https://images.start.gg/images/team/3040331/image-ea2c840260fd178d43dec92f465de09f-optimized.png
+eu-906	NOVA	Saved 672x480 https://images.start.gg/images/team/3225651/image-ef6f28be1ff43d5149a6fabf0a60bc3d-optimized.jpg
+eu-907	Roentgen Rollers	No matching full-size image
+eu-908	Wataha	Saved 1024x1024 https://images.start.gg/images/team/2893177/image-3fe77e748cecce47a73112cf0bf0359a-optimized.png
+eu-909	VEYN esport	Saved 960x480 https://images.start.gg/images/team/3222892/image-6f95539093f10b968b2bb25dfdbf49c0-optimized.jpg
+eu-910	LarpLarpLarp	No matching full-size image
+eu-911	Ascend	Saved 320x320 https://images.start.gg/images/team/3209576/image-15ea0ff4d390ec4cbcdd171a79fc51b4-optimized.png
+eu-912	La Dinastia	No matching full-size image
+eu-913	Rl for Life	No matching full-size image
+eu-914	Emotionally Instable	No matching full-size image
+eu-915	Ullerne	No matching full-size image
+eu-916	Cotton Peekers	Saved 480x480 https://images.start.gg/images/team/3211576/image-65552ac95af6374f25fa358aed22f0b6-optimized.png
+eu-917	Amongoose esports	No matching full-size image
+eu-918	Team Infinity	Saved 853x480 https://images.start.gg/images/team/3219262/image-8562c840d94fe3fcbf03e562fb14dc8a-optimized.png
+eu-919	2008 problem	No matching full-size image
+eu-920	No Fake Just Miss	No matching full-size image
+eu-921	V7 esport	No matching full-size image
+eu-922	N1 Acid	No matching full-size image
+sam-01	PCS Stride	Saved 820x1117 https://liquipedia.net/commons/images/8/82/Project_Conquerors_lightmode.png
+sam-02	True Neutral	Saved 316x350 https://liquipedia.net/commons/images/4/47/True_Neutral_2020_lightmode.png
+sam-03	T18 Esports	Saved 1135x588 https://liquipedia.net/commons/images/3/37/T18_Esports_allmode.png
+sam-04	MIBR	Saved 3000x1198 https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png
+sam-05	BS+COMPETITION	Saved 806x721 https://liquipedia.net/commons/images/0/07/BS%2BCOMPETITION_allmode.png
+sam-06	Arrogantchi	No matching full-size image
+sam-07	Dynasty	No matching full-size image
+sam-08	parmiticos	No matching full-size image
+sam-09	ExOdreams	Saved 784x575 https://liquipedia.net/commons/images/0/0a/ExOdreams_allmode.png
+sam-10	Finishers Esports	Saved 939x549 https://liquipedia.net/commons/images/0/09/Finishers_allmode.png
+sam-11	No need memory	No matching full-size image
+sam-12	Atypical	Saved 466x482 https://liquipedia.net/commons/images/1/16/Atypical_2020.png
+sam-13	pobres team	No matching full-size image
+sam-14	Totem	No matching full-size image
+sam-15	BoDySplash	No matching full-size image
+sam-16	Dreamstation	Saved 518x491 https://liquipedia.net/commons/images/8/84/Dreamstation_2025_lightmode.png
+sam-17	VORTEX	No matching full-size image
+sam-18	AVID Esports	Saved 817x1080 https://liquipedia.net/commons/images/c/c6/AVID_Esports_allmode.png
+sam-19	teletubies	No matching full-size image
+sam-20	timezin	No matching full-size image
+sam-21	Eighty6 Esports	Saved 1155x1058 https://liquipedia.net/commons/images/1/1c/Eighty6_Esports_lightmode.png
+sam-22	Moonastery E-Sports	No matching full-size image
+sam-23	JOYA'S	Saved 2000x2000 https://liquipedia.net/commons/images/0/05/JOYA%27S_2025_lightmode.png
+sam-24	Losh Tresh	No matching full-size image
+sam-25	Anashe	No matching full-size image
+sam-26	Go to 2027	No matching full-size image
+sam-27	Corta Pa	No matching full-size image
+sam-28	farofeiros	No matching full-size image
+sam-29	bizaaarru RL	No matching full-size image
+sam-30	Triozin	No matching full-size image
+sam-31	cansacofc67	No matching full-size image
+sam-32	pluh	No matching full-size image
+sam-33	UNLOVED E-SPORTS	No matching full-size image
+sam-34	Bafacho Team	No matching full-size image
+sam-35	8KS	No matching full-size image
+sam-36	os sem earnings	No matching full-size image
+sam-37	The Boys	No matching full-size image
+sam-38	Bad Way	Saved 725x668 https://liquipedia.net/commons/images/4/4f/Bad_Way_lightmode.png
+sam-39	Sulistas	No matching full-size image
+sam-40	Last Hope slk	No matching full-size image
+sam-41	Redragon	No matching full-size image
+sam-42	jogadores de jogos	No matching full-size image
+sam-43	so caqui grandao	No matching full-size image
+sam-44	Allmyfellas	No matching full-size image
+sam-45	abacate	No matching full-size image
+sam-46	Baity challenge	No matching full-size image
+sam-47	jhon e 2 randoms	No matching full-size image
+sam-48	Skull Cracker	Saved 2434x3077 https://liquipedia.net/commons/images/d/d6/Skull_Cracker_allmode.png
+sam-49	seloko	No matching full-size image
+sam-50	Black Boost	Saved 435x285 https://liquipedia.net/commons/images/d/dd/Black_Boost_lightmode.png
+sam-51	Corta Pa	No matching full-size image
+sam-52	7T	No matching full-size image
+sam-53	Brassilentinos	No matching full-size image
+sam-54	Ademar Motta	No matching full-size image
+sam-55	Space 3	No matching full-size image
+sam-56	tsubasa e-sports	No matching full-size image
+sam-57	Four GC Group...	No matching full-size image
+sam-58	!!!	No matching full-size image
+sam-59	Familia Pani	No matching full-size image
+sam-60	nao tem doll	No matching full-size image
+sam-61	AQD	No matching full-size image
+sam-62	Skillz Team	No matching full-size image
+na-01	M80gg	Saved 1751x2000 https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png
+na-02	lsf	Saved 1088x571 https://liquipedia.net/commons/images/8/81/LSF_allmode.png
+na-03	WASSUP	Saved 864x678 https://liquipedia.net/commons/images/2/2c/WASSUP_allmode.png
+na-04	Tubby Troubles	No matching full-size image
+na-05	arancini	No matching full-size image
+na-06	Next2Nu Esports	Existing image
+na-07	Passion FC	No matching full-size image
+na-08	LOB	No matching full-size image
+na-12	1	Saved 242x500 https://liquipedia.net/commons/images/6/67/1_allmode.png
+na-11	Team Silenced	Saved 2824x2676 https://liquipedia.net/commons/images/8/8c/Team_Silenced_lightmode.png
+na-09	gulp	No matching full-size image
+na-10	PLAYHOUSE	No matching full-size image
+na-16	melekiyms burgers	Saved 3991x3052 https://liquipedia.net/commons/images/d/d2/Mel_Burgers_lightmode.png
+na-14	LSR	No matching full-size image
+na-15	NorthStar	Saved 320x320 https://images.start.gg/images/team/3216787/image-599f10eb4efb55366004c242a76e60a2-optimized.png
+na-13	Blackout	Saved 400x400 https://liquipedia.net/commons/images/5/54/BlackoutTeam.png
+na-17	Polars Redemption	No matching full-size image
+na-20	chiwiwis	Saved 322x339 https://images.start.gg/images/team/3013512/image-3a8985d98263307434a43528f804238a-optimized.png
+na-18	Space Bound Cowboys	Saved 2957x2244 https://liquipedia.net/commons/images/a/ae/Space_Bound_Cowboys_lightmode.png
+na-21	Cumberland-Parker tech	No matching full-size image
+na-19	ET	Saved 1320x1091 https://images.start.gg/images/team/2770489/image-00377cc98c5c94f9b53a20338aba48c6-optimized.jpg
+na-22	Lil Step Bros	Saved 496x466 https://liquipedia.net/commons/images/b/b2/Lil%27_Step_Bros_allmode.png
+na-23	krusty krab pziza	No matching full-size image
+na-26	Paw Patrollers	No matching full-size image
+na-27	goblinz	No matching full-size image
+na-24	Zero2One	Saved 1260x518 https://liquipedia.net/commons/images/4/43/Zero2One_2023_lightmode.png
+na-28	Dead End	No matching full-size image
+na-25	Inner Sircle	Saved 480x480 https://images.start.gg/images/team/3216211/image-5a5ea42f0068ebcfe236b46ae00b8e75-optimized.png
+na-29	Dimelo	No matching full-size image
+na-31	alr bro wtv	No matching full-size image
+na-32	Fromage SkouikSkouik	No matching full-size image
+na-30	AVID Esports Academy	Saved 817x1080 https://liquipedia.net/commons/images/a/ad/AVID_Esports_lightmode.png
+na-34	Dignitas Academy	No matching full-size image
+na-35	DRAYMOND DOWN THE LANEEEEEEEE!!!!!!!!	No matching full-size image
+na-38	smack salad	No matching full-size image
+na-40	CLRTY Esports	Saved 320x320 https://images.start.gg/images/team/3173077/image-ba352975a454a60047b85b6091fc12bd-optimized.png
+na-39	DNZ	No matching full-size image
+na-42	NTX Esports	Saved 400x409 https://liquipedia.net/commons/images/1/16/NTX_Esports_lightmode.png
+na-44	Top Chedda	No matching full-size image
+na-48	KYE	No matching full-size image
+na-47	LENocity	No matching full-size image
+na-45	pink	Saved 320x320 https://images.start.gg/images/team/3212499/image-4a3a62b87d974010862495a558b7d572-optimized.png
+na-46	for the vibes	No matching full-size image
+na-43	Cold	No matching full-size image
+na-41	Queso and Crackers	No matching full-size image
+na-37	synesthesia!	No matching full-size image
+na-36	Gentlemen	Saved 883x883 https://liquipedia.net/commons/images/e/e7/Gentlemen_allmode.png
+na-33	BOOQ BOOQ BOOQ SAHUR	No matching full-size image
+na-49	Night Night	No matching full-size image
+na-51	Norms University	No matching full-size image
+na-54	Chewy	No matching full-size image
+na-55	MIGHT cause fear.	No matching full-size image
+na-57	Darkside	Saved 161x166 https://images.start.gg/images/team/3217986/image-0f859833ae0b20ee0d81d2b1c6c063d2-optimized.webp
+na-59	Famous	No matching full-size image
+na-61	2 Vols, 1 C	No matching full-size image
+na-63	Pickup Squad	No matching full-size image
+na-64	RAHHHH	No matching full-size image
+na-62	Harlequincymarket	No matching full-size image
+na-60	Arepas	No matching full-size image
+na-58	Bred	No matching full-size image
+na-56	closed captions	No matching full-size image
+na-53	Local Geniuses	No matching full-size image
+na-52	Wii Tennis Pros	No matching full-size image
+na-50	Keiser University	Saved 716x1000 https://liquipedia.net/commons/images/5/58/Keiser_University.png
+na-065	Unyielding	No matching full-size image
+na-066	vapers	No matching full-size image
+na-067	mosaic	Saved 480x480 https://images.start.gg/images/team/3217143/image-67e993018f30c682f7548fdbe41918a6-optimized.jpg
+na-068	Snoaf's Minions	No matching full-size image
+na-069	yeaaa meve	No matching full-size image
+na-070	Wolfpack	No matching full-size image
+na-071	John, Dequavious, and Tung Tung	No matching full-size image
+na-072	poured a four of quagen	No matching full-size image
+na-073	SLO Fast	No matching full-size image
+na-074	Alvin and the Chipmunks	No matching full-size image
+na-075	burger king foot lettuce	No matching full-size image
+na-076	I like Turtles	No matching full-size image
+na-077	G11 Gaming	Saved 375x320 https://images.start.gg/images/team/3209686/image-d7a42682db0c87db09a0470962eac86f-optimized.png
+na-078	sup	No matching full-size image
+na-079	Generational Stress	No matching full-size image
+na-080	Peanut Butter Oreo	No matching full-size image
+na-081	navacaine	No matching full-size image
+na-082	La Masia	No matching full-size image
+na-083	The Jonkler's Minions	Saved 300x300 https://images.start.gg/images/team/3217081/image-7fcb56b88553fe9b910264eb97e894b3-optimized.jpg
+na-084	G11	No matching full-size image
+na-085	youngins	No matching full-size image
+na-086	Maow ₍^. .^₎⟆	Saved 320x569 https://images.start.gg/images/team/3218119/image-66ef8c6600585a3cd7ea95c72035f120-optimized.jpg
+na-087	Coupons	No matching full-size image
+na-088	Tarnished	Saved 320x320 https://images.start.gg/images/team/3215740/image-96bfd43214a50fd3c6ffb1d5257e41d4-optimized.png
+na-089	Team .EXE	No matching full-size image
+na-090	LTK	No matching full-size image
+na-091	KCB	No matching full-size image
+na-092	Rascal Does Not Dream Of Top 32	No matching full-size image
+na-093	Solace Current	No matching full-size image
+na-094	7	No matching full-size image
+na-095	Andrew Sammich	Saved 320x320 https://images.start.gg/images/team/3208494/image-a20b1ecc425d43221802237694c14565-optimized.jpg
+na-096	silent	No matching full-size image
+na-097	syracuse?	No matching full-size image
+na-098	lane splittin	No matching full-size image
+na-099	Imperium Umbrae	No matching full-size image
+na-100	we dont bump	No matching full-size image
+na-101	Ping pong	Saved 320x320 https://images.start.gg/images/team/3213134/image-9e0679f9bcf33dbd1f1197f3c6dedd01-optimized.png
+na-102	Ignis Imperium	No matching full-size image
+na-103	Team Select	Saved 480x480 https://images.start.gg/images/team/3214641/image-b478ddd392c53af9856b2b3967bdddb4-optimized.png
+na-104	Unc FC	Saved 320x427 https://images.start.gg/images/team/3211364/image-cafa83ac7e2b99cc7fee3e353bad2a28-optimized.jpg
+na-105	Dart	No matching full-size image
+na-106	Overlooked	Saved 480x480 https://images.start.gg/images/team/3212775/image-4f096ef181c315c625138bdc2dc50c4c-optimized.png
+na-107	Technique	No matching full-size image
+na-108	UNCStation Gaming	No matching full-size image
+na-109	Luvrs	No matching full-size image
+na-110	team minorities	No matching full-size image
+na-111	Monkey Bars	No matching full-size image
+na-112	Team Iris	No matching full-size image
+na-113	Fall Guy Pros	No matching full-size image
+na-114	friendly fish	No matching full-size image
+na-115	.	Saved 440x403 https://images.start.gg/images/team/3170547/image-bc92cfe1c670445b375cf2eb7ed47084-optimized.png
+na-116	Anti Peakers v2	No matching full-size image
+na-117	Humber Polytechnic	No matching full-size image
+na-118	Royal Ascent	No matching full-size image
+na-119	The Naysayers	No matching full-size image
+na-120	Chrome	No matching full-size image
+na-121	Randoms	No matching full-size image
+na-122	why bebe	Saved 320x320 https://images.start.gg/images/team/3214904/image-8cabfb50e9c6f17d32ab214ad25d3f4c-optimized.jpg
+na-123	Zafiro Esports	Saved 320x341 https://images.start.gg/images/team/3200990/image-380cecb5dd91df5d2539d0e9daf8b63e-optimized.jpg
+na-124	SNS	No matching full-size image
+na-125	Bomboclatt	No matching full-size image
+na-126	Torrent Corp	No matching full-size image
+na-127	Give Me The Rock	No matching full-size image
+na-128	Fallen Angels	Saved 400x400 https://images.start.gg/images/team/3142592/image-f61e556ad6313435ec602f7186a274d6-optimized.jpg
+na-129	Silent Aura	No matching full-size image
+na-130	The Unction	No matching full-size image
+na-131	Hurricains	Saved 517x320 https://images.start.gg/images/team/3211013/image-d3ec98d81a47e55006da4d588dfd0b07-optimized.png
+na-132	Lacabrachoycl-diegonsiojejecreativegk1994superespinozaterekapacobitz	Saved 320x400 https://images.start.gg/images/team/3215612/image-b196d48208489921f950db3c08208338-optimized.png
+na-133	Brewton Parker	No matching full-size image
+na-134	Master Ready	No matching full-size image
+na-135	Salt's Minions	No matching full-size image
+na-136	Timeless	No matching full-size image
+na-137	Piggy Bois	No matching full-size image
+na-138	Double Ope7	No matching full-size image
+na-139	Exiled	No matching full-size image
+na-140	Gimme the Gush	Saved 300x300 https://images.start.gg/images/team/3208661/image-b6cebbe8287d45fe214145c9f67fca7c-optimized.jpg
+na-141	Rocket Bunnies	Saved 512x512 https://images.start.gg/images/team/1274700/image-dff1dcb126bf758e36331dd616bdccd8-optimized.png
+na-142	Verocious ants	No matching full-size image
+na-143	Clan Housen	No matching full-size image
+na-144	Infinity	No matching full-size image
+na-145	Team VMA	No matching full-size image
+na-146	RAST WHJ	Saved 320x320 https://images.start.gg/images/team/2890369/image-8cc6b416efaea0317e65c63f02bb53a6-optimized.png
+na-147	G11 eSports	Saved 320x348 https://images.start.gg/images/team/3212436/image-7f002d0b1c423ed1cc040e094903d6e2-optimized.jpg
+na-148	Syx's team	No matching full-size image
+na-149	Retirement Home	No matching full-size image
+na-150	Ascend	Saved 320x325 https://images.start.gg/images/team/3217565/image-316278d5a85785c1f2157a23c220b677-optimized.png
+na-151	Zoinks	No matching full-size image
+na-152	Haramball enthusiasts	Saved 300x300 https://images.start.gg/images/team/3218499/image-9931f96e6fd860dba87e0249120895e0-optimized.jpg
+na-153	Pearl River Community College	Saved 200x200 https://images.start.gg/images/team/3189368/image-a535945e1039a3bfdddba183455b22c4-optimized.png
+na-154	Ukiyo	No matching full-size image
+na-155	The Chuds	No matching full-size image
+na-156	Team Not Found	No matching full-size image
+na-157	NA's Last Hope	No matching full-size image
+na-158	4Kings	Saved 320x320 https://images.start.gg/images/team/3216994/image-94384de65b450733cb0884f60a6c86a2-optimized.png
+na-159	Greg	No matching full-size image
+na-160	Barnacle Bandits	Saved 320x324 https://images.start.gg/images/team/3217083/image-da3b40c9794cf20c4b2ed73de3acab92-optimized.jpg
+na-161	White	No matching full-size image
+na-162	We Miss Opens	No matching full-size image
+na-163	Bomb Squad	No matching full-size image
+na-164	DIN AND SLYS BIGGEST NIGHTMARE	No matching full-size image
+na-165	The o	No matching full-size image
+na-166	Grey	Saved 320x320 https://images.start.gg/images/team/3218214/image-a01d6e6309dc89f8f23af475caf295f1-optimized.png
+na-167	LYK	No matching full-size image
+na-168	Team WSK	No matching full-size image
+na-169	Dark Matter Esports	No matching full-size image
+na-170	bmaster d	No matching full-size image
+na-171	6-Speed	Saved 480x480 https://images.start.gg/images/team/3205379/image-325f9dcfe62bf03b2af1c6268ab805af-optimized.png
+na-172	Blazers	Saved 427x320 https://images.start.gg/images/team/3211821/image-826d733c1807fcdf11b803a74d99b4ad-optimized.png
+na-173	Void Esports	Saved 1000x1000 https://images.start.gg/images/team/3003079/image-e2eff8398da8b8ffba1f089b9783a07e-optimized.png
+na-174	RJM	No matching full-size image
+na-175	corndog cat reborn	No matching full-size image
+na-176	Aqua	Saved 320x320 https://images.start.gg/images/team/3217187/image-a896f196bd9d70c882052fc01cb3c5d3-optimized.png
+na-177	Activity Maxxers	No matching full-size image
+na-178	SP Sins	Saved 320x320 https://images.start.gg/images/team/3218406/image-e39ae61c3a2c56772730f2042effb0ea-optimized.png
+na-179	buns.	No matching full-size image
+na-180	American Lightning	Saved 1024x1024 https://images.start.gg/images/team/2172165/image-7638b53035ded7b5a3546cde2dfb15c8-optimized.png
+na-181	Virtus.Bro	Saved 320x320 https://images.start.gg/images/team/3217974/image-e5e80b0efe88c10b290957757b64e2d1-optimized.png
+na-182	NachoAsian Fan Club	No matching full-size image
+na-183	Typical Party Guys	No matching full-size image
+na-184	Sunny Days	Saved 320x320 https://images.start.gg/images/team/3217181/image-7f28787324c21f73a175773ce7a0e407-optimized.png
+na-185	DYA	No matching full-size image
+na-186	AJU	No matching full-size image
+na-187	Chud Fc	No matching full-size image
+na-188	Big Man Ball Game	No matching full-size image
+na-189	MESSIDENER	Saved 610x539 https://images.start.gg/images/team/2902197/image-3f2a4ccd6508fbc2858fd05a2402456f-optimized.png
+na-190	Ascend	Saved 320x320 https://images.start.gg/images/team/3216986/image-bf94012bc78b4e21f7e62fb770f88ea1-optimized.png
+na-191	Two and A Half Twinks	No matching full-size image
+na-192	Dainbramage's team	No matching full-size image
+na-193	CJR	No matching full-size image
+na-194	The Monster, The Bread, The Burger	Saved 880x320 https://images.start.gg/images/team/3218085/image-3eb0a1439327a650165006a73191a157-optimized.jpg
+na-195	Seafood	No matching full-size image
+na-196	HTM	No matching full-size image
+na-197	Tuff Mods Plus One	No matching full-size image
+na-198	Team nfs	Saved 853x480 https://images.start.gg/images/team/3217560/image-f90767e554481ff83ca94a27cc00b0f6-optimized.png
+na-199	Own Goal FC	No matching full-size image
+na-200	Yi Eleven Dark	No matching full-size image
+na-201	JBL	Rejected dimensions 19x29
+na-202	SKV	No matching full-size image
+na-203	Tza	No matching full-size image
+na-204	Saturday Larpers	No matching full-size image
+na-205	Fruity Baskets	No matching full-size image
+na-206	TNL	Saved 320x331 https://images.start.gg/images/team/3194714/image-623bd2016bc86a96f69b7a52c66daf6f-optimized.png
+na-207	fieles 11	No matching full-size image
+na-208	perro diegogo	Saved 320x427 https://images.start.gg/images/team/3208834/image-bdf27495e342d5061835d5ce16a5089e-optimized.jpg
+na-209	Ludicrous Speed	No matching full-size image
+na-210	A+	Saved 197x197 https://images.start.gg/images/team/3218441/image-629de8b6e7ff43f7cf9f2ca77980859b-optimized.webp
+na-211	GUACK GUACK FREDDY FAZBEAR HAR HAR HAR HAR	Saved 320x445 https://images.start.gg/images/team/3217127/image-ccc2c48861abde8c84366108855b0efc-optimized.png
+na-212	oz and his sidekicks	No matching full-size image
+na-213	Team Collateral	Saved 400x400 https://images.start.gg/images/team/1537170/image-2b587040ec72f6ace085bce3918159d1-optimized.jpg
+na-214	GSR	No matching full-size image
+na-215	SPK	No matching full-size image
+na-216	m7 gamers	No matching full-size image
+na-217	12 Squad	No matching full-size image
+na-218	RLTN's	No matching full-size image
+na-219	Simplify Esports	No matching full-size image
+na-220	Gran Colombia	Saved 320x442 https://images.start.gg/images/team/3217045/image-8c877014a8fd959c568b6a32c9d9ca45-optimized.jpg
+na-221	iRatherBePlayin	No matching full-size image
+na-222	Black Apple K0R	No matching full-size image
+na-223	Skinless Lemons	Saved 1024x1024 https://images.start.gg/images/team/2892476/image-2af0d5e1b7694ad743d33c7dc43c8c37-optimized.png
+na-224	S	No matching full-size image
+na-225	Starlight	No matching full-size image
+na-226	Crossfire	No matching full-size image
+na-227	Cab in the Pink, Shocks in the Zink	No matching full-size image
+na-228	UNF Ospreys	No matching full-size image
+na-229	losing round 1	No matching full-size image
+na-230	Double Stuffed Oreo	No matching full-size image
+na-231	Saints United	Rejected dimensions 37x36
+na-232	USF DIARRHEA	No matching full-size image
+na-233	Agenda Piece	Saved 686x864 https://images.start.gg/images/team/2936551/image-832641c3c7d7a003c7ae50a7819e78a5-optimized.png
+na-234	dreams and nightmares	No matching full-size image
+na-235	Ruthless Esports	No matching full-size image
+na-236	Oblivion	No matching full-size image
+na-237	Chudmaxxers	No matching full-size image
+na-238	Phase II	No matching full-size image
+na-239	Les Chameaux	No matching full-size image
+na-240	rock sniffers	No matching full-size image
+na-241	JoegotMotion	Saved 192x272 https://images.start.gg/images/team/3217152/image-37edafa2e276b24f38af1eba0b0a30b3-optimized.png
+na-242	Logan Logan Logan	No matching full-size image
+na-243	Brothas Too Turnt	Saved 320x320 https://images.start.gg/images/team/3211961/image-45572840a9566e9bad14d0d7e2ac3bbe-optimized.png
+na-244	Version 2	Saved 210x150 https://images.start.gg/images/team/2216005/image-560fa12f38c92796020b9034dd1f7811-optimized.png
+na-245	Larping a Job	No matching full-size image
+na-246	UCSD	No matching full-size image
+na-247	Shaapwiseda	No matching full-size image
+na-248	VAMOS	No matching full-size image
+na-249	Sky	Saved 320x320 https://images.start.gg/images/team/3218155/image-228ceff35a339a23f495263e07d43591-optimized.png
+na-250	Rule 0	Saved 320x320 https://images.start.gg/images/team/3211037/image-9521e74216bbab342348c8b5f73a220a-optimized.png
+na-251	BBNM	No matching full-size image
+na-252	W&M Beasts	Saved 320x320 https://images.start.gg/images/team/3209744/image-931e9efff7086ffe354ab84fb227333a-optimized.png
+na-253	We love goldfish	Saved 839x930 https://images.start.gg/images/team/3175665/image-81d48d7be7d95eea9679d27b2c7c4f1d-optimized.jpg
+na-254	Cool Kids	Saved 480x537 https://images.start.gg/images/team/3203529/image-34b0a37d77e2e541cdfd9c02ceb4a325-optimized.png
+na-255	Project DMG	No matching full-size image
+na-256	White Lotus	No matching full-size image
+na-257	Dream Run	No matching full-size image
+na-258	trouble2-u's team	No matching full-size image
+na-259	Rocket Randies	No matching full-size image
+na-260	STARCREW	Saved 400x400 https://images.start.gg/images/team/3121120/image-85462f1de1a47136add997b2cba4fd2b-optimized.jpg
+na-261	V1SION	Saved 400x400 https://images.start.gg/images/team/3126725/image-e9dd579350f6e9e59436a459ab083569-optimized.jpg
+na-262	MYC	No matching full-size image
+na-263	Valas Esports	No matching full-size image
+na-264	1NUT	Saved 384x320 https://images.start.gg/images/team/2027769/image-d8eaef29d4d9baacc7db3fb86cd9cfc5-optimized.png
+na-265	Ball don't lie	No matching full-size image
+na-266	Spartan Esports	Saved 320x320 https://images.start.gg/images/team/3012723/image-14281d61e6d24b865b7a35c0ccc34aa5-optimized.png
+na-267	LightsOut	Saved 320x320 https://images.start.gg/images/team/3216915/image-108680ab48b1f7d6d82cab9b3f6d9053-optimized.jpg
+na-268	Oklahoma	Saved 2048x2048 https://images.start.gg/images/team/3172315/image-79f3ed06d716b13d00b533b7cfbac344-optimized.png
+na-269	Yagi Clan	No matching full-size image
+na-270	DAWNS	No matching full-size image
+na-271	SkyOne Gaming	Saved 1080x1080 https://images.start.gg/images/team/3078253/image-29f1fad51195c7f359df4b7b5397e289-optimized.png
+na-272	Lil Step Babies	Saved 320x427 https://images.start.gg/images/team/3213675/image-2635e3f86eb5b44103a1218b386dfa4b-optimized.png
+na-273	Pavo FC	Saved 356x320 https://images.start.gg/images/team/3201348/image-3d0cd0fdb05520b9846e6488d758ad74-optimized.jpg
+na-274	Snugglebears	Saved 225x225 https://images.start.gg/images/team/2660753/image-1546a5962e039211302076055db16057-optimized.png
+na-275	JZE	No matching full-size image
+na-276	DaLarpers	No matching full-size image
+na-277	Le76ers	No matching full-size image
+na-278	UVM Green	Saved 1200x1171 https://images.start.gg/images/team/2823541/image-903ad227465663099f7a231af50d5602-optimized.png
+na-279	Novara Esports	No matching full-size image
+na-280	diddy pops	No matching full-size image
+na-281	USMI	No matching full-size image
+na-282	Solar Gravity	Saved 302x291 https://images.start.gg/images/team/3057763/image-9e193278bba4103ff01adbd5607b974f-optimized.png
+na-283	round 1 exits	No matching full-size image
+na-284	Alberta's stand	No matching full-size image
+na-285	Team Toyotathon	No matching full-size image
+na-286	Team Quesillo Esports	Saved 1280x1280 https://images.start.gg/images/team/2881508/image-226c848a6816b3e29ba9b919d9d1a690-optimized.png
+na-287	The GSquad	No matching full-size image
+na-288	Step Aside Bro	No matching full-size image
+na-289	The boys	No matching full-size image
+na-290	Spider Monkeys	No matching full-size image
+na-291	Synapse Esports	Saved 578x480 https://images.start.gg/images/team/3215250/image-1eb74251fa0d5d78046f7b52a96dad95-optimized.jpg
+na-292	NUD	No matching full-size image
+na-293	Ooga Boogas	No matching full-size image
+na-294	LDR	No matching full-size image
+na-295	The Avengers	No matching full-size image
+na-296	Team Dark Esports	Saved 480x480 https://images.start.gg/images/team/3128467/image-9a9a1bee0f3866e669d289bbfc86dc8d-optimized.jpg
+na-297	Tears in the Rain	No matching full-size image
+na-298	shai malone goblin army	No matching full-size image
+na-299	Tinto Frio RL	Saved 236x211 https://images.start.gg/images/team/3217457/image-867725712b7e75df068d64f035f1ab5c-optimized.jpg
+na-300	SuperBloh27	No matching full-size image
+na-301	Falconeta	No matching full-size image
+na-302	Uncions	No matching full-size image
+na-303	Momentum Esports	Saved 480x480 https://images.start.gg/images/team/3174599/image-58774d930e7f18ec6d8519986b840ebb-optimized.png
+na-304	Doodle Bangers	No matching full-size image
+na-305	G Platoon	No matching full-size image
+na-306	PGLO	No matching full-size image
+na-307	Jaundice Juveniles	No matching full-size image
+na-308	Soren	No matching full-size image
+na-309	Team Overtime	Saved 500x500 https://images.start.gg/images/team/2796052/image-aa86eaf6d50eb436dca03fe00decb38a-optimized.png
+na-310	Jits	No matching full-size image
+na-311	ReFlex	No matching full-size image
+na-312	Rice and Beans	No matching full-size image
+na-313	Wyffindor Version 2	Saved 1600x1600 https://images.start.gg/images/team/2368953/image-a948e69cf32a2ce5d0d093a263d1324e-optimized.png
+na-314	Valor Esports	No matching full-size image
+na-315	Group Project Survivors	No matching full-size image
+na-316	IRON LEGACY	No matching full-size image
+na-317	G A Z E R S	No matching full-size image
+na-318	wallahi we're finished	No matching full-size image
+na-319	Byakko	No matching full-size image
+na-320	Los pichosos RL	No matching full-size image
+na-321	BACK THE TRADES	Saved 1254x1254 https://images.start.gg/images/team/2582723/image-23734619c4f13a8637ce56cc82c80ee8-optimized.jpg
+na-322	DCRH	No matching full-size image
+na-323	Academy	Saved 320x320 https://images.start.gg/images/team/3218213/image-a9b8ce2c8f99ca63b54dad510382d839-optimized.png
+na-324	Chocolate Milk Drinkers	No matching full-size image
+na-325	Brock U	Saved 519x320 https://images.start.gg/images/team/3215333/image-857b711fa5eadb9b6da2cf4125cea3e2-optimized.jpg
+na-326	Team BHB	Saved 569x320 https://images.start.gg/images/team/3215404/image-1b4422736867bce2ac5395b3f4ee9740-optimized.png
+na-327	The Ghosts	No matching full-size image
+na-328	Fast Forward Gaming	No matching full-size image
+na-329	The Ghostly Legumes	No matching full-size image
+na-330	Altarion eSports	Saved 320x321 https://images.start.gg/images/team/3218083/image-8903d7905e3f42d2adf5fb6439c29688-optimized.png
+na-331	SILVERHEART ESPORTS	Saved 320x320 https://images.start.gg/images/team/3183897/image-f06f8456a2e619401fee4d06a570116b-optimized.jpg
+na-332	darkless dragons	No matching full-size image
+na-333	Phasvore	No matching full-size image
+na-334	Grande Guppy FC	No matching full-size image
+na-335	ConsistentC	No matching full-size image
+na-336	Crafty Crew Esports	No matching full-size image
+na-337	Team Apex	Saved 1408x768 https://images.start.gg/images/team/2520566/image-468e514c68dbb083c01c69fc49395039-optimized.png
+na-338	Balright Boys	No matching full-size image
+na-339	VoidWalkers	Saved 480x320 https://images.start.gg/images/team/3208857/image-06d3a8f335fb058b72cc0e5847e18e75-optimized.png
+na-340	Huzz Esports	No matching full-size image
+na-341	Scooby Jews	No matching full-size image
+na-342	Drov's team	No matching full-size image
+na-343	Galaxy esports	Saved 1536x1024 https://images.start.gg/images/team/2871532/image-d8c2189d01607a974207ed25927b5d5b-optimized.png
+na-344	Aurora Gaming	Saved 400x400 https://images.start.gg/images/team/3216219/image-8d23a3e8ac9cbf7b046f0e9ee25478b5-optimized.jpg
+na-345	This is Crossbar League	No matching full-size image
+na-346	NMB SYNERGY	Saved 320x320 https://images.start.gg/images/team/3211683/image-c3d542d3029949e637f703a2244a858a-optimized.png
+na-347	Havoc	Saved 320x480 https://images.start.gg/images/team/3208779/image-9085fef12c429dfc2a2639ba1096bde7-optimized.jpg
+na-348	One Tap.	No matching full-size image
+na-349	Midnight Flyers	Saved 320x320 https://images.start.gg/images/team/3203939/image-ed0cbba0aede5c306e7d84598c216b95-optimized.jpg
+na-350	Catboy Connoisseurs	Saved 369x320 https://images.start.gg/images/team/3218413/image-6e032ee4172cf7c51d33d02afd23272e-optimized.jpg
+na-351	The Spear Goblins	No matching full-size image
+na-352	Cuervos RL	No matching full-size image
+na-353	Garage Doors	No matching full-size image
+na-354	Whiffer Schnappers	Saved 480x480 https://images.start.gg/images/team/3214098/image-6bda4ceaf6dc2fa21fcd214b9ff2623c-optimized.jpg
+na-355	Oh Boy	No matching full-size image
+na-356	RED 3 REMIX	No matching full-size image
+na-357	Technic Esports	Saved 480x480 https://images.start.gg/images/team/3217701/image-0f92e3d6996288b4de2712354e38b140-optimized.png
+na-358	Reborn Esports	Saved 320x320 https://images.start.gg/images/team/3213124/image-ab6997f68ee10858c6c6239009333795-optimized.png
+na-359	Team HID	No matching full-size image
+na-360	The PEAKERS	No matching full-size image
+na-361	Snitches Get Stitches	Saved 320x321 https://images.start.gg/images/team/3215755/image-2a4906a586f024d436baba24aaf9b6de-optimized.jpg
+na-362	EmaZ Esports	Saved 320x320 https://images.start.gg/images/team/3211744/image-aa3cdbf7adb7c20914c87a51432eea94-optimized.png
+na-363	Off The Bench	No matching full-size image
+na-364	CBOSNK	Saved 320x320 https://images.start.gg/images/team/3207442/image-74fa91a99493184b998ddc2612476204-optimized.png
+na-365	NA Depth	No matching full-size image
+na-366	TXS	No matching full-size image
+na-367	sko buffs	No matching full-size image
+na-368	Beatles	Saved 427x320 https://images.start.gg/images/team/3213160/image-8ebd0c7a54193a1a4be10971c8459a69-optimized.jpg
+na-369	High Tide	Saved 225x160 https://images.start.gg/images/team/3216711/image-776f2f11b5856493718f6758f524b5ff-optimized.png
+na-370	otr	No matching full-size image
+na-371	Clarity	No matching full-size image
+na-372	UC Bearcats White	Saved 1312x1261 https://images.start.gg/images/team/2970537/image-6ad8da08e4182d3943985b160e69db5a-optimized.png
+na-373	bubble guppies	No matching full-size image
+na-374	Pacemakers	No matching full-size image
+na-375	Hypnotic Eclipse Esports	Saved 320x320 https://images.start.gg/images/team/3108677/image-683c9431ad59c2e007b260a47d70a8b3-optimized.png
+na-376	i gotta make cereal my milk bouta go bad	Saved 320x397 https://images.start.gg/images/team/3209617/image-712491d15beecb8c361ea21c66759786-optimized.jpg
+na-377	Rank C With a Dream	No matching full-size image
+na-378	Apex Genesis Vanguard	Saved 382x320 https://images.start.gg/images/team/3216310/image-9f2c4ef90af292683408f3e9c77ceb46-optimized.png
+na-379	Triple Crown's	Saved 320x320 https://images.start.gg/images/team/3210962/image-a4bce03dca125f7b3d5fc3e7c53925aa-optimized.jpg
+na-380	aventic.	No matching full-size image
+na-381	diabetus rebellion	No matching full-size image
+na-382	nathan eating burger in living room	Saved 324x320 https://images.start.gg/images/team/3217698/image-1158eca0cb70ef8408b571a47ffa176d-optimized.jpg
+na-383	larpers	No matching full-size image
+na-384	Seimen's Demons	Saved 320x320 https://images.start.gg/images/team/3022444/image-cd30338698213894334808792253f63a-optimized.png
+na-385	Henry VII	Saved 320x324 https://images.start.gg/images/team/3214065/image-b3ea3778c0de45360569ac7abb413a96-optimized.jpg
+na-386	sixty seven	Saved 320x480 https://images.start.gg/images/team/3216922/image-07e496040e70e1afebb76e1e6fda9c33-optimized.jpg
+na-387	Gentle Mates	Saved 382x320 https://images.start.gg/images/team/3218148/image-ce401c049dd4ad8aa48a2c45095c9eaa-optimized.jpg
+na-388	GCUTD	No matching full-size image
+na-389	SP Shadow Monarchs	No matching full-size image
+na-390	For The City	Saved 320x320 https://images.start.gg/images/team/3209037/image-e11bf50f0d5bebd8f818940ed9716dce-optimized.png
+na-391	Silly Geese	Saved 1248x1396 https://images.start.gg/images/team/3005074/image-003a3d6a57075ce6d476342591a772aa-optimized.png
+na-392	FoundationRL	No matching full-size image
+na-393	Kyrox eSports	No matching full-size image
+na-394	GBG ESPORTS	No matching full-size image
+na-395	vanquished	No matching full-size image
+na-396	Complex Co.	Saved 320x320 https://images.start.gg/images/team/3209327/image-ada22152420c8c41851f2ef10853dc1e-optimized.png
+na-397	ETHEREAL	Saved 480x480 https://images.start.gg/images/team/3208939/image-8be56fb002ed49f96a030d8d042e77d9-optimized.png
+na-398	DingleBobs	No matching full-size image
+na-399	Bean Buddies	Saved 720x480 https://images.start.gg/images/team/3209642/image-2fd2d64a12ad9f7989c85748554819f2-optimized.png
+na-400	NWGEN	No matching full-size image
+na-401	Eclipse 🌙	No matching full-size image
+na-402	Waypoint United	Saved 320x320 https://images.start.gg/images/team/3217625/image-49951b821776b9a5c86bd265642f4ace-optimized.png
+na-403	The G	No matching full-size image
+na-404	BRCL eSports	Saved 480x640 https://images.start.gg/images/team/3213697/image-537dc47c9216506a5ef054a1b2662c0b-optimized.jpg
+na-405	Université de Sherbrooke White	Saved 320x320 https://images.start.gg/images/team/3217103/image-92d1e78a375f61844726161f09dbe905-optimized.png
+na-406	La Élite 3	No matching full-size image
+na-407	La Chupacabra	No matching full-size image
+na-408	Homie Gees	Saved 320x320 https://images.start.gg/images/team/2998151/image-9b37b4cca6edff768ec854fe0c2a8e34-optimized.jpg
+na-409	DICEYY	Saved 320x320 https://images.start.gg/images/team/3214312/image-21af428af4664556a80050b8789e07d2-optimized.png
+na-410	Roblox assassin's	Saved 960x320 https://images.start.gg/images/team/3216877/image-262ce2b48b01b615defd0842d5cc4f5c-optimized.jpg
+na-411	IMS Esports	No matching full-size image
+na-412	Zjx	Saved 320x320 https://images.start.gg/images/team/2954561/image-a0f93c1ed7ea2ad885bcd3d0ccb57530-optimized.jpg
+na-413	Faith Over Fear Esports	No matching full-size image
+na-414	Dark esports	No matching full-size image
+na-415	Team Genesis	No matching full-size image
+na-416	Crossbar Mafiosos	No matching full-size image
+na-417	gp2	No matching full-size image
+na-418	The Streets™	Saved 569x320 https://images.start.gg/images/team/3015473/image-f4e8721937bc27bfedbf591bc6c1df0b-optimized.png
+na-419	The Taken	No matching full-size image
+na-420	Jerry Atrix	No matching full-size image
+na-421	Winds	No matching full-size image
+na-422	Doki Doki FC	No matching full-size image
+na-423	Team Sky	No matching full-size image
+na-424	Nexus Vortex	Saved 320x320 https://images.start.gg/images/team/3212516/image-13e53945cdb3ea6113eb2d696ea77435-optimized.png
+na-425	DOOM	Saved 320x427 https://images.start.gg/images/team/3214941/image-685029958b7213a73023aa34a598c41e-optimized.jpg
+na-426	The Fellas	No matching full-size image
+na-427	Giant Laser	No matching full-size image
+na-428	Redbull	No matching full-size image
+na-429	The feiners	No matching full-size image
+na-430	TheDerpyFoods	No matching full-size image
+na-431	K.C.P	No matching full-size image
+na-432	TMU Bold	No matching full-size image
+na-433	MR8	No matching full-size image
+na-434	BOTB	No matching full-size image
+na-435	Ghostline	No matching full-size image
+na-436	STX	No matching full-size image
+na-437	The Quintessential Triplets	No matching full-size image
+na-438	NOVASPORT	No matching full-size image
+na-439	Fusion	Saved 480x320 https://images.start.gg/images/team/3216530/image-c689eb53b4bed55fcfc0045a4cbaa0cb-optimized.png
+na-440	Boba._-'s team	No matching full-size image
+na-441	Carnitymaster	No matching full-size image
+na-442	No fake just miss	No matching full-size image
+na-443	BlackJack Esports	Saved 1254x1254 https://images.start.gg/images/team/3018989/image-62190e510df0396b25ac0eef52c646c6-optimized.png
+na-444	Warrior Gang	No matching full-size image
+na-445	Orchestrated	Saved 320x344 https://images.start.gg/images/team/3218546/image-85dd14d07c0a7cb1c4577b353a86442b-optimized.jpg
+na-446	ESY MX	No matching full-size image
+na-447	EMU Esports Academy	No matching full-size image
+na-448	Ultimate Whiffers	No matching full-size image
+na-449	Altix's team	No matching full-size image
+na-450	Cosmic	Saved 587x320 https://images.start.gg/images/team/3218151/image-725eaa45893b98de15fe5dc129348a00-optimized.jpg
+na-451	kylian dictador	Saved 569x320 https://images.start.gg/images/team/3213544/image-5dbfd63272c8fecf9a93de5fdd5260d3-optimized.jpg
+na-452	Big Whiffs	Saved 612x612 https://images.start.gg/images/team/2259956/image-6c6c6ef72b8f7b2372657bbd72785388-optimized.jpg
+na-453	Cincy Tribe	No matching full-size image
+na-454	Carbonated	Saved 320x320 https://images.start.gg/images/team/3214397/image-8a6bce62e6768a8c3402baa589e97a0a-optimized.png
+na-455	Team Pizors	No matching full-size image
+na-456	Spring Arbor University	No matching full-size image
+na-457	FRCS	Saved 573x320 https://images.start.gg/images/team/3217150/image-347ec36262bed983a4f9097273a32f49-optimized.png
+na-458	ThreeAmigos	No matching full-size image
+na-459	Malaysian Fish Market	Saved 480x480 https://images.start.gg/images/team/3208681/image-ed3e6dbd99674244472bb2323b0537f9-optimized.jpg
+na-460	Costco Executive Members	No matching full-size image
+na-461	NOVABYTES E-SPORT	No matching full-size image
+na-462	jade	No matching full-size image
+na-463	Alo	No matching full-size image
+na-464	Reign Satori	No matching full-size image
+na-465	Red Warriors	No matching full-size image
+na-466	Puzzles	No matching full-size image
+na-467	Floating Fairies	No matching full-size image
+na-468	Changua con Pan	No matching full-size image
+na-469	Project V	No matching full-size image
+na-470	TRINITY	No matching full-size image
+na-471	Eclypt	Saved 320x320 https://images.start.gg/images/team/3218115/image-956cdb7d04c027fca7582bd087dc03ac-optimized.png
+na-472	MAVERICK´S	No matching full-size image
+na-473	Phantom	Saved 320x320 https://images.start.gg/images/team/3208520/image-731b8a04f5c9a404e11bc83f9b27177f-optimized.png
+na-474	Withered esports	Saved 568x320 https://images.start.gg/images/team/3217917/image-70b1f774f6f668c24b365499cac4ef79-optimized.jpg
+na-475	MTJ	No matching full-size image
+na-476	SANGRE FRIA	Saved 480x320 https://images.start.gg/images/team/3211051/image-73afeae08a45bd39384cea0cde9eb486-optimized.png
+na-477	The Ravengers	Saved 320x346 https://images.start.gg/images/team/3210254/image-e9deacb902afd86c2d5d9b5a85744527-optimized.jpg
+na-478	GFU	No matching full-size image
+na-479	EGO Esports	Saved 320x320 https://images.start.gg/images/team/2931875/image-3aeed373f076cea8beee1dacc9f473e4-optimized.png
+na-480	Frope	No matching full-size image
+na-481	teaming stuff and what not	No matching full-size image
+na-482	Fc golmon	No matching full-size image
+na-483	tua turn the ball over	No matching full-size image
+na-484	Mutt esports	No matching full-size image
+na-485	Taquitos de suaperro :3	Saved 320x320 https://images.start.gg/images/team/3082881/image-8c19c192c3f1b3566f91e3ec82c40c3f-optimized.jpg
+na-486	Shenandoah University	Saved 400x400 https://images.start.gg/images/team/3171357/image-ae8346c49cba6f5c1acbb5cc9a86928b-optimized.png
+na-487	C4 Esports	No matching full-size image
+na-488	Cheesy Mexican Pigeons	No matching full-size image
+na-489	NPC Mentality	No matching full-size image
+na-490	Sub Zero Gaming	Saved 1024x1024 https://images.start.gg/images/team/2531691/image-b9371939c5c5aabbc9f8a035d94ad3c0-optimized.png
+na-491	Team Tonka	Saved 320x374 https://images.start.gg/images/team/3212178/image-fb85a28f067f8fd4e72196f30f1c8faa-optimized.jpg
+na-492	RISING TIDE	Saved 450x320 https://images.start.gg/images/team/3216741/image-9a88cd9aaf074265b1d817d884e28ca1-optimized.png
+na-493	Vaelix GM	No matching full-size image
+na-494	TKR	No matching full-size image
+na-495	Happy day	No matching full-size image
+na-496	AG Overdrive	Saved 480x480 https://images.start.gg/images/team/3198617/image-145cb413a5d37f9f53c4e81d383676fa-optimized.png
+na-497	MASTERS OF PRECISION	Saved 320x320 https://images.start.gg/images/team/3213794/image-bd44d83d6318c69b211e5fbd5bb2d39a-optimized.png
+na-498	Reality	Saved 500x480 https://images.start.gg/images/team/3217487/image-556c1da3c4c0a6203aa3126a47ea34e3-optimized.jpg
+na-499	Coco Spankers	No matching full-size image
+na-500	SSG v2	No matching full-size image
+na-501	UKY Black	No matching full-size image
+na-502	Black Blizzard	No matching full-size image
+na-503	DGM	No matching full-size image
+na-504	Out Pizzaing The Hut	Saved 203x197 https://images.start.gg/images/team/3209392/image-028e472d7ecba370f1c51d4e84e91602-optimized.png
+na-505	Ather esports	No matching full-size image
+na-506	Fortnite Flick	No matching full-size image
+na-507	Cooked CS Majors	No matching full-size image
+na-508	Lil Fruit Cups	Rejected dimensions 120x120
+na-509	Horizon Gaming	No matching full-size image
+na-510	mental mates	No matching full-size image
+na-511	Rotation? I barely know her.	Saved 320x320 https://images.start.gg/images/team/3108847/image-fd8ecabcefa6ad63a0bb2e240ce03b96-optimized.webp
+na-512	the boys-1	No matching full-size image
+na-513	Snow Bunny Haven	No matching full-size image
+na-514	Trizzy too Busy	No matching full-size image
+ssa-01	7&7 Organization	Saved 480x507 https://images.start.gg/images/team/2810602/image-c281890cd36d8cb86662b390409fe476-optimized.png
+ssa-02	SCR Esports	Saved 596x480 https://images.start.gg/images/team/3231486/image-e28751e7e58cdecfdf2ff0337bde9584-optimized.png
+ssa-03	White Monster	No matching full-size image
+ssa-04	White Rabbit Gaming	Saved 2641x3999 https://liquipedia.net/commons/images/5/56/White_Rabbit_Gaming_2022_lightmode.png
+ssa-05	Roulette Enjoyers	No matching full-size image
+ssa-06	Cristobal Colon	Saved 863x388 https://images.start.gg/images/team/3231734/image-0a01f7f357532808ec8b505d5e08cda4-optimized.png
+ssa-07	Midwest Mafia	Saved 1759x2000 https://liquipedia.net/commons/images/d/dd/Midwest_Mafia_2026_allmode.png
+ssa-08	Buckleys in Paris	No matching full-size image
+ssa-09	Astronic Esports	No matching full-size image
+ssa-10	ROUNDS	No matching full-size image
+ssa-11	Boring, Snoring, Scoring	Saved 480x480 https://images.start.gg/images/team/3231578/image-44e08c3266d12c7cab09a6c70ac50521-optimized.png
+ssa-12	The Wave	Saved 1600x1120 https://images.start.gg/images/team/2889719/image-29c79f849c7dd9487f9b150c56b46af0-optimized.png
+ssa-13	Rising Star	Saved 480x510 https://images.start.gg/images/team/3235666/image-361282346eb15aef4dbcf0db49f5e6ae-optimized.png
+ssa-14	Void Esports	Saved 480x480 https://images.start.gg/images/team/3232085/image-5c223391943fdd49faec2a3dcc6a54a2-optimized.png
+ssa-15	sao paulo	Saved 405x493 https://images.start.gg/images/team/3234105/image-d6a71979c36b56b82b96e21bc47da164-optimized.jpg
+ssa-16	jayysce wys	No matching full-size image
+ssa-17	Halal-lujah	No matching full-size image
+ssa-18	Super Sneaky Strikers (SSS)	Saved 480x480 https://images.start.gg/images/team/3235431/image-e036c76bd8fabeb15e4303c470312a5a-optimized.png
+ssa-19	we own scraf	No matching full-size image
+ssa-20	FG NOVA	No matching full-size image
+ssa-21	S.W.A.T	Saved 637x358 https://images.start.gg/images/team/3235160/image-0ca7466e63a46bb47c30e80cd327492e-optimized.jpg
+ssa-22	FG IMPERIAL	Saved 480x480 https://images.start.gg/images/team/3233026/image-24f2002958f69f6fa3a0e2c0080a20ab-optimized.png
+ssa-23	SSA IS A CHALLENGE	Saved 853x480 https://images.start.gg/images/team/3235143/image-ddfcbd762162d3e102c2d69f2cfe75cb-optimized.png
+ssa-24	Xenon Esports	No matching full-size image
+ssa-25	For The Beard	No matching full-size image
+ssa-26	Sceptic and his minions	No matching full-size image
+ssa-27	Full-Time Freeloaders	Saved 853x480 https://images.start.gg/images/team/3232690/image-b79fbfbc8b116d6e15ac20b6b5cdcd49-optimized.png
+ssa-28	Wonderer Esports	Saved 480x858 https://images.start.gg/images/team/3232244/image-d2cc297e9fa14fe000de257f77d35806-optimized.jpg
+ssa-29	La Fabrica	No matching full-size image
+ssa-30	Team Liquid	No matching full-size image
+ssa-31	Chillians	No matching full-size image
+ssa-32	Siegers	No matching full-size image
+ssa-33	Fast & Furious	No matching full-size image
+ssa-34	Vortex	No matching full-size image
+ssa-35	Ubuntu Construction	No matching full-size image
+ssa-36	DremeraMC	No matching full-size image
