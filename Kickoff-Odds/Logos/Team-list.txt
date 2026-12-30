@@ -1,0 +1,1597 @@
+FILE	CLUB	ENTRANT ID	DIRECT LINK	BUNDLED ART
+mena-01.png	Team Vision	-	-	-
+mena-02.png	5Head	-	https://liquipedia.net/commons/images/thumb/7/7e/5Head_lightmode.png/73px-5Head_lightmode.png	-
+mena-03.png	Team X	-	https://liquipedia.net/commons/images/thumb/5/57/Team_X_RL_lightmode.png/46px-Team_X_RL_lightmode.png	-
+mena-04.png	b3den nsme	-	-	-
+mena-05.png	shmn8a mr7	-	-	-
+mena-06.png	Room Mate London	-	-	-
+mena-07.png	1v1	-	-	-
+mena-08.png	The white horse	-	-	-
+mena-09.png	ΞØN Esports	-	https://liquipedia.net/commons/images/thumb/1/14/EON_Esports_lightmode.png/22px-EON_Esports_lightmode.png	-
+mena-10.png	Buried	-	-	-
+mena-11.png	yarb 100 8drat w algnh	-	-	-
+mena-12.png	Vorpal Sword	-	-	-
+mena-13.png	TheFirst	-	-	-
+mena-14.png	ASTRION ESPORT	-	-	-
+mena-15.png	We don't know	-	-	-
+mena-16.png	Nihil	-	-	-
+mena-17.png	MWF	-	-	-
+mena-18.png	Not bad	-	-	-
+mena-19.png	team ala7lam	-	-	-
+mena-20.png	Nashmi	-	-	-
+mena-21.png	Mdmryn	-	-	-
+mena-22.png	SQ	-	-	-
+mena-23.png	ELITE	-	-	-
+mena-24.png	Unreal	-	-	-
+mena-25.png	Shadow	-	-	-
+mena-26.png	ZZN	-	-	-
+mena-27.png	team alm9d3en	-	-	-
+mena-28.png	DAMS	-	-	-
+mena-29.png	Don't Underestimate	-	-	-
+mena-30.png	kakak	-	-	-
+mena-31.png	SXB	-	-	-
+mena-32.png	sit down	-	-	-
+mena-33.png	SDA	-	-	-
+mena-34.png	TLN	-	-	-
+mena-35.png	Team Neon	-	-	-
+mena-36.png	To Be Determined	-	-	-
+mena-37.png	No mercy!	-	-	-
+mena-38.png	MMA	-	-	-
+mena-39.png	Nov 5th	-	-	-
+mena-40.png	8maile	-	-	-
+mena-41.png	G3bog	-	-	-
+mena-42.png	asad	-	-	-
+mena-43.png	3mesh	-	-	-
+mena-44.png	Fast Esport	-	-	-
+mena-45.png	rj	-	-	-
+mena-46.png	just miss no fake	-	-	-
+mena-47.png	360	-	-	-
+mena-48.png	MFM	-	-	-
+mena-49.png	Twenty One After Dark	-	-	-
+mena-50.png	Whispers in the Dark	-	-	-
+mena-51.png	Team Void.	-	-	-
+mena-52.png	Halal ball	-	-	-
+mena-53.png	Three Bears	-	-	-
+mena-54.png	2 harissa 1 koshari	-	-	-
+mena-55.png	Jaz1	-	-	-
+mena-56.png	Team ITZ	-	-	-
+mena-57.png	Lex	-	-	-
+mena-58.png	67	-	-	-
+mena-59.png	Antbhlk	-	-	-
+mena-60.png	klna darwn	-	-	-
+mena-61.png	2MS	-	-	-
+mena-62.png	NYR	-	-	-
+eu-01.png	Geekay Esports	25219819	https://liquipedia.net/commons/images/thumb/e/e1/Geekay_Esports_2024_allmode.png/600px-Geekay_Esports_2024_allmode.png	-
+eu-02.png	BIG	25179041	https://liquipedia.net/commons/images/thumb/8/80/BIG_2020_full_lightmode.png/600px-BIG_2020_full_lightmode.png	yes
+eu-03.png	Radosin Corp	25238825	-	-
+eu-04.png	Ikkaku	25244826	-	-
+eu-05.png	Rotation Station	25211643	https://liquipedia.net/commons/images/thumb/1/12/Rotation_Station_lightmode.png/600px-Rotation_Station_lightmode.png	yes
+eu-06.png	Pirate Token	25220255	-	-
+eu-07.png	WLT Gaming	25160369	https://liquipedia.net/commons/images/thumb/b/b6/WLT_Gaming_full_lightmode.png/600px-WLT_Gaming_full_lightmode.png	yes
+eu-08.png	Hey, its me, its joshyv.	25220346	-	-
+eu-10.png	TheCollector	25239740	-	-
+eu-12.png	RMH EZ	25097611	-	-
+eu-09.png	CKA	25233679	-	-
+eu-11.png	Oxalys Bunch	25229221	https://liquipedia.net/commons/images/thumb/8/86/Oxalys_Bunch_allmode.png/600px-Oxalys_Bunch_allmode.png	yes
+eu-13.png	Frites Esports Club	25170698	https://liquipedia.net/commons/images/thumb/c/cf/Frites_Esports_Club_lightmode.png/600px-Frites_Esports_Club_lightmode.png	yes
+eu-15.png	Detect Esports	25230572	https://liquipedia.net/commons/images/thumb/6/64/Detect_Esports_2024_lightmode.png/600px-Detect_Esports_2024_lightmode.png	-
+eu-14.png	OGC FC	25229612	https://liquipedia.net/commons/images/c/c5/OGC_FC_allmode.png	yes
+eu-16.png	joseadores	25239087	-	-
+eu-20.png	RRG	25179825	https://liquipedia.net/commons/images/thumb/c/cc/RRG_allmode.png/600px-RRG_allmode.png	-
+eu-17.png	Seleçao	25232965	https://liquipedia.net/commons/images/d/d5/Selecao_2026_allmode.png	yes
+eu-18.png	Phoenix Esports	25168277	https://liquipedia.net/commons/images/thumb/c/cf/Phoenix_Esports_UK_full_lightmode.png/600px-Phoenix_Esports_UK_full_lightmode.png	yes
+eu-21.png	No Balls Just Chase	25233525	-	-
+eu-19.png	Kundalini	25210800	-	-
+eu-22.png	NOKAR Esport	25230095	https://liquipedia.net/commons/images/c/c7/NOKAR_Esport_lightmode.png	yes
+eu-26.png	The Great Grizzlies	25217258	-	-
+eu-23.png	mommy asmr	25233270	-	-
+eu-28.png	PxR Team	25243513	https://liquipedia.net/commons/images/7/7b/PxR_Team_lightmode.png	-
+eu-24.png	SniR Esport	25237089	https://liquipedia.net/commons/images/3/37/SniR_Esport_2026_allmode.png	-
+eu-25.png	Reijin Corp	25240269	-	-
+eu-27.png	Kaydop Corp	25233824	-	-
+eu-29.png	NVS EV8	25229352	https://liquipedia.net/commons/images/thumb/5/59/NVS_EV8_lightmode.png/76px-NVS_EV8_lightmode.png	-
+eu-31.png	NOVO Esports	25236196	https://liquipedia.net/commons/images/thumb/2/27/NOVO_Esports_2024_full_allmode.png/600px-NOVO_Esports_2024_full_allmode.png	-
+eu-30.png	ola me llamo arturo y tu?	25238411	-	-
+eu-32.png	Aucune Chance Esports	25238824	https://liquipedia.net/commons/images/thumb/c/c2/Aucune_Chance_Esports_allmode.png/600px-Aucune_Chance_Esports_allmode.png	-
+eu-33.png	ASV	25062953	-	-
+eu-47.png	hunter bob with 7mm rifle	25236159	-	-
+eu-38.png	TAS	25240526	-	-
+eu-35.png	goopdy goop goop goop	25243968	-	-
+eu-36.png	pigeons	25137421	-	-
+eu-39.png	erg of mnu?	25244412	-	-
+eu-40.png	Crunchyzz	25227752	https://liquipedia.net/commons/images/thumb/5/5f/Crunchyzz_2026_lightmode.png/50px-Crunchyzz_2026_lightmode.png	-
+eu-43.png	Power Puff Girls	25241872	-	-
+eu-48.png	Omen reapers	25242840	https://liquipedia.net/commons/images/thumb/3/38/Omen_Reapers_allmode.png/33px-Omen_Reapers_allmode.png	-
+eu-45.png	RB Corp	25230282	https://liquipedia.net/commons/images/thumb/e/e8/RBCORP_lightmode.png/74px-RBCORP_lightmode.png	-
+eu-44.png	Next Generation	25186991	-	-
+eu-42.png	WWLC (Winners Win Losers Complain)	25232599	-	-
+eu-37.png	Tak bojuj ne	25244039	-	-
+eu-34.png	3 kebab lovers	25237138	-	-
+eu-41.png	Toon esport	25241857	https://liquipedia.net/commons/images/thumb/f/f4/TOON_Esport_lightmode.png/100px-TOON_Esport_lightmode.png	-
+eu-46.png	the gegen boys are coming through	25236222	-	-
+eu-52.png	Enisorail	25226316	https://liquipedia.net/commons/images/thumb/d/df/Enisorail_2025_oct_lightmode.png/600px-Enisorail_2025_oct_lightmode.png	-
+eu-53.png	Old AF	25230002	-	-
+eu-55.png	gooby goobers	25210064	-	-
+eu-59.png	d middle of chown (part 2)	25243766	-	-
+eu-61.png	Ruthless Unity	25244536	https://liquipedia.net/commons/images/thumb/b/ba/Ruthless_Unity_lightmode.png/600px-Ruthless_Unity_lightmode.png	-
+eu-62.png	ABS Esports	25243154	https://liquipedia.net/commons/images/thumb/7/7c/ABS_Esports_lightmode.png/600px-ABS_Esports_lightmode.png	-
+eu-60.png	Silent Reign	25243784	https://liquipedia.net/commons/images/d/d4/Silent_Reign_lightmode.svg	-
+eu-56.png	Fenerbahlers	25239244	-	-
+eu-50.png	Vörtex	25235198	-	-
+eu-63.png	2 Uncs 1 Baby	25137631	-	-
+eu-64.png	Team Very Good Job	25244233	-	-
+eu-57.png	run it back	25229796	-	-
+eu-58.png	Leveling Esport	25239080	-	-
+eu-51.png	Tripple B's	25244393	-	-
+eu-49.png	el Manipulator's	25235928	-	-
+eu-54.png	Glizzy	25229212	-	-
+eu-065.png	TSK Odin	25119181	-	-
+eu-066.png	Trazza	25232214	-	-
+eu-067.png	PMR	25214642	-	-
+eu-068.png	IceHorde	25239476	-	yes
+eu-069.png	Sidewalk sniffa	25242553	-	-
+eu-070.png	DayLight ESC	25229712	-	-
+eu-071.png	DOMUS Oblivion	25233596	-	-
+eu-072.png	Godalions	25244048	-	yes
+eu-073.png	FLY5 Esports	25235168	-	yes
+eu-074.png	Wooka Esport	25239133	-	yes
+eu-075.png	cloumsage tactique	25242414	-	-
+eu-076.png	Cheeky Tarts	25242278	-	-
+eu-077.png	smartizz company	25164239	-	-
+eu-078.png	Last Three Stars	25119212	-	-
+eu-079.png	KEBAB FTW	25243952	-	-
+eu-080.png	Galaxy Gaming	25230705	-	-
+eu-081.png	Esport BERG	25217301	-	-
+eu-082.png	Play that funky music white boy	25244302	-	-
+eu-083.png	EmporX Esports	25232181	-	-
+eu-084.png	G2	25137306	-	-
+eu-085.png	Boinas Bravas	25226393	-	-
+eu-086.png	chkoun is bro	25235426	-	-
+eu-087.png	Aran try	25237938	-	-
+eu-088.png	TimeToShine | Quartz	25238558	-	-
+eu-089.png	Laima	25232259	-	-
+eu-090.png	Visentra eSports	25243807	-	-
+eu-091.png	AW67 esports	25236009	-	-
+eu-092.png	mental gates	25237093	-	-
+eu-093.png	Lionera esport	25171923	-	-
+eu-094.png	LKK	25221236	-	-
+eu-095.png	Charlie´s Angels	25171062	-	-
+eu-096.png	Drafted Late Esports	25223649	-	-
+eu-097.png	TSK Valkyrie	25206548	-	-
+eu-098.png	Nätverket E-sport	25207046	-	-
+eu-099.png	DSQ Esports	25242833	-	yes
+eu-100.png	Bulgaria	25237019	-	-
+eu-101.png	Lilmix Esports	25189707	-	-
+eu-102.png	The Dirty Dawgs	25242255	-	-
+eu-103.png	Les boosted	25238406	-	-
+eu-104.png	ssl sans aim	25238259	-	-
+eu-105.png	TimeToShine | Moonstone	25242250	-	-
+eu-106.png	Vafan gör min bil	25243905	-	-
+eu-107.png	Team Brute	25237987	-	-
+eu-108.png	Team Deluxe	25205763	-	-
+eu-109.png	Rex Esports	25229220	-	yes
+eu-110.png	Goat Esports	25208217	-	-
+eu-111.png	Reapzi Esport	25137247	-	-
+eu-112.png	DeadRiZe	25105718	-	-
+eu-113.png	Atom Esport	25191312	-	-
+eu-114.png	Enisorail ACA	25229782	-	-
+eu-115.png	NightWolves Éclipse	25177629	-	-
+eu-116.png	Golden Horde	25133883	-	-
+eu-117.png	Bancosoam	25238039	-	-
+eu-118.png	DBZ Gaming	25126443	-	-
+eu-119.png	OH! TENGO SUERTE	25234291	-	-
+eu-120.png	ZRASIK	25243546	-	-
+eu-121.png	Obsidian-Phoenix	25206236	-	-
+eu-122.png	Mbappi Twizzy	25244420	-	-
+eu-123.png	Valkor Community	25244336	-	-
+eu-124.png	NGF	25230082	-	-
+eu-125.png	idk team	25244446	-	-
+eu-126.png	The Purge	25243495	-	-
+eu-127.png	SKITTLIZZ	25152895	-	-
+eu-128.png	Chupapi Gaming	25244440	-	-
+eu-129.png	yensae corp	25242769	-	-
+eu-130.png	qore	25244517	-	-
+eu-131.png	GhostWhite	25234016	-	-
+eu-132.png	ZURA E-Sports	25233985	-	-
+eu-133.png	DBK Esport	25172760	-	-
+eu-134.png	IDM	25233063	-	-
+eu-135.png	MME	25187579	-	-
+eu-136.png	FISK	25180580	-	-
+eu-137.png	Rhovyx	25244270	-	-
+eu-138.png	Ham Sandwich	25242392	-	-
+eu-139.png	Roman Empire Biscuit	25197990	-	-
+eu-140.png	Team Inertia	25228930	-	-
+eu-141.png	KDT Corp	25230308	-	-
+eu-142.png	First Try 67	25236389	-	-
+eu-143.png	2 PS5´s and 1 Xbox	25236597	-	-
+eu-144.png	MSUP Academy XXL Black	25242694	-	-
+eu-145.png	HoloFyrn Esports	25230464	-	-
+eu-146.png	RHOVYX ELYGIO	25101519	-	-
+eu-147.png	projeto max	25186906	-	-
+eu-148.png	Melon river by ivyteal & more	25234805	-	-
+eu-149.png	Tengen	25227245	-	-
+eu-150.png	Les 3 Esquinteurs	25243312	-	-
+eu-151.png	Oi anergoi	25197500	-	-
+eu-152.png	20yx esport	25242927	-	-
+eu-153.png	Exode	25229555	-	-
+eu-154.png	Socio hand Connpaniss	25243159	-	-
+eu-155.png	Shinobu	25227259	-	-
+eu-156.png	Chavi & co	25239484	-	-
+eu-157.png	Night Wolves Vortex	25243764	-	-
+eu-158.png	psychol enjoyer-1	25243983	-	-
+eu-159.png	Losh Tresh	25205179	-	-
+eu-160.png	Dumb, Dumber and Dumbest	25233921	-	-
+eu-161.png	BED zzz	25125637	-	-
+eu-162.png	Hamar	25244354	-	-
+eu-163.png	NFJM	25229043	-	-
+eu-164.png	DAWN	25183119	-	-
+eu-165.png	The Burgers.	25236612	-	-
+eu-166.png	LVW	25208047	-	-
+eu-167.png	Zenyx	25233665	-	-
+eu-168.png	KSR	25170673	-	-
+eu-169.png	Oblivion	25236079	-	-
+eu-170.png	Malyce	25229371	-	-
+eu-171.png	Minkz Gaming	25201732	-	-
+eu-172.png	Dönerhändler	25127630	-	-
+eu-173.png	Mozart Corp	25242304	-	-
+eu-174.png	Fennex Esport	25244640	-	-
+eu-175.png	We don't know	25238258	-	-
+eu-176.png	AKYBA	25242837	-	-
+eu-177.png	Team Ruff	25229550	-	-
+eu-178.png	RedBlood Esport	25243712	-	-
+eu-179.png	SAAAAAJTOS GOLYOOOOK	25226485	-	-
+eu-180.png	Mutual custody of Unitz	25216054	-	-
+eu-181.png	blaze_rl.'s team	25236800	-	-
+eu-182.png	idk name.	25237808	-	-
+eu-183.png	ORB Esports	25218880	-	-
+eu-184.png	SniR Académie	25232904	-	-
+eu-185.png	The Flying Dutchman	25243811	-	-
+eu-186.png	ELYSIUM-1	25244490	-	-
+eu-187.png	Wocket Liege	25243545	-	-
+eu-188.png	lo siento	25179899	-	-
+eu-189.png	FAMILLE RECOMPOSÉE	25101167	-	-
+eu-190.png	Kami-1	25229406	-	-
+eu-191.png	Backboardbenders	25236405	-	-
+eu-192.png	AToM KYU	25229890	-	-
+eu-193.png	Dachdecker	25165868	-	-
+eu-194.png	Love For That	25244399	-	-
+eu-195.png	Kuro Neko Esport	25239827	-	-
+eu-196.png	3DG Academy	25234983	-	-
+eu-197.png	Binary	25104714	-	-
+eu-198.png	saturlity2	25172662	-	-
+eu-199.png	m&m's esport	25191190	-	-
+eu-200.png	Vezyn	25242403	-	-
+eu-201.png	super team	25229520	-	-
+eu-202.png	NightWatch	25210542	-	-
+eu-203.png	MoonLab Galaxy	25143499	-	-
+eu-204.png	Les Baraki	25236847	-	-
+eu-205.png	Gael force	25231300	-	-
+eu-206.png	VZN	25137574	-	-
+eu-207.png	Bokadi	25144595	-	-
+eu-208.png	Satella	25233279	-	-
+eu-209.png	Badonkadonk	25227648	-	-
+eu-210.png	Koya Esport	25243789	-	-
+eu-211.png	LCE Rouge	25243736	-	-
+eu-212.png	TLL Mechanicals Abuses	25131407	-	-
+eu-213.png	Booty Bouncers	25243169	-	-
+eu-214.png	NFD	25244563	-	-
+eu-215.png	bring back prize money	25244363	-	-
+eu-216.png	Elerix-Esport	25237039	-	-
+eu-217.png	joseo2k	25142825	-	-
+eu-218.png	Billy Bob and jerry	25235350	-	-
+eu-219.png	UncNation	25236586	-	-
+eu-220.png	VANTA	25235151	-	-
+eu-221.png	ZRAALL	25243758	-	-
+eu-222.png	AFE	25226731	-	-
+eu-223.png	💅Rocket League Baddies💅	25168713	-	-
+eu-224.png	Retirement home	25227318	-	-
+eu-225.png	Spartans	25210063	-	-
+eu-226.png	XenoCorp 511	25229284	-	-
+eu-227.png	Vantex eSport	25172523	-	-
+eu-228.png	2 dropkicks 1 fountain boy	25242084	-	-
+eu-229.png	Noctiv Lairon	25239475	-	-
+eu-230.png	Kierrätetyt mielet	25244120	-	-
+eu-231.png	no u	25234871	-	-
+eu-232.png	Crow 6	25190423	-	-
+eu-233.png	EC Alsace	25243488	-	-
+eu-234.png	Sandwock Gaming	25088543	-	-
+eu-235.png	Youkoso	25222387	-	-
+eu-236.png	BOP HOUSE ON TOP	25244181	-	-
+eu-237.png	Papaoutai	25205730	-	-
+eu-238.png	OCEAN MEN ESPORTS	25234631	-	-
+eu-239.png	Hyper Raze	25237490	-	-
+eu-240.png	Team Mentality	25229683	-	-
+eu-241.png	Top right (Never back down)	25244168	-	-
+eu-242.png	dobre chłopaki	25244025	-	-
+eu-243.png	Friction	25243776	-	-
+eu-244.png	Le Refuge	25229671	-	-
+eu-245.png	Tripple T	25244532	-	-
+eu-246.png	Noir E-Sport	25229011	-	-
+eu-247.png	Powerpuff girls	25115176	-	-
+eu-248.png	Tu as tort	25237936	-	-
+eu-249.png	Azure Dragons	25213836	-	-
+eu-250.png	TPS Main	25177420	-	-
+eu-251.png	#needthat	25211745	-	-
+eu-252.png	Fennec Airlines	25209073	-	-
+eu-253.png	abdukodir khusanov	25238425	-	-
+eu-254.png	No money all honey	25244415	-	-
+eu-255.png	PUH	25191710	-	-
+eu-256.png	Alvin i wiewiórki	25228256	-	-
+eu-257.png	Promiscuous Girl's	25244239	-	-
+eu-258.png	No Clue	25243960	-	-
+eu-259.png	Team ReVere	25236464	-	-
+eu-260.png	V1-Esport -2	25170453	-	-
+eu-261.png	Spanish Boys	25234982	-	-
+eu-262.png	RLGym	25216498	-	-
+eu-263.png	La Secte	25210548	-	-
+eu-264.png	KFC Lovers	25243880	-	-
+eu-265.png	spacestation GAYming	25098297	-	-
+eu-266.png	TEAM SOA	25244573	-	-
+eu-267.png	100 Boost Still Lost	25244338	-	-
+eu-268.png	Sina	25237249	-	-
+eu-269.png	Kuro Neko 1K7	25236598	-	-
+eu-270.png	chill guys-1	25217840	-	-
+eu-271.png	Starköl mains	25243982	-	-
+eu-272.png	Radon E-Sports	25189058	-	-
+eu-273.png	Brick Wallz	25235817	-	-
+eu-274.png	Azura	25236933	-	-
+eu-275.png	The fat squad	25242098	-	-
+eu-276.png	die trying	25119765	-	-
+eu-277.png	currantes	25230199	-	-
+eu-278.png	Tipico main	25234083	-	-
+eu-279.png	ZX9 Katsumaru	25234915	-	-
+eu-280.png	Team Vision	25243946	-	-
+eu-281.png	FC Brighton	25235722	-	-
+eu-282.png	Elisium	25243731	-	-
+eu-283.png	Team Glowstar	25235932	-	-
+eu-284.png	i just packed tradable jude bellingham	25209785	-	-
+eu-285.png	PEC HUMANt	25242073	-	-
+eu-286.png	eSport Line Horizon	25091447	-	-
+eu-287.png	eSport Line Erebos	25198771	-	-
+eu-288.png	goats in boats	25097226	-	-
+eu-289.png	BNB FC	25230345	-	-
+eu-290.png	y que fouette	25238818	-	-
+eu-291.png	DZMafia	25228530	-	-
+eu-292.png	jamal66156157	25235876	-	-
+eu-293.png	Kuro Neko	25229906	-	-
+eu-294.png	SLR Académique	25227825	-	-
+eu-295.png	Hashtag Fairs	25128912	-	-
+eu-296.png	Lightning Eleven Esports	25234080	-	-
+eu-297.png	Mediocre Cheddah	25238316	-	-
+eu-298.png	Team Flype	25208356	-	-
+eu-299.png	EXALTIA CORP	25105672	-	-
+eu-300.png	BEOWULF	25243931	-	-
+eu-301.png	2 crumpets 1 waffle	25169700	-	-
+eu-302.png	Pink Fluffy Unicorns	25237374	-	-
+eu-303.png	OikawaSR4	25244496	-	-
+eu-304.png	Karmine Dort	25238529	-	-
+eu-305.png	The Domesday Book	25236294	-	-
+eu-306.png	3 Moggeteers	25072447	-	-
+eu-307.png	Nautic A	25232586	-	-
+eu-308.png	train sim enthusiasts	25244424	-	-
+eu-309.png	Oryx-1	25219296	-	-
+eu-310.png	burger buns	25244431	-	-
+eu-311.png	Tiguidou	25235309	-	-
+eu-312.png	Atom 5G-A	25238002	-	-
+eu-313.png	Knapp On Money	25179919	-	-
+eu-314.png	Nocturne Gale	25124807	-	-
+eu-315.png	Power Keeper	25200784	-	-
+eu-316.png	Godalions Traze	25228218	-	-
+eu-317.png	TRP	25162610	-	-
+eu-318.png	CCP	25106189	-	-
+eu-319.png	Vertex	25213921	-	-
+eu-320.png	Umbrella	25237090	-	-
+eu-321.png	Team Justice	25242056	-	-
+eu-322.png	5M Marítimo	25243375	-	-
+eu-323.png	ZAP ZAP	25230509	-	-
+eu-324.png	Galactica	25237779	-	-
+eu-325.png	Gabrielli Martinelli	25243767	-	-
+eu-326.png	Austrian Force	25101423	-	-
+eu-327.png	K2	25238301	-	-
+eu-328.png	Vanguards	25244323	-	-
+eu-329.png	Binary B	25157510	-	-
+eu-330.png	Sweild	25199910	-	-
+eu-331.png	Obesiktas	25199020	-	-
+eu-332.png	Chi Latte	25243323	-	-
+eu-333.png	APOKEFALOS B	25111618	-	-
+eu-334.png	V1Bomen	25238820	-	-
+eu-335.png	Eclipse VX	25142767	-	-
+eu-336.png	I'm Steel Standing	25244142	-	-
+eu-337.png	LCE Blanc	25244331	-	-
+eu-338.png	TimeToShine | Umbrix	25199372	-	-
+eu-339.png	LMN Lynqor	25226465	-	-
+eu-340.png	Brexit, Bikes & Bagpipes	25182193	-	-
+eu-341.png	I got up out my Birkin	25243809	-	-
+eu-342.png	speedy rice cookers	25244016	-	-
+eu-343.png	cosmic esport	25137963	-	-
+eu-344.png	ELU Esport	25242958	-	-
+eu-345.png	Nexora	25154480	-	-
+eu-346.png	Northampton Kinetix	25233847	-	-
+eu-347.png	1FA eSports	25220894	-	-
+eu-348.png	FAMtastik	25075244	-	-
+eu-349.png	FC Hors Jeu	25244195	-	-
+eu-350.png	Zx9 Bubble	25228185	-	-
+eu-351.png	EYS Esports	25169373	-	-
+eu-352.png	OUTLAW	25219812	-	-
+eu-353.png	Aerial Taker	25219470	-	-
+eu-354.png	No Boost No Brain	25239092	-	-
+eu-355.png	No Limit 999	25244103	-	-
+eu-356.png	Ministarstvo vanjskih poslova	25224862	-	-
+eu-357.png	Mushroom Esports	25200674	-	-
+eu-358.png	Zgegos Prime	25099149	-	-
+eu-359.png	valkor ragnakor	25227537	-	-
+eu-360.png	Zbub	25078904	-	-
+eu-361.png	Free sigeon	25238171	-	-
+eu-362.png	Baldys a nerd	25241369	-	-
+eu-363.png	Foward	25117650	-	-
+eu-364.png	Doordashers	25218633	-	-
+eu-365.png	Vexium Esport	25244197	-	-
+eu-366.png	winuh	25236108	-	-
+eu-367.png	Scuti	25237837	-	-
+eu-368.png	Crimson Bloom	25222428	-	-
+eu-369.png	V1	25160543	-	-
+eu-370.png	Atletico de la Barra del Bar	25213716	-	-
+eu-371.png	BREXIT MEANS BREXIT	25238861	-	-
+eu-372.png	Skôll	25199882	-	-
+eu-373.png	The Avengers	25238526	-	-
+eu-374.png	Rhovyx Apex	25233336	-	-
+eu-375.png	Vantyx Esport	25229939	-	-
+eu-376.png	CrazeGaming	25134455	-	-
+eu-377.png	Vengeance Experts	25155632	-	-
+eu-378.png	Croustille corp	25243900	-	-
+eu-379.png	Exaltia Vega	25134507	-	-
+eu-380.png	ADAM SQUARED	25229682	-	-
+eu-381.png	Gitanos primes fc	25205617	-	-
+eu-382.png	GentleBoys	25244565	-	-
+eu-383.png	Sky Académique	25212908	-	-
+eu-384.png	Yo les bg j'espère que c'était Notix埉 Ciao !!!!	25241545	-	-
+eu-385.png	Manginho	25242375	-	-
+eu-386.png	Kovarg	25222455	-	-
+eu-387.png	Team NeGan	25243837	-	-
+eu-388.png	Zoldyck esport	25237996	-	-
+eu-389.png	Valkor Académie	25244560	-	-
+eu-390.png	Moonlab Crescent	25228611	-	-
+eu-391.png	FJV	25237236	-	-
+eu-392.png	No Fake Only Miss	25219266	-	-
+eu-393.png	Västerås Esports	25244566	-	-
+eu-394.png	Triple Ronzi	25221735	-	-
+eu-395.png	UNIcos	25221259	-	-
+eu-396.png	Biomix's kittens	25244510	-	-
+eu-397.png	Zenyx eSports	25234265	-	-
+eu-398.png	Zx9	25219384	-	-
+eu-399.png	UnculturedPoultry	25228686	-	-
+eu-400.png	Els Torracollons	25222326	-	-
+eu-401.png	Néit Esports	25237846	-	-
+eu-402.png	NOVACAIN	25244200	-	-
+eu-403.png	Woletin	25090295	-	-
+eu-404.png	Esport prout	25209169	-	-
+eu-405.png	9f1	25200554	-	-
+eu-406.png	IP Esport	25125832	-	-
+eu-407.png	Lallarna	25244489	-	-
+eu-408.png	Japko Esport	25143011	-	-
+eu-409.png	les troubadours	25136907	-	-
+eu-410.png	trent/uon	25228786	-	-
+eu-411.png	DSQ Academy	25244055	-	-
+eu-412.png	zero boost and a dream	25243388	-	-
+eu-413.png	Electium eS	25211731	-	-
+eu-414.png	Jova Esp.	25233373	-	-
+eu-415.png	Angelic	25234978	-	-
+eu-416.png	League Of Potatoes	25172505	-	-
+eu-417.png	Mushu’s Unpaid Interns	25188839	-	-
+eu-418.png	All Hate'M	25234259	-	-
+eu-419.png	ORIGINS ECLIPSE	25243122	-	-
+eu-420.png	Mirage	25078218	-	-
+eu-421.png	What Would Jesus Do? Esport	25237309	-	-
+eu-422.png	Predicators	25164648	-	-
+eu-423.png	Los Canariones eSports	25244303	-	-
+eu-424.png	NDC	25063860	-	-
+eu-425.png	Thefastroute.	25101639	-	-
+eu-426.png	TBD Under Review	25164200	-	-
+eu-427.png	Aran zenitsu	25235894	-	-
+eu-428.png	Gracz Spocuch	25211292	-	-
+eu-429.png	london's saviours	25232554	-	-
+eu-430.png	Edam in Brazil	25219894	-	-
+eu-431.png	Les Exilés	25236238	-	-
+eu-432.png	DM Harpie	25177714	-	-
+eu-433.png	idk bro	25208442	-	-
+eu-434.png	Wallix E-sport	25134453	-	-
+eu-435.png	MERICLESS GAMING	25187833	-	-
+eu-436.png	Delta Garuda	25210996	-	-
+eu-437.png	SBR Esports	25063968	-	-
+eu-438.png	rosko mafia	25225986	-	-
+eu-439.png	Hamaqua	25187494	-	-
+eu-440.png	PKU eSports e.V.	25226805	-	-
+eu-441.png	PSP MOON	25190681	-	-
+eu-442.png	Shadow Esport	25228889	-	-
+eu-443.png	TRIPLE F	25161815	-	-
+eu-444.png	ATOM IDC	25236263	-	-
+eu-445.png	#wifedat	25176101	-	-
+eu-446.png	Les ténèbres	25182436	-	-
+eu-447.png	Team Complex	25237982	-	-
+eu-448.png	Three Hungry Hogs	25170192	-	-
+eu-449.png	LOFI Esports	25224851	-	-
+eu-450.png	ROC eSports	25243732	-	-
+eu-451.png	Rocket Losers	25146704	-	-
+eu-452.png	Team Urgent	25220797	-	-
+eu-453.png	MDU	25187245	-	-
+eu-454.png	Lechia Gdańsk	25238621	-	-
+eu-455.png	La Team du Peuple	25242852	-	-
+eu-456.png	idk	25236244	-	-
+eu-457.png	SCB Reign	25237198	-	-
+eu-458.png	Vantyx 1	25220304	-	-
+eu-459.png	fury corp	25118851	-	-
+eu-460.png	Team HZ	25244636	-	-
+eu-461.png	NCKS	25228719	-	-
+eu-462.png	Whiff Khalifa	25228495	-	-
+eu-463.png	Team Vapitra	25071624	-	-
+eu-464.png	Team TXR	25186929	-	-
+eu-465.png	PapisSinPijama eSports	25235575	-	-
+eu-466.png	zhma on scrim	25221817	-	-
+eu-467.png	oreilly's pawns	25236794	-	-
+eu-468.png	No Luck Just Clutch	25244258	-	-
+eu-469.png	just spain	25126739	-	-
+eu-470.png	Sharkz	25226522	-	-
+eu-471.png	NFA	25219507	-	-
+eu-472.png	NWUN	25244642	-	-
+eu-473.png	Vernon gang	25234713	-	-
+eu-474.png	Uncs of Norway	25244612	-	-
+eu-475.png	Valoria Esport	25238178	-	-
+eu-476.png	NOVA Eclipse	25244014	-	-
+eu-477.png	FAN	25235061	-	-
+eu-478.png	Kortlings goodboys	25235243	-	-
+eu-479.png	Jörmungand	25223414	-	-
+eu-480.png	ICE_ESPORTS	25206922	-	-
+eu-481.png	HSP eSports	25243586	-	-
+eu-482.png	OL Ignition Dynasty A	25072992	-	-
+eu-483.png	ULL FOR THE WIN	25229496	-	-
+eu-484.png	Ruthless	25236542	-	-
+eu-485.png	No Fake Just Miss-2	25244526	-	-
+eu-486.png	Chronix	25236990	-	-
+eu-487.png	Las Caritas	25244426	-	-
+eu-488.png	Exe Dynasty	25236782	-	-
+eu-489.png	Lionera Persica	25244357	-	-
+eu-490.png	Lumina !	25228467	-	-
+eu-491.png	podyaK Corp	25244550	-	-
+eu-492.png	legends	25153428	-	-
+eu-493.png	DeadRiZe X Team	25200237	-	-
+eu-494.png	LKS	25205290	-	-
+eu-495.png	♠ On est la l'équipe ♠	25238012	-	-
+eu-496.png	Leader Drive	25227297	-	-
+eu-497.png	Faqzy Esports | Fryqxest	25187511	-	-
+eu-498.png	Dies Das Ananas	25106907	-	-
+eu-499.png	ww team	25241826	-	-
+eu-500.png	SWL Legacy	25138003	-	-
+eu-501.png	Team Vz	25177487	-	-
+eu-502.png	Et Boom Boom Boom!!	25235718	-	-
+eu-503.png	Elysium	25217339	-	-
+eu-504.png	Brilliant Esport	25163856	-	-
+eu-505.png	FCL écureuil	25217803	-	-
+eu-506.png	FC Counia Mawmaw	25238630	-	-
+eu-507.png	Team HB	25242637	-	-
+eu-508.png	Electium eS B	25229329	-	-
+eu-509.png	Reverb's team	25242473	-	-
+eu-510.png	OH GANG	25238964	-	-
+eu-511.png	Rocket Dojo	25227974	-	-
+eu-512.png	Electium eS G	25242918	-	-
+eu-513.png	les fruits	25190077	-	-
+eu-514.png	PaNier Delice	25092372	-	-
+eu-515.png	Become Legends	25226728	-	-
+eu-516.png	regnum4games Elite	25242856	-	-
+eu-517.png	Al barkah	25242804	-	-
+eu-518.png	Baguette Dragon	25215163	-	-
+eu-519.png	Antonio Recio	25237891	-	-
+eu-520.png	KEP KREW	25156599	-	-
+eu-521.png	Roman bananas	25243891	-	-
+eu-522.png	good question homie	25243770	-	-
+eu-523.png	Asnero eSports II	25241596	-	-
+eu-524.png	Synergy Esport	25172226	-	-
+eu-525.png	Team Desire	25124530	-	-
+eu-526.png	On est là ça suffit	25142044	-	-
+eu-527.png	Ghent	25082332	-	-
+eu-528.png	whatever	25130004	-	-
+eu-529.png	Oryx	25188673	-	-
+eu-530.png	Cierzo Academy	25127501	-	-
+eu-531.png	We Overslept	25235907	-	-
+eu-532.png	Karhujen kopla	25106005	-	-
+eu-533.png	Iberos	25137494	-	-
+eu-534.png	ISR	25191874	-	-
+eu-535.png	Nautic B	25244360	-	-
+eu-536.png	Throat Goats	25234626	-	-
+eu-537.png	The Big Three.	25199380	-	-
+eu-538.png	3DG NoBoostSlowi	25071552	-	-
+eu-539.png	La Guilde	25182779	-	-
+eu-540.png	Nopepperoid	25160561	-	-
+eu-541.png	AAM Esports	25102479	-	-
+eu-542.png	Rhovyx Error	25238978	-	-
+eu-543.png	Boulickers	25162274	-	-
+eu-544.png	PxR Sith	25238221	-	-
+eu-545.png	Triple Trouble	25238793	-	-
+eu-546.png	R.I.M	25179463	-	-
+eu-547.png	HSP ACADEMY B	25229557	-	-
+eu-548.png	Lightning E-sport	25244299	-	-
+eu-549.png	Curveball Cartel	25164972	-	-
+eu-550.png	Shadow force	25233738	-	-
+eu-551.png	UL	25237937	-	-
+eu-552.png	TITAN TEAM	25240708	-	-
+eu-553.png	Artificial Team	25182176	-	-
+eu-554.png	Tom Pearls	25227446	-	-
+eu-555.png	Greecy Flavourless Baguetti	25221655	-	-
+eu-556.png	Taco Rebellion	25163928	-	-
+eu-557.png	THEskittles	25244623	-	-
+eu-558.png	NO FAKE JUST MISS-2	25242902	-	-
+eu-559.png	NISH COUZ TEAM	25229580	-	-
+eu-560.png	Ctrl Alt Défaite	25242791	-	-
+eu-561.png	Final Form (FFM)	25128101	-	-
+eu-562.png	Lock In Tm8	25242251	-	-
+eu-563.png	The Arthystical Black Sheep	25236412	-	-
+eu-564.png	Akuku	25211220	-	-
+eu-565.png	Lightning Light Esports	25164346	-	-
+eu-566.png	Gardeners	25107024	-	-
+eu-567.png	austrian force academy	25236797	-	-
+eu-568.png	Team Gremory	25219336	-	-
+eu-569.png	moskoog	25235456	-	-
+eu-570.png	NameLess E-Sports	25228186	-	-
+eu-571.png	SP Satyr	25190464	-	-
+eu-572.png	Apex Genesis Exotics	25234814	-	-
+eu-573.png	Shabab Rocket	25227289	-	-
+eu-574.png	KESITOX	25233405	-	-
+eu-575.png	Atlantic RL	25164449	-	-
+eu-576.png	ASTRA	25238902	-	-
+eu-577.png	The 6m Deniers	25233695	-	-
+eu-578.png	The Last Night	25074960	-	-
+eu-579.png	Luftverkehrskontrolle	25062844	-	-
+eu-580.png	Lumina esport (Astra)	25244576	-	-
+eu-581.png	Raddia Dictator	25115879	-	-
+eu-582.png	AERYX	25229899	-	-
+eu-583.png	Sunrise	25106767	-	-
+eu-584.png	CTT	25192602	-	-
+eu-585.png	Blindspot	25221717	-	-
+eu-586.png	OVGU REAPERS	25235261	-	-
+eu-587.png	Los Chicos	25211917	-	-
+eu-588.png	Los Multiculturales	25103706	-	-
+eu-589.png	Kassadinha2's team	25163520	-	-
+eu-590.png	TMate	25209552	-	-
+eu-591.png	Raze Esport	25244284	-	-
+eu-592.png	NoBak	25238172	-	-
+eu-593.png	3DG Seahwaks	25243847	-	-
+eu-594.png	ODL Esports	25243542	-	-
+eu-595.png	GIOGGIO AMMANI ESPORTS	25220651	-	-
+eu-596.png	No Fake Just Miss	25244384	-	-
+eu-597.png	SJK	25244135	-	-
+eu-598.png	Nafe	25206986	-	-
+eu-599.png	SBF	25244564	-	-
+eu-600.png	tiktokerki	25243816	-	-
+eu-601.png	HSP Academy A-1	25244293	-	-
+eu-602.png	DOMUS Astra	25232756	-	-
+eu-603.png	Cordon Bleu Penders	25216974	-	-
+eu-604.png	Bracelet électronique	25080300	-	-
+eu-605.png	Golden Snitch	25111163	-	-
+eu-606.png	London Legion	25199857	-	-
+eu-607.png	Pulpe Clan	25235230	-	-
+eu-608.png	Team UKI	25242882	-	-
+eu-609.png	Chill Guys-1	25232948	-	-
+eu-610.png	Sklejka	25236983	-	-
+eu-611.png	Canarios	25242531	-	-
+eu-612.png	AEROWISP ESPORTS	25165100	-	-
+eu-613.png	VANTAGE	25217125	-	-
+eu-614.png	RLS	25154260	-	-
+eu-615.png	HATED	25238375	-	-
+eu-616.png	Zok corp	25243178	-	-
+eu-617.png	DOSE	25202243	-	-
+eu-618.png	One Piece	25090055	-	-
+eu-619.png	Apex Genesis Vanguard	25244609	-	-
+eu-620.png	2goats1joe-1	25242027	-	-
+eu-621.png	Trinity	25244368	-	-
+eu-622.png	ZeroX	25236372	-	-
+eu-623.png	LD Legacy	25242558	-	-
+eu-624.png	MFR	25197417	-	-
+eu-625.png	Garu karosszéria	25120604	-	-
+eu-626.png	SBQ	25232439	-	-
+eu-627.png	Gorpus	25082095	-	-
+eu-628.png	7&7 Frost	25216526	-	-
+eu-629.png	les mécréants	25242499	-	-
+eu-630.png	ATOM VDC	25232166	-	-
+eu-631.png	TAP sports	25230604	-	-
+eu-632.png	Team W1n	25237828	-	-
+eu-633.png	PxR Heisenberg	25237814	-	-
+eu-634.png	Novaris Esports	25227712	-	-
+eu-635.png	Los Picha	25244644	-	-
+eu-636.png	Wiertarka spalinowa	25235187	-	-
+eu-637.png	MKD	25157445	-	-
+eu-638.png	GKG	25209494	-	-
+eu-639.png	The Unemployed	25082745	-	-
+eu-640.png	Wwarden	25235190	-	-
+eu-641.png	Golditos	25074255	-	-
+eu-642.png	last min	25244583	-	-
+eu-643.png	apex genesis	25197310	-	-
+eu-644.png	Blackfennec Glazing	25098607	-	-
+eu-645.png	whiff merchants	25237513	-	-
+eu-646.png	HandicapRL	25188530	-	-
+eu-647.png	Tuga Esports	25112059	-	-
+eu-648.png	cl4sh on top	25162503	-	-
+eu-649.png	RECKON	25200453	-	-
+eu-650.png	CKF	25152518	-	-
+eu-651.png	HORYA	25242595	-	-
+eu-652.png	Keilat	25200109	-	-
+eu-653.png	Void clan	25235253	-	-
+eu-654.png	Palomeros	25099548	-	-
+eu-655.png	LAS TEAM	25201371	-	-
+eu-656.png	Burger Burger Big Mac	25102461	-	-
+eu-657.png	No Fake Just Miss-1	25227756	-	-
+eu-658.png	Passenger Princess’s	25234167	-	-
+eu-659.png	PsychoTacosAddict	25188863	-	-
+eu-660.png	ARDOR CREW	25227363	-	-
+eu-661.png	SKS	25162233	-	-
+eu-662.png	Drakvenesports	25070123	-	-
+eu-663.png	NPO RL	25236906	-	-
+eu-664.png	xs family	25244503	-	-
+eu-665.png	supersonic shadows	25142272	-	-
+eu-666.png	Weird Car Guys	25201947	-	-
+eu-667.png	squrcz	25219662	-	-
+eu-668.png	Team Rosè	25136889	-	-
+eu-669.png	Trabalhadores da obra	25234788	-	-
+eu-670.png	Neuille Corp	25200221	-	-
+eu-671.png	Elora	25244635	-	-
+eu-672.png	No Licensed Drivers	25242735	-	-
+eu-673.png	mal dies mal das	25127421	-	-
+eu-674.png	Team Phase	25168971	-	-
+eu-675.png	Space Corp	25267128	-	-
+eu-676.png	Exerticus	25195132	-	-
+eu-677.png	SP F.Blitz	25213741	-	-
+eu-678.png	Boost Before Ball	25238173	-	-
+eu-679.png	Emperior eSports	25083477	-	-
+eu-680.png	ReplayLabs	25218438	-	-
+eu-681.png	CNS	25244455	-	-
+eu-682.png	WhiteDragon	25207901	-	-
+eu-683.png	Revault Esports	25187397	-	-
+eu-684.png	NovaCore	25242291	-	-
+eu-685.png	Shadow Unite	25081796	-	-
+eu-686.png	Honored	25110563	-	-
+eu-687.png	Team Baller	25237353	-	-
+eu-688.png	Altarion Esports (eclipse)	25230510	-	-
+eu-689.png	Noxera eSport	25234998	-	-
+eu-690.png	Good Game	25244639	-	-
+eu-691.png	Bonzai	25136740	-	-
+eu-692.png	Evil Mates	25242494	-	-
+eu-693.png	paleta	25243944	-	-
+eu-694.png	K-Team	25235675	-	-
+eu-695.png	La Meute RC	25170073	-	-
+eu-696.png	JOVA Clarity Esport	25229806	-	-
+eu-697.png	Limitless Esports	25244052	-	-
+eu-698.png	YCK	25097886	-	-
+eu-699.png	big mac enjoyers	25226918	-	-
+eu-700.png	APFSDS	25244237	-	-
+eu-701.png	Vision	25099352	-	-
+eu-702.png	Vorpal Esport	25244032	-	-
+eu-703.png	101%	25216784	-	-
+eu-704.png	Ionik V	25242738	-	-
+eu-705.png	Polaris Gaming	25209080	-	-
+eu-706.png	ZyberCorp Esports	25229914	-	-
+eu-707.png	Trap Boys	25069516	-	-
+eu-708.png	Leganés RL	25173054	-	-
+eu-709.png	White Star line	25221088	-	-
+eu-710.png	team CYBER	25079938	-	-
+eu-711.png	WBC	25242218	-	-
+eu-712.png	GC MENTAL	25198450	-	-
+eu-713.png	Pitogyro	25237576	-	-
+eu-714.png	AOL	25227692	-	-
+eu-715.png	BRUH	25242935	-	-
+eu-716.png	RHY CHAOS	25235484	-	-
+eu-717.png	Genesis 1x	25220430	-	-
+eu-718.png	MRV	25134679	-	-
+eu-719.png	Casually Better	25243979	-	-
+eu-720.png	Peanut Butter Jelly Time	25146297	-	-
+eu-721.png	Big Woo	25244450	-	-
+eu-722.png	The Mediatok Alliance	25218259	-	-
+eu-723.png	pasta al ragu	25244545	-	-
+eu-724.png	Fear our Pops	25230835	-	-
+eu-725.png	CRUSTACIO CRUJIENTE	25244217	-	-
+eu-726.png	BPS	25236824	-	-
+eu-727.png	LKR	25237245	-	-
+eu-728.png	Nova esport	25064546	-	-
+eu-729.png	Lunaria Esport	25153089	-	-
+eu-730.png	4Fun	25244010	-	-
+eu-731.png	Newcomers	25189712	-	-
+eu-732.png	Obesiktas B	25244158	-	-
+eu-733.png	Stół z Powyłamywanymi Nogami	25180411	-	-
+eu-734.png	Team MT	25227287	-	-
+eu-735.png	Claire de Lune	25200830	-	-
+eu-736.png	Free Title	25233089	-	-
+eu-737.png	Nie Pojem	25244498	-	-
+eu-738.png	Octane Fuel Gaming	25227958	-	-
+eu-739.png	Arqon	25244621	-	-
+eu-740.png	Bums	25069484	-	-
+eu-741.png	NBR	25133767	-	-
+eu-742.png	Team Vortex	25125478	-	-
+eu-743.png	On the top	25190268	-	-
+eu-744.png	Low Cortisol Bellakos	25071910	-	-
+eu-745.png	Academy Show Esport	25108790	-	-
+eu-746.png	No Fake Just Miss-2	25242895	-	-
+eu-747.png	N4tty Esports	25233771	-	-
+eu-748.png	Noxious	25188067	-	-
+eu-749.png	Triple amenaza	25213206	-	-
+eu-750.png	KSB	25244227	-	-
+eu-751.png	Fenrir	25234169	-	-
+eu-752.png	sons of stick	25235098	-	-
+eu-753.png	Shawerma	25243958	-	-
+eu-754.png	The Killierz	25185649	-	-
+eu-755.png	Geordie Giants	25234743	-	-
+eu-756.png	e7d	25243804	-	-
+eu-757.png	Panique au Plafond	25230019	-	-
+eu-758.png	M7byn 67	25237599	-	-
+eu-759.png	Nova Esports	25237491	-	-
+eu-760.png	Wooden Spoon Limited	25230078	-	-
+eu-761.png	Team Kairos	25216627	-	-
+eu-762.png	Team Nexus	25168594	-	-
+eu-763.png	Blocus Modbus	25161312	-	-
+eu-764.png	Team Nitroze	25197785	-	-
+eu-765.png	Saluuuut	25226095	-	-
+eu-766.png	KRYSA ESPORTS	25219183	-	-
+eu-767.png	Paskosen kipinä esport	25235115	-	-
+eu-768.png	Tini Ninja Rats	25179704	-	-
+eu-769.png	GET UALED	25242799	-	-
+eu-770.png	Eclipse	25243994	-	-
+eu-771.png	OskiRL	25137154	-	-
+eu-772.png	7LTITA team	25196400	-	-
+eu-773.png	Maghreb esports	25236074	-	-
+eu-774.png	ESPORT LEMELE	25219855	-	-
+eu-775.png	Atropelleiros	25204769	-	-
+eu-776.png	Nexus	25244422	-	-
+eu-777.png	WWW	25188688	-	-
+eu-778.png	RG Twilight	25217726	-	-
+eu-779.png	yes i miss no fake	25097362	-	-
+eu-780.png	G2 x C&K	25242656	-	-
+eu-781.png	jajeczka fc	25243509	-	-
+eu-782.png	MTBT	25134433	-	-
+eu-783.png	Moon Walkers	25157433	-	-
+eu-784.png	Fluorite Esports	25172657	-	-
+eu-785.png	Caked up Caveliers	25210130	-	-
+eu-786.png	Errand Boys	25105214	-	-
+eu-787.png	Anchoa eSports	25226758	-	-
+eu-788.png	PxR Venom	25064953	-	-
+eu-789.png	Buxton defenders	25242790	-	-
+eu-790.png	Road to Title	25097335	-	-
+eu-791.png	Lostres12345	25189971	-	-
+eu-792.png	iNeRT	25170841	-	-
+eu-793.png	MR8	25156258	-	-
+eu-794.png	Touché Noir	25174712	-	-
+eu-795.png	Team Mind Second main	25244409	-	-
+eu-796.png	Kamikaze	25083935	-	-
+eu-797.png	Kors R Esport	25168432	-	-
+eu-798.png	Covadongä	25227713	-	-
+eu-799.png	Bmw	25069623	-	-
+eu-800.png	Duxx RL	25132608	-	-
+eu-801.png	Kovalt Rocket Core (KRC)	25234048	-	-
+eu-802.png	The ragebaiters	25244378	-	-
+eu-803.png	Psy od Renty	25104785	-	-
+eu-804.png	La Subsistance	25237126	-	-
+eu-805.png	MHRL	25080510	-	-
+eu-806.png	Pinguteam	25227088	-	-
+eu-807.png	Potato E-Sports	25180163	-	-
+eu-808.png	NG Ascenders	25170252	-	-
+eu-809.png	Breizh Legacy	25242947	-	-
+eu-810.png	ATM	25244650	-	-
+eu-811.png	QWQ	25221375	-	-
+eu-812.png	HSP Academy A	25236260	-	-
+eu-813.png	NavySeals	25244238	-	-
+eu-814.png	MILK HUNTERS 420	25237398	-	-
+eu-815.png	Minavo de kiev	25244407	-	-
+eu-816.png	Sosig Roll FC	25229156	-	-
+eu-817.png	Extra Gaming	25244382	-	-
+eu-818.png	Yuta e-sport	25090851	-	-
+eu-819.png	Voidline	25244028	-	-
+eu-820.png	FC WE TRIED	25063589	-	-
+eu-821.png	GOAT ESPORT	25219184	-	-
+eu-822.png	SP Phantom	25167867	-	-
+eu-823.png	table salt	25135043	-	-
+eu-824.png	Paletones	25072975	-	-
+eu-825.png	Karmine Porc	25241775	-	-
+eu-826.png	MALAGUISTASFC	25070719	-	-
+eu-827.png	Frotti Frottas	25237442	-	-
+eu-828.png	SSC Napoli	25152874	-	-
+eu-829.png	The Kwigglers	25236570	-	-
+eu-830.png	Cromosomicals	25187922	-	-
+eu-831.png	MONOS PERJUDICADOS	25177626	-	-
+eu-832.png	f band + i band	25089971	-	-
+eu-833.png	Team jade	25097017	-	-
+eu-834.png	Austrian Force Ersatzbank	25237379	-	-
+eu-835.png	ComebCk	25225987	-	-
+eu-836.png	MMZ	25199060	-	-
+eu-837.png	nebulx e-sports	25244015	-	-
+eu-838.png	BBV	25215890	-	-
+eu-839.png	OHKO	25234108	-	-
+eu-840.png	Team BR	25126198	-	-
+eu-841.png	MVP	25227919	-	-
+eu-842.png	Ana meeyt	25177918	-	-
+eu-843.png	Team FlyHigh	25099197	-	-
+eu-844.png	BravoSix eSports	25198465	-	-
+eu-845.png	Ninis 0 job	25070303	-	-
+eu-846.png	E'2Ms	25198662	-	-
+eu-847.png	4letters	25084259	-	-
+eu-848.png	Gadir Esports	25243526	-	-
+eu-849.png	Les Trois Poteaux	25158494	-	-
+eu-850.png	Cierzo Esports	25124088	-	-
+eu-851.png	Ophion E-sports	25238556	-	-
+eu-852.png	TFC	25242851	-	-
+eu-853.png	Cornish Catboys	25244373	-	-
+eu-854.png	Munkanélküliek eSport Team	25178016	-	-
+eu-855.png	ZRA Magnifique	25243007	-	-
+eu-856.png	EUSBTJ	25149331	-	-
+eu-857.png	Team Titan	25124531	-	-
+eu-858.png	Ceuta Defenders	25100246	-	-
+eu-859.png	Ctrl Alt Defeat	25079537	-	-
+eu-860.png	RADNICKI KG ESPORTS	25143258	-	-
+eu-861.png	UAB Esports	25243675	-	-
+eu-862.png	NOXIAN ESPORT	25218656	-	-
+eu-863.png	Cortiños	25243116	-	-
+eu-864.png	ORX	25236230	-	-
+eu-865.png	Red RUBY	25244320	-	-
+eu-866.png	MJC	25244585	-	-
+eu-867.png	Oblivion Esports	25227395	-	-
+eu-868.png	worldss	25235986	-	-
+eu-869.png	Simply Relentless	25222482	-	-
+eu-870.png	NGCP TEAM	25244562	-	-
+eu-871.png	SR ESPOIR	25244356	-	-
+eu-872.png	3DG Desire	25229089	-	-
+eu-873.png	Team Mentality	25079909	-	-
+eu-874.png	poczekaj	25148439	-	-
+eu-875.png	KoulaCorp	25229238	-	-
+eu-876.png	The Republic Of The Four Chairs	25154440	-	-
+eu-877.png	HeX9 Team	25175180	-	-
+eu-878.png	Black Pill	25237221	-	-
+eu-879.png	TIRA Y REZA	25097223	-	-
+eu-880.png	Lardon fc	25236610	-	-
+eu-881.png	Vortex	25143198	-	-
+eu-882.png	Eskleboss	25227923	-	-
+eu-883.png	Nova Apex	25117223	-	-
+eu-884.png	nan bread	25106602	-	-
+eu-885.png	Strasbourg RL Club	25227952	-	-
+eu-886.png	PHANTOM	25196852	-	-
+eu-887.png	FDL	25227574	-	-
+eu-888.png	Mango Bangos FC	25100330	-	-
+eu-889.png	Quantum-1	25227726	-	-
+eu-890.png	JNR	25089269	-	-
+eu-891.png	Team Phantoms	25134873	-	-
+eu-892.png	Washed Stars	25153445	-	-
+eu-893.png	Vectro AMS	25235977	-	-
+eu-894.png	Howls Esports	25157142	-	-
+eu-895.png	La Plateforme	25233094	-	-
+eu-896.png	Electium eS	25244223	-	-
+eu-897.png	Bitchless FC	25235694	-	-
+eu-898.png	Nexora-1	25236831	-	-
+eu-899.png	PapisSinPijama B	25235055	-	-
+eu-900.png	GiveWinPlease	25244472	-	-
+eu-901.png	Axumites	25209557	-	-
+eu-902.png	RSC Cuhh	25227177	-	-
+eu-903.png	Masters Salchichon	25233333	-	-
+eu-904.png	EX Team	25152479	-	-
+eu-905.png	FreeCompresas (1,96 m)	25207697	-	-
+eu-906.png	NOVA	25244260	-	-
+eu-907.png	Roentgen Rollers	25192044	-	-
+eu-908.png	Wataha	25132849	-	-
+eu-909.png	VEYN esport	25217774	-	-
+eu-910.png	LarpLarpLarp	25244613	-	-
+eu-911.png	Ascend	25226435	-	-
+eu-912.png	La Dinastia	25107070	-	-
+eu-913.png	Rl for Life	25182680	-	-
+eu-914.png	Emotionally Instable	25098843	-	-
+eu-915.png	Ullerne	25236145	-	-
+eu-916.png	Cotton Peekers	25235838	-	-
+eu-917.png	Amongoose esports	25143370	-	-
+eu-918.png	Team Infinity	25202018	-	-
+eu-919.png	2008 problem	25219911	-	-
+eu-920.png	No Fake Just Miss	25070971	-	-
+eu-921.png	V7 esport	25242913	-	-
+eu-922.png	N1 Acid	25071895	-	-
+sam-01.png	PCS Stride	-	https://liquipedia.net/commons/images/thumb/8/82/Project_Conquerors_lightmode.png/37px-Project_Conquerors_lightmode.png	-
+sam-02.png	True Neutral	-	https://liquipedia.net/commons/images/thumb/4/47/True_Neutral_2020_lightmode.png/45px-True_Neutral_2020_lightmode.png	-
+sam-03.png	T18 Esports	-	https://liquipedia.net/commons/images/thumb/3/37/T18_Esports_allmode.png/97px-T18_Esports_allmode.png	-
+sam-04.png	MIBR	-	https://liquipedia.net/commons/images/thumb/8/85/MIBR_2018_lightmode.png/100px-MIBR_2018_lightmode.png	-
+sam-05.png	BS+COMPETITION	-	https://liquipedia.net/commons/images/thumb/0/07/BS%2BCOMPETITION_allmode.png/56px-BS%2BCOMPETITION_allmode.png	-
+sam-06.png	Arrogantchi	-	-	-
+sam-07.png	Dynasty	-	-	-
+sam-08.png	parmiticos	-	-	-
+sam-09.png	ExOdreams	-	https://liquipedia.net/commons/images/thumb/0/0a/ExOdreams_allmode.png/68px-ExOdreams_allmode.png	-
+sam-10.png	Finishers Esports	-	https://liquipedia.net/commons/images/thumb/0/09/Finishers_allmode.png/86px-Finishers_allmode.png	-
+sam-11.png	No need memory	-	-	-
+sam-12.png	Atypical	-	https://liquipedia.net/commons/images/thumb/1/16/Atypical_2020.png/48px-Atypical_2020.png	-
+sam-13.png	pobres team	-	-	-
+sam-14.png	Totem	-	-	-
+sam-15.png	BoDySplash	-	-	-
+sam-16.png	Dreamstation	-	https://liquipedia.net/commons/images/thumb/8/84/Dreamstation_2025_lightmode.png/53px-Dreamstation_2025_lightmode.png	-
+sam-17.png	VORTEX	-	-	-
+sam-18.png	AVID Esports	-	https://liquipedia.net/commons/images/thumb/c/c6/AVID_Esports_allmode.png/38px-AVID_Esports_allmode.png	-
+sam-19.png	teletubies	-	-	-
+sam-20.png	timezin	-	-	-
+sam-21.png	Eighty6 Esports	-	https://liquipedia.net/commons/images/thumb/1/1c/Eighty6_Esports_lightmode.png/55px-Eighty6_Esports_lightmode.png	-
+sam-22.png	Moonastery E-Sports	-	-	-
+sam-23.png	JOYA'S	-	https://liquipedia.net/commons/images/thumb/0/05/JOYA%27S_2025_lightmode.png/50px-JOYA%27S_2025_lightmode.png	-
+sam-24.png	Losh Tresh	-	-	-
+sam-25.png	Anashe	-	-	-
+sam-26.png	Go to 2027	-	-	-
+sam-27.png	Corta Pa	-	-	-
+sam-28.png	farofeiros	-	-	-
+sam-29.png	bizaaarru RL	-	-	-
+sam-30.png	Triozin	-	-	-
+sam-31.png	cansacofc67	-	-	-
+sam-32.png	pluh	-	-	-
+sam-33.png	UNLOVED E-SPORTS	-	-	-
+sam-34.png	Bafacho Team	-	-	-
+sam-35.png	8KS	-	-	-
+sam-36.png	os sem earnings	-	-	-
+sam-37.png	The Boys	-	-	-
+sam-38.png	Bad Way	-	https://liquipedia.net/commons/images/thumb/4/4f/Bad_Way_lightmode.png/54px-Bad_Way_lightmode.png	-
+sam-39.png	Sulistas	-	-	-
+sam-40.png	Last Hope slk	-	-	-
+sam-41.png	Redragon	-	-	-
+sam-42.png	jogadores de jogos	-	-	-
+sam-43.png	so caqui grandao	-	-	-
+sam-44.png	Allmyfellas	-	-	-
+sam-45.png	abacate	-	-	-
+sam-46.png	Baity challenge	-	-	-
+sam-47.png	jhon e 2 randoms	-	-	-
+sam-48.png	Skull Cracker	-	https://liquipedia.net/commons/images/thumb/d/d6/Skull_Cracker_allmode.png/39px-Skull_Cracker_allmode.png	-
+sam-49.png	seloko	-	-	-
+sam-50.png	Black Boost	-	https://liquipedia.net/commons/images/thumb/d/dd/Black_Boost_lightmode.png/77px-Black_Boost_lightmode.png	-
+sam-51.png	Corta Pa	-	-	-
+sam-52.png	7T	-	-	-
+sam-53.png	Brassilentinos	-	-	-
+sam-54.png	Ademar Motta	-	-	-
+sam-55.png	Space 3	-	-	-
+sam-56.png	tsubasa e-sports	-	-	-
+sam-57.png	Four GC Group...	-	-	-
+sam-58.png	!!!	-	-	-
+sam-59.png	Familia Pani	-	-	-
+sam-60.png	nao tem doll	-	-	-
+sam-61.png	AQD	-	-	-
+sam-62.png	Skillz Team	-	-	-
+na-01.png	M80gg	25155919	https://liquipedia.net/commons/images/thumb/5/55/M80_2023_allmode.png/44px-M80_2023_allmode.png	-
+na-02.png	lsf	25166261	https://liquipedia.net/commons/images/thumb/8/81/LSF_allmode.png/96px-LSF_allmode.png	-
+na-03.png	WASSUP	25150417	https://liquipedia.net/commons/images/thumb/2/2c/WASSUP_allmode.png/64px-WASSUP_allmode.png	-
+na-04.png	Tubby Troubles	25175219	-	-
+na-05.png	arancini	25166358	-	-
+na-06.png	Next2Nu Esports	25166878	https://liquipedia.net/commons/images/thumb/6/64/Next2Nu_Esports_2026_lightmode.png/52px-Next2Nu_Esports_2026_lightmode.png	-
+na-07.png	Passion FC	25175940	-	-
+na-08.png	LOB	25164326	-	-
+na-12.png	1	25164151	https://liquipedia.net/commons/images/thumb/6/67/1_allmode.png/24px-1_allmode.png	-
+na-11.png	Team Silenced	25171293	https://liquipedia.net/commons/images/thumb/8/8c/Team_Silenced_lightmode.png/53px-Team_Silenced_lightmode.png	-
+na-09.png	gulp	25156191	-	-
+na-10.png	PLAYHOUSE	25136952	-	-
+na-16.png	melekiyms burgers	25145501	https://liquipedia.net/commons/images/thumb/d/d2/Mel_Burgers_lightmode.png/66px-Mel_Burgers_lightmode.png	-
+na-14.png	LSR	25176759	-	-
+na-15.png	NorthStar	25176617	https://liquipedia.net/commons/images/thumb/7/70/NorthStar_Esports_allmode.png/59px-NorthStar_Esports_allmode.png	-
+na-13.png	Blackout	25165401	https://liquipedia.net/commons/images/thumb/5/54/BlackoutTeam.png/50px-BlackoutTeam.png	-
+na-17.png	Polars Redemption	25165607	-	-
+na-20.png	chiwiwis	25151781	-	-
+na-18.png	Space Bound Cowboys	25144863	https://liquipedia.net/commons/images/thumb/a/ae/Space_Bound_Cowboys_lightmode.png/66px-Space_Bound_Cowboys_lightmode.png	-
+na-21.png	Cumberland-Parker tech	25170111	-	-
+na-19.png	ET	25176774	-	-
+na-22.png	Lil Step Bros	25146549	https://liquipedia.net/commons/images/thumb/b/b2/Lil%27_Step_Bros_allmode.png/53px-Lil%27_Step_Bros_allmode.png	-
+na-23.png	krusty krab pziza	25151644	-	-
+na-26.png	Paw Patrollers	25180042	-	-
+na-27.png	goblinz	25163966	-	-
+na-24.png	Zero2One	25126880	https://liquipedia.net/commons/images/thumb/4/43/Zero2One_2023_lightmode.png/100px-Zero2One_2023_lightmode.png	-
+na-28.png	Dead End	25162146	-	-
+na-25.png	Inner Sircle	25163847	-	-
+na-29.png	Dimelo	25177022	-	-
+na-31.png	alr bro wtv	25175410	-	-
+na-32.png	Fromage SkouikSkouik	25142972	-	-
+na-30.png	AVID Esports Academy	25176507	https://liquipedia.net/commons/images/thumb/a/ad/AVID_Esports_lightmode.png/38px-AVID_Esports_lightmode.png	-
+na-34.png	Dignitas Academy	25176923	-	-
+na-35.png	DRAYMOND DOWN THE LANEEEEEEEE!!!!!!!!	25176338	-	-
+na-38.png	smack salad	25176691	-	-
+na-40.png	CLRTY Esports	25088905	https://liquipedia.net/commons/images/thumb/c/c3/CLRTY_Esports_allmode.png/50px-CLRTY_Esports_allmode.png	-
+na-39.png	DNZ	25169823	-	-
+na-42.png	NTX Esports	25149538	https://liquipedia.net/commons/images/thumb/1/16/NTX_Esports_lightmode.png/49px-NTX_Esports_lightmode.png	-
+na-44.png	Top Chedda	25170066	-	-
+na-48.png	KYE	25114322	-	-
+na-47.png	LENocity	25167024	-	-
+na-45.png	pink	25124121	https://images.start.gg/images/team/3212499/image-4a3a62b87d974010862495a558b7d572-optimized.png	-
+na-46.png	for the vibes	25138979	-	-
+na-43.png	Cold	25176184	-	-
+na-41.png	Queso and Crackers	25176653	-	-
+na-37.png	synesthesia!	25085712	-	-
+na-36.png	Gentlemen	25173011	https://liquipedia.net/commons/images/thumb/e/e7/Gentlemen_allmode.png/50px-Gentlemen_allmode.png	-
+na-33.png	BOOQ BOOQ BOOQ SAHUR	25143423	-	-
+na-49.png	Night Night	25178692	-	-
+na-51.png	Norms University	25167140	-	-
+na-54.png	Chewy	25178800	-	-
+na-55.png	MIGHT cause fear.	25172686	-	-
+na-57.png	Darkside	25176586	-	-
+na-59.png	Famous	25174163	-	-
+na-61.png	2 Vols, 1 C	25151790	-	-
+na-63.png	Pickup Squad	25179083	-	-
+na-64.png	RAHHHH	25166755	-	-
+na-62.png	Harlequincymarket	25135433	-	-
+na-60.png	Arepas	25151788	-	-
+na-58.png	Bred	25179942	-	-
+na-56.png	closed captions	25167671	-	-
+na-53.png	Local Geniuses	25169272	-	-
+na-52.png	Wii Tennis Pros	25166203	-	-
+na-50.png	Keiser University	25162392	https://liquipedia.net/commons/images/thumb/5/58/Keiser_University.png/36px-Keiser_University.png	-
+na-065.png	Unyielding	25178496	-	-
+na-066.png	vapers	25175872	-	-
+na-067.png	mosaic	25171084	https://images.start.gg/images/team/3217143/image-67e993018f30c682f7548fdbe41918a6-optimized.jpg	-
+na-068.png	Snoaf's Minions	25174835	-	-
+na-069.png	yeaaa meve	25178953	-	-
+na-070.png	Wolfpack	25160597	-	-
+na-071.png	John, Dequavious, and Tung Tung	25180022	-	-
+na-072.png	poured a four of quagen	25171325	-	-
+na-073.png	SLO Fast	25178757	-	-
+na-074.png	Alvin and the Chipmunks	25175881	-	-
+na-075.png	burger king foot lettuce	25151728	-	-
+na-076.png	I like Turtles	25176290	-	-
+na-077.png	G11 Gaming	25121702	https://images.start.gg/images/team/3209686/image-d7a42682db0c87db09a0470962eac86f-optimized.png	-
+na-078.png	sup	25176059	-	-
+na-079.png	Generational Stress	25179776	-	-
+na-080.png	Peanut Butter Oreo	25159076	-	-
+na-081.png	navacaine	25179981	-	-
+na-082.png	La Masia	25101319	-	-
+na-083.png	The Jonkler's Minions	25167420	-	-
+na-084.png	G11	25176956	-	-
+na-085.png	youngins	25170653	-	-
+na-086.png	Maow ₍^. .^₎⟆	25178527	-	-
+na-087.png	Coupons	25173720	-	-
+na-088.png	Tarnished	25160679	-	-
+na-089.png	Team .EXE	25157790	-	-
+na-090.png	LTK	25167225	-	-
+na-091.png	KCB	25173218	-	-
+na-092.png	Rascal Does Not Dream Of Top 32	25177899	-	-
+na-093.png	Solace Current	25166451	-	-
+na-094.png	7	25176516	-	-
+na-095.png	Andrew Sammich	25109523	-	-
+na-096.png	silent	25178351	-	-
+na-097.png	syracuse?	25175173	-	-
+na-098.png	lane splittin	25171706	-	-
+na-099.png	Imperium Umbrae	25150773	-	-
+na-100.png	we dont bump	25167258	-	-
+na-101.png	Ping pong	25133658	-	-
+na-102.png	Ignis Imperium	25178035	-	-
+na-103.png	Team Select	25139566	https://images.start.gg/images/team/3214641/image-b478ddd392c53af9856b2b3967bdddb4-optimized.png	-
+na-104.png	Unc FC	25096977	-	-
+na-105.png	Dart	25179253	-	-
+na-106.png	Overlooked	25134701	https://images.start.gg/images/team/3212775/image-4f096ef181c315c625138bdc2dc50c4c-optimized.png	-
+na-107.png	Technique	25143223	-	-
+na-108.png	UNCStation Gaming	25130461	-	-
+na-109.png	Luvrs	25103351	-	-
+na-110.png	team minorities	25166545	-	-
+na-111.png	Monkey Bars	25177114	-	-
+na-112.png	Team Iris	25156401	-	-
+na-113.png	Fall Guy Pros	25127650	-	-
+na-114.png	friendly fish	25130182	-	-
+na-115.png	.	25123261	-	-
+na-116.png	Anti Peakers v2	25178654	-	-
+na-117.png	Humber Polytechnic	25142625	-	-
+na-118.png	Royal Ascent	25171190	-	-
+na-119.png	The Naysayers	25128526	-	-
+na-120.png	Chrome	25170638	-	-
+na-121.png	Randoms	25177403	-	-
+na-122.png	why bebe	25178138	-	-
+na-123.png	Zafiro Esports	25108771	https://images.start.gg/images/team/3200990/image-380cecb5dd91df5d2539d0e9daf8b63e-optimized.jpg	-
+na-124.png	SNS	25168153	-	-
+na-125.png	Bomboclatt	25175822	-	-
+na-126.png	Torrent Corp	25086047	-	-
+na-127.png	Give Me The Rock	25082617	-	-
+na-128.png	Fallen Angels	25174936	https://images.start.gg/images/team/3142592/image-f61e556ad6313435ec602f7186a274d6-optimized.jpg	-
+na-129.png	Silent Aura	25169604	-	-
+na-130.png	The Unction	25135744	-	-
+na-131.png	Hurricains	25162668	-	-
+na-132.png	Lacabrachoycl-diegonsiojejecreativegk1994superespinozaterekapacobitz	25150650	-	-
+na-133.png	Brewton Parker	25177381	-	-
+na-134.png	Master Ready	25167583	-	-
+na-135.png	Salt's Minions	25176482	-	-
+na-136.png	Timeless	25178099	-	-
+na-137.png	Piggy Bois	25076688	-	-
+na-138.png	Double Ope7	25132213	-	-
+na-139.png	Exiled	25173874	-	-
+na-140.png	Gimme the Gush	25066611	-	-
+na-141.png	Rocket Bunnies	25172261	https://images.start.gg/images/team/1274700/image-dff1dcb126bf758e36331dd616bdccd8-optimized.png?ehk=VPfSkE3QQlEOZnRjv3Longqz%2BWIaEKxHjDyi%2BAizQuo%3D&ehkOptimized=XtqGZaVc5fC5xAD9blYxVvHn%2BkkQSEUhjlnk%2FlZEGc4%3D	-
+na-142.png	Verocious ants	25145763	-	-
+na-143.png	Clan Housen	25178166	-	-
+na-144.png	Infinity	25141304	-	-
+na-145.png	Team VMA	25179279	-	-
+na-146.png	RAST WHJ	25145127	https://images.start.gg/images/team/2890369/image-8cc6b416efaea0317e65c63f02bb53a6-optimized.png	-
+na-147.png	G11 eSports	25159621	-	-
+na-148.png	Syx's team	25171912	-	-
+na-149.png	Retirement Home	25158454	-	-
+na-150.png	Ascend	25175460	https://images.start.gg/images/team/3217565/image-316278d5a85785c1f2157a23c220b677-optimized.png	-
+na-151.png	Zoinks	25107749	-	-
+na-152.png	Haramball enthusiasts	25179875	-	-
+na-153.png	Pearl River Community College	25131861	https://images.start.gg/images/team/3189368/image-a535945e1039a3bfdddba183455b22c4-optimized.png	-
+na-154.png	Ukiyo	25141982	-	-
+na-155.png	The Chuds	25175019	-	-
+na-156.png	Team Not Found	25176191	-	-
+na-157.png	NA's Last Hope	25179644	-	-
+na-158.png	4Kings	25177299	https://images.start.gg/images/team/3216994/image-94384de65b450733cb0884f60a6c86a2-optimized.png	-
+na-159.png	Greg	25173186	-	-
+na-160.png	Barnacle Bandits	25166769	-	-
+na-161.png	White	25176075	-	-
+na-162.png	We Miss Opens	25173895	-	-
+na-163.png	Bomb Squad	25176733	-	-
+na-164.png	DIN AND SLYS BIGGEST NIGHTMARE	25177313	-	-
+na-165.png	The o	25180033	-	-
+na-166.png	Grey	25178151	https://images.start.gg/images/team/3218214/image-a01d6e6309dc89f8f23af475caf295f1-optimized.png	-
+na-167.png	LYK	25171278	-	-
+na-168.png	Team WSK	25179722	-	-
+na-169.png	Dark Matter Esports	25176514	-	-
+na-170.png	bmaster d	25141142	-	-
+na-171.png	6-Speed	25077493	-	-
+na-172.png	Blazers	25173630	https://images.start.gg/images/team/3211821/image-826d733c1807fcdf11b803a74d99b4ad-optimized.png	-
+na-173.png	Void Esports	25174939	https://images.start.gg/images/team/3003079/image-e2eff8398da8b8ffba1f089b9783a07e-optimized.png	-
+na-174.png	RJM	25178126	-	-
+na-175.png	corndog cat reborn	25175225	-	-
+na-176.png	Aqua	25176162	https://images.start.gg/images/team/3217187/image-a896f196bd9d70c882052fc01cb3c5d3-optimized.png	-
+na-177.png	Activity Maxxers	25175830	-	-
+na-178.png	SP Sins	25178954	https://images.start.gg/images/team/3218406/image-e39ae61c3a2c56772730f2042effb0ea-optimized.png	-
+na-179.png	buns.	25161233	-	-
+na-180.png	American Lightning	25171918	https://images.start.gg/images/team/2172165/image-7638b53035ded7b5a3546cde2dfb15c8-optimized.png?ehk=D8sOrMjPPcHS9tx4Z7j%2FT2kq6QJdtfy%2BSg475FSYLIo%3D&ehkOptimized=9YB1nnxkqC6djgHtvw0uHbeHaFYywLH742G98BHYd5M%3D	-
+na-181.png	Virtus.Bro	25175480	https://images.start.gg/images/team/3217974/image-e5e80b0efe88c10b290957757b64e2d1-optimized.png	-
+na-182.png	NachoAsian Fan Club	25165477	-	-
+na-183.png	Typical Party Guys	25126181	-	-
+na-184.png	Sunny Days	25174658	-	-
+na-185.png	DYA	25173600	-	-
+na-186.png	AJU	25172244	-	-
+na-187.png	Chud Fc	25173929	-	-
+na-188.png	Big Man Ball Game	25077349	-	-
+na-189.png	MESSIDENER	25171864	https://images.start.gg/images/team/2902197/image-3f2a4ccd6508fbc2858fd05a2402456f-optimized.png	-
+na-190.png	Ascend	25172499	https://images.start.gg/images/team/3216986/image-bf94012bc78b4e21f7e62fb770f88ea1-optimized.png	-
+na-191.png	Two and A Half Twinks	25171312	-	-
+na-192.png	Dainbramage's team	25176669	-	-
+na-193.png	CJR	25113378	-	-
+na-194.png	The Monster, The Bread, The Burger	25176285	-	-
+na-195.png	Seafood	25077258	-	-
+na-196.png	HTM	25150331	-	-
+na-197.png	Tuff Mods Plus One	25077960	-	-
+na-198.png	Team nfs	25172992	https://images.start.gg/images/team/3217560/image-f90767e554481ff83ca94a27cc00b0f6-optimized.png	-
+na-199.png	Own Goal FC	25170699	-	-
+na-200.png	Yi Eleven Dark	25171487	-	-
+na-201.png	JBL	25151957	-	-
+na-202.png	SKV	25179952	-	-
+na-203.png	Tza	25167091	-	-
+na-204.png	Saturday Larpers	25166582	-	-
+na-205.png	Fruity Baskets	25173827	-	-
+na-206.png	TNL	25082673	https://images.start.gg/images/team/3194714/image-623bd2016bc86a96f69b7a52c66daf6f-optimized.png	-
+na-207.png	fieles 11	25175284	-	-
+na-208.png	perro diegogo	25068514	-	-
+na-209.png	Ludicrous Speed	25179370	-	-
+na-210.png	A+	25179326	-	-
+na-211.png	GUACK GUACK FREDDY FAZBEAR HAR HAR HAR HAR	25173926	-	-
+na-212.png	oz and his sidekicks	25148075	-	-
+na-213.png	Team Collateral	25179715	-	-
+na-214.png	GSR	25146343	-	-
+na-215.png	SPK	25120550	-	-
+na-216.png	m7 gamers	25178885	-	-
+na-217.png	12 Squad	25141330	-	-
+na-218.png	RLTN's	25176525	-	-
+na-219.png	Simplify Esports	25177026	-	-
+na-220.png	Gran Colombia	25177078	-	-
+na-221.png	iRatherBePlayin	25171191	-	-
+na-222.png	Black Apple K0R	25122622	-	-
+na-223.png	Skinless Lemons	25131042	-	-
+na-224.png	S	25179201	-	-
+na-225.png	Starlight	25165529	-	-
+na-226.png	Crossfire	25175371	-	-
+na-227.png	Cab in the Pink, Shocks in the Zink	25178335	-	-
+na-228.png	UNF Ospreys	25165691	-	-
+na-229.png	losing round 1	25179757	-	-
+na-230.png	Double Stuffed Oreo	25104520	-	-
+na-231.png	Saints United	25176647	https://images.start.gg/images/team/3217643/image-bd554f1ef09cdd635842de814a7d392e-optimized.png	-
+na-232.png	USF DIARRHEA	25131616	-	-
+na-233.png	Agenda Piece	25179880	-	-
+na-234.png	dreams and nightmares	25173956	-	-
+na-235.png	Ruthless Esports	25139172	-	-
+na-236.png	Oblivion	25176982	-	-
+na-237.png	Chudmaxxers	25078245	-	-
+na-238.png	Phase II	25176207	-	-
+na-239.png	Les Chameaux	25139423	-	-
+na-240.png	rock sniffers	25148029	-	-
+na-241.png	JoegotMotion	25167121	-	-
+na-242.png	Logan Logan Logan	25131941	-	-
+na-243.png	Brothas Too Turnt	25106062	https://images.start.gg/images/team/3211961/image-45572840a9566e9bad14d0d7e2ac3bbe-optimized.png	-
+na-244.png	Version 2	25166636	https://images.start.gg/images/team/2216005/image-560fa12f38c92796020b9034dd1f7811-optimized.png?ehk=hGEecRB%2BHOCPP2WIt3FVMZ0o9txHQhNh56ZvpaeIRz8%3D&ehkOptimized=OuXf%2BOJ3NHTKqI%2BS7D79G8sjt2HXu9TbxVzhjrD86%2Bc%3D	-
+na-245.png	Larping a Job	25176960	-	-
+na-246.png	UCSD	25176626	-	-
+na-247.png	Shaapwiseda	25126520	-	-
+na-248.png	VAMOS	25179646	-	-
+na-249.png	Sky	25176720	-	-
+na-250.png	Rule 0	25106532	-	-
+na-251.png	BBNM	25073875	-	-
+na-252.png	W&M Beasts	25110976	https://images.start.gg/images/team/3209744/image-931e9efff7086ffe354ab84fb227333a-optimized.png	-
+na-253.png	We love goldfish	25121296	-	-
+na-254.png	Cool Kids	25076827	-	-
+na-255.png	Project DMG	25166857	-	-
+na-256.png	White Lotus	25154283	-	-
+na-257.png	Dream Run	25169524	-	-
+na-258.png	trouble2-u's team	25095641	-	-
+na-259.png	Rocket Randies	25178842	-	-
+na-260.png	STARCREW	25078872	-	-
+na-261.png	V1SION	25117643	https://images.start.gg/images/team/3126725/image-e9dd579350f6e9e59436a459ab083569-optimized.jpg	-
+na-262.png	MYC	25175539	-	-
+na-263.png	Valas Esports	25141237	-	-
+na-264.png	1NUT	25092394	https://images.start.gg/images/team/2027769/image-d8eaef29d4d9baacc7db3fb86cd9cfc5-optimized.png	-
+na-265.png	Ball don't lie	25174965	-	-
+na-266.png	Spartan Esports	25176537	https://images.start.gg/images/team/3012723/image-14281d61e6d24b865b7a35c0ccc34aa5-optimized.png	-
+na-267.png	LightsOut	25164658	-	-
+na-268.png	Oklahoma	25162830	https://images.start.gg/images/team/3172315/image-79f3ed06d716b13d00b533b7cfbac344-optimized.png	-
+na-269.png	Yagi Clan	25112382	-	-
+na-270.png	DAWNS	25088087	-	-
+na-271.png	SkyOne Gaming	25179471	https://images.start.gg/images/team/3078253/image-29f1fad51195c7f359df4b7b5397e289-optimized.png	-
+na-272.png	Lil Step Babies	25130853	-	-
+na-273.png	Pavo FC	25146964	-	-
+na-274.png	Snugglebears	25175368	-	-
+na-275.png	JZE	25179662	-	-
+na-276.png	DaLarpers	25176414	-	-
+na-277.png	Le76ers	25099287	-	-
+na-278.png	UVM Green	25171650	https://images.start.gg/images/team/2823541/image-903ad227465663099f7a231af50d5602-optimized.png	-
+na-279.png	Novara Esports	25156163	-	-
+na-280.png	diddy pops	25085395	-	-
+na-281.png	USMI	25093033	-	-
+na-282.png	Solar Gravity	25173411	https://images.start.gg/images/team/3057763/image-9e193278bba4103ff01adbd5607b974f-optimized.png	-
+na-283.png	round 1 exits	25162161	-	-
+na-284.png	Alberta's stand	25179541	-	-
+na-285.png	Team Toyotathon	25120528	-	-
+na-286.png	Team Quesillo Esports	25174027	https://images.start.gg/images/team/2881508/image-226c848a6816b3e29ba9b919d9d1a690-optimized.png	-
+na-287.png	The GSquad	25153889	-	-
+na-288.png	Step Aside Bro	25179481	-	-
+na-289.png	The boys	25068495	-	-
+na-290.png	Spider Monkeys	25171787	-	-
+na-291.png	Synapse Esports	25174476	-	-
+na-292.png	NUD	25176058	-	-
+na-293.png	Ooga Boogas	25164987	-	-
+na-294.png	LDR	25112146	-	-
+na-295.png	The Avengers	25176428	-	-
+na-296.png	Team Dark Esports	25180014	-	-
+na-297.png	Tears in the Rain	25102095	-	-
+na-298.png	shai malone goblin army	25134061	-	-
+na-299.png	Tinto Frio RL	25170599	-	-
+na-300.png	SuperBloh27	25177118	-	-
+na-301.png	Falconeta	25068274	-	-
+na-302.png	Uncions	25175880	-	-
+na-303.png	Momentum Esports	25168782	-	-
+na-304.png	Doodle Bangers	25156332	-	-
+na-305.png	G Platoon	25165362	-	-
+na-306.png	PGLO	25173907	-	-
+na-307.png	Jaundice Juveniles	25179231	-	-
+na-308.png	Soren	25178833	-	-
+na-309.png	Team Overtime	25072351	-	-
+na-310.png	Jits	25179498	-	-
+na-311.png	ReFlex	25176475	-	-
+na-312.png	Rice and Beans	25109624	-	-
+na-313.png	Wyffindor Version 2	25175597	https://images.start.gg/images/team/2368953/image-a948e69cf32a2ce5d0d093a263d1324e-optimized.png?ehk=9pnLi8KGJa20rZE%2FKe6OQvXiquz03LE%2BJR5DlRW%2FN5k%3D&ehkOptimized=V69eW9lic24VDXexkqanYCqmSMClF%2BcMgVJF3JP3c%2Bk%3D	-
+na-314.png	Valor Esports	25130019	-	-
+na-315.png	Group Project Survivors	25176383	-	-
+na-316.png	IRON LEGACY	25149130	-	-
+na-317.png	G A Z E R S	25177374	-	-
+na-318.png	wallahi we're finished	25140551	-	-
+na-319.png	Byakko	25178587	-	-
+na-320.png	Los pichosos RL	25166021	-	-
+na-321.png	BACK THE TRADES	25174724	https://images.start.gg/images/team/2582723/image-23734619c4f13a8637ce56cc82c80ee8-optimized.jpg	-
+na-322.png	DCRH	25178421	-	-
+na-323.png	Academy	25178286	https://images.start.gg/images/team/3218213/image-a9b8ce2c8f99ca63b54dad510382d839-optimized.png	-
+na-324.png	Chocolate Milk Drinkers	25175791	-	-
+na-325.png	Brock U	25151664	https://images.start.gg/images/team/3215333/image-857b711fa5eadb9b6da2cf4125cea3e2-optimized.jpg	-
+na-326.png	Team BHB	25148869	https://images.start.gg/images/team/3215404/image-1b4422736867bce2ac5395b3f4ee9740-optimized.png	-
+na-327.png	The Ghosts	25167032	-	-
+na-328.png	Fast Forward Gaming	25141107	-	-
+na-329.png	The Ghostly Legumes	25167940	-	-
+na-330.png	Altarion eSports	25176174	https://images.start.gg/images/team/3218083/image-8903d7905e3f42d2adf5fb6439c29688-optimized.png	-
+na-331.png	SILVERHEART ESPORTS	25110276	https://images.start.gg/images/team/3183897/image-f06f8456a2e619401fee4d06a570116b-optimized.jpg	-
+na-332.png	darkless dragons	25068892	-	-
+na-333.png	Phasvore	25128088	-	-
+na-334.png	Grande Guppy FC	25177037	-	-
+na-335.png	ConsistentC	25154881	-	-
+na-336.png	Crafty Crew Esports	25159967	-	-
+na-337.png	Team Apex	25175224	https://images.start.gg/images/team/2520566/image-468e514c68dbb083c01c69fc49395039-optimized.png	-
+na-338.png	Balright Boys	25135011	-	-
+na-339.png	VoidWalkers	25076041	-	-
+na-340.png	Huzz Esports	25161200	-	-
+na-341.png	Scooby Jews	25172656	-	-
+na-342.png	Drov's team	25180032	-	-
+na-343.png	Galaxy esports	25149208	https://images.start.gg/images/team/2871532/image-d8c2189d01607a974207ed25927b5d5b-optimized.png	-
+na-344.png	Aurora Gaming	25163100	https://images.start.gg/images/team/3216219/image-8d23a3e8ac9cbf7b046f0e9ee25478b5-optimized.jpg	-
+na-345.png	This is Crossbar League	25122245	-	-
+na-346.png	NMB SYNERGY	25103595	https://images.start.gg/images/team/3211683/image-c3d542d3029949e637f703a2244a858a-optimized.png	-
+na-347.png	Havoc	25066448	-	-
+na-348.png	One Tap.	25136286	-	-
+na-349.png	Midnight Flyers	25179556	https://images.start.gg/images/team/3203939/image-ed0cbba0aede5c306e7d84598c216b95-optimized.jpg	-
+na-350.png	Catboy Connoisseurs	25178947	-	-
+na-351.png	The Spear Goblins	25081770	-	-
+na-352.png	Cuervos RL	25174079	-	-
+na-353.png	Garage Doors	25176229	-	-
+na-354.png	Whiffer Schnappers	25159019	https://images.start.gg/images/team/3214098/image-6bda4ceaf6dc2fa21fcd214b9ff2623c-optimized.jpg	-
+na-355.png	Oh Boy	25138668	-	-
+na-356.png	RED 3 REMIX	25170889	-	-
+na-357.png	Technic Esports	25172744	https://images.start.gg/images/team/3217701/image-0f92e3d6996288b4de2712354e38b140-optimized.png	-
+na-358.png	Reborn Esports	25172629	https://images.start.gg/images/team/3213124/image-ab6997f68ee10858c6c6239009333795-optimized.png	-
+na-359.png	Team HID	25176671	-	-
+na-360.png	The PEAKERS	25176977	-	-
+na-361.png	Snitches Get Stitches	25176535	-	-
+na-362.png	EmaZ Esports	25102057	https://images.start.gg/images/team/3211744/image-aa3cdbf7adb7c20914c87a51432eea94-optimized.png	-
+na-363.png	Off The Bench	25168267	-	-
+na-364.png	CBOSNK	25080974	https://images.start.gg/images/team/3207442/image-74fa91a99493184b998ddc2612476204-optimized.png	-
+na-365.png	NA Depth	25107713	-	-
+na-366.png	TXS	25169781	-	-
+na-367.png	sko buffs	25176904	-	-
+na-368.png	Beatles	25166668	https://images.start.gg/images/team/3213160/image-8ebd0c7a54193a1a4be10971c8459a69-optimized.jpg	-
+na-369.png	High Tide	25175070	https://images.start.gg/images/team/3216711/image-776f2f11b5856493718f6758f524b5ff-optimized.png	-
+na-370.png	otr	25176543	-	-
+na-371.png	Clarity	25176192	-	-
+na-372.png	UC Bearcats White	25164582	-	-
+na-373.png	bubble guppies	25173310	-	-
+na-374.png	Pacemakers	25164875	-	-
+na-375.png	Hypnotic Eclipse Esports	25065458	-	-
+na-376.png	i gotta make cereal my milk bouta go bad	25115789	-	-
+na-377.png	Rank C With a Dream	25167590	-	-
+na-378.png	Apex Genesis Vanguard	25163930	https://images.start.gg/images/team/3216310/image-9f2c4ef90af292683408f3e9c77ceb46-optimized.png	-
+na-379.png	Triple Crown's	25176576	-	-
+na-380.png	aventic.	25163254	-	-
+na-381.png	diabetus rebellion	25156640	-	-
+na-382.png	nathan eating burger in living room	25173507	-	-
+na-383.png	larpers	25158424	-	-
+na-384.png	Seimen's Demons	25162081	https://images.start.gg/images/team/3022444/image-cd30338698213894334808792253f63a-optimized.png	-
+na-385.png	Henry VII	25133653	-	-
+na-386.png	sixty seven	25165055	-	-
+na-387.png	Gentle Mates	25176712	https://images.start.gg/images/team/3218148/image-ce401c049dd4ad8aa48a2c45095c9eaa-optimized.jpg	-
+na-388.png	GCUTD	25177429	-	-
+na-389.png	SP Shadow Monarchs	25175855	-	-
+na-390.png	For The City	25077110	https://images.start.gg/images/team/3209037/image-e11bf50f0d5bebd8f818940ed9716dce-optimized.png	-
+na-391.png	Silly Geese	25179708	-	-
+na-392.png	FoundationRL	25172374	-	-
+na-393.png	Kyrox eSports	25164150	-	-
+na-394.png	GBG ESPORTS	25176871	-	-
+na-395.png	vanquished	25113238	-	-
+na-396.png	Complex Co.	25073071	https://images.start.gg/images/team/3209327/image-ada22152420c8c41851f2ef10853dc1e-optimized.png	-
+na-397.png	ETHEREAL	25068758	https://images.start.gg/images/team/3208939/image-8be56fb002ed49f96a030d8d042e77d9-optimized.png	-
+na-398.png	DingleBobs	25122006	-	-
+na-399.png	Bean Buddies	25098121	-	-
+na-400.png	NWGEN	25134648	-	-
+na-401.png	Eclipse 🌙	25165424	-	-
+na-402.png	Waypoint United	25179293	https://images.start.gg/images/team/3217625/image-49951b821776b9a5c86bd265642f4ace-optimized.png	-
+na-403.png	The G	25176198	-	-
+na-404.png	BRCL eSports	25166686	-	-
+na-405.png	Université de Sherbrooke White	25166893	https://images.start.gg/images/team/3217103/image-92d1e78a375f61844726161f09dbe905-optimized.png	-
+na-406.png	La Élite 3	25170828	-	-
+na-407.png	La Chupacabra	25150739	-	-
+na-408.png	Homie Gees	25179658	-	-
+na-409.png	DICEYY	25136651	-	-
+na-410.png	Roblox assassin's	25164409	-	-
+na-411.png	IMS Esports	25151329	-	-
+na-412.png	Zjx	25100971	https://images.start.gg/images/team/2954561/image-a0f93c1ed7ea2ad885bcd3d0ccb57530-optimized.jpg	-
+na-413.png	Faith Over Fear Esports	25095296	-	-
+na-414.png	Dark esports	25146355	-	-
+na-415.png	Team Genesis	25175260	-	-
+na-416.png	Crossbar Mafiosos	25175421	-	-
+na-417.png	gp2	25167001	-	-
+na-418.png	The Streets™	25168183	-	-
+na-419.png	The Taken	25118134	-	-
+na-420.png	Jerry Atrix	25173582	-	-
+na-421.png	Winds	25121743	-	-
+na-422.png	Doki Doki FC	25175879	-	-
+na-423.png	Team Sky	25120775	-	-
+na-424.png	Nexus Vortex	25143732	-	-
+na-425.png	DOOM	25148615	-	-
+na-426.png	The Fellas	25166722	-	-
+na-427.png	Giant Laser	25179985	-	-
+na-428.png	Redbull	25065779	-	-
+na-429.png	The feiners	25114667	-	-
+na-430.png	TheDerpyFoods	25179029	-	-
+na-431.png	K.C.P	25178750	-	-
+na-432.png	TMU Bold	25164131	-	-
+na-433.png	MR8	25155996	-	-
+na-434.png	BOTB	25148284	-	-
+na-435.png	Ghostline	25130099	-	-
+na-436.png	STX	25122382	-	-
+na-437.png	The Quintessential Triplets	25150009	-	-
+na-438.png	NOVASPORT	25170470	-	-
+na-439.png	Fusion	25160729	-	-
+na-440.png	Boba._-'s team	25175213	-	-
+na-441.png	Carnitymaster	25175283	-	-
+na-442.png	No fake just miss	25174834	-	-
+na-443.png	BlackJack Esports	25177413	-	-
+na-444.png	Warrior Gang	25116315	-	-
+na-445.png	Orchestrated	25180008	-	-
+na-446.png	ESY MX	25068659	-	-
+na-447.png	EMU Esports Academy	25162826	-	-
+na-448.png	Ultimate Whiffers	25175163	-	-
+na-449.png	Altix's team	25179891	-	-
+na-450.png	Cosmic	25176659	-	-
+na-451.png	kylian dictador	25128579	-	-
+na-452.png	Big Whiffs	25070583	-	-
+na-453.png	Cincy Tribe	25174180	-	-
+na-454.png	Carbonated	25137327	-	-
+na-455.png	Team Pizors	25167020	-	-
+na-456.png	Spring Arbor University	25111727	-	-
+na-457.png	FRCS	25167183	https://images.start.gg/images/team/3217150/image-347ec36262bed983a4f9097273a32f49-optimized.png	-
+na-458.png	ThreeAmigos	25094812	-	-
+na-459.png	Malaysian Fish Market	25139734	-	-
+na-460.png	Costco Executive Members	25179501	-	-
+na-461.png	NOVABYTES E-SPORT	25145265	-	-
+na-462.png	jade	25110922	-	-
+na-463.png	Alo	25163691	-	-
+na-464.png	Reign Satori	25179846	-	-
+na-465.png	Red Warriors	25068498	-	-
+na-466.png	Puzzles	25104756	-	-
+na-467.png	Floating Fairies	25180025	-	-
+na-468.png	Changua con Pan	25179815	-	-
+na-469.png	Project V	25166884	-	-
+na-470.png	TRINITY	25169901	-	-
+na-471.png	Eclypt	25176425	https://images.start.gg/images/team/3218115/image-956cdb7d04c027fca7582bd087dc03ac-optimized.png	-
+na-472.png	MAVERICK´S	25067814	-	-
+na-473.png	Phantom	25063138	https://images.start.gg/images/team/3208520/image-731b8a04f5c9a404e11bc83f9b27177f-optimized.png	-
+na-474.png	Withered esports	25174980	-	-
+na-475.png	MTJ	25179396	-	-
+na-476.png	SANGRE FRIA	25095357	-	-
+na-477.png	The Ravengers	25085290	-	-
+na-478.png	GFU	25163459	-	-
+na-479.png	EGO Esports	25175361	https://images.start.gg/images/team/2931875/image-3aeed373f076cea8beee1dacc9f473e4-optimized.png	-
+na-480.png	Frope	25143903	-	-
+na-481.png	teaming stuff and what not	25175708	-	-
+na-482.png	Fc golmon	25155091	-	-
+na-483.png	tua turn the ball over	25176573	-	-
+na-484.png	Mutt esports	25179359	-	-
+na-485.png	Taquitos de suaperro :3	25100521	-	-
+na-486.png	Shenandoah University	25121792	https://images.start.gg/images/team/3171357/image-ae8346c49cba6f5c1acbb5cc9a86928b-optimized.png	-
+na-487.png	C4 Esports	25145990	-	-
+na-488.png	Cheesy Mexican Pigeons	25173357	-	-
+na-489.png	NPC Mentality	25154238	-	-
+na-490.png	Sub Zero Gaming	25176297	-	-
+na-491.png	Team Tonka	25123028	-	-
+na-492.png	RISING TIDE	25162827	https://images.start.gg/images/team/3216741/image-9a88cd9aaf074265b1d817d884e28ca1-optimized.png	-
+na-493.png	Vaelix GM	25165656	-	-
+na-494.png	TKR	25141553	-	-
+na-495.png	Happy day	25176950	-	-
+na-496.png	AG Overdrive	25085820	-	-
+na-497.png	MASTERS OF PRECISION	25139932	https://images.start.gg/images/team/3213794/image-bd44d83d6318c69b211e5fbd5bb2d39a-optimized.png	-
+na-498.png	Reality	25170652	-	-
+na-499.png	Coco Spankers	25167075	-	-
+na-500.png	SSG v2	25176112	-	-
+na-501.png	UKY Black	25102351	-	-
+na-502.png	Black Blizzard	25173295	-	-
+na-503.png	DGM	25175400	-	-
+na-504.png	Out Pizzaing The Hut	25116223	-	-
+na-505.png	Ather esports	25167521	-	-
+na-506.png	Fortnite Flick	25101281	-	-
+na-507.png	Cooked CS Majors	25151899	-	-
+na-508.png	Lil Fruit Cups	25078288	https://images.start.gg/images/team/3208830/image-e4304712471b31915521bf3cbe48af7c-optimized.png	-
+na-509.png	Horizon Gaming	25148359	-	-
+na-510.png	mental mates	25158697	-	-
+na-511.png	Rotation? I barely know her.	25178804	-	-
+na-512.png	the boys-1	25170365	-	-
+na-513.png	Snow Bunny Haven	25165609	-	-
+na-514.png	Trizzy too Busy	25131454	-	-
+ssa-01.png	7&7 Organization	-	https://images.start.gg/images/team/2810602/image-c281890cd36d8cb86662b390409fe476-optimized.png	-
+ssa-02.png	SCR Esports	-	https://images.start.gg/images/team/3231486/image-e28751e7e58cdecfdf2ff0337bde9584-optimized.png	-
+ssa-03.png	White Monster	-	-	-
+ssa-04.png	White Rabbit Gaming	-	https://liquipedia.net/commons/images/thumb/5/56/White_Rabbit_Gaming_2022_lightmode.png/33px-White_Rabbit_Gaming_2022_lightmode.png	-
+ssa-05.png	Roulette Enjoyers	-	-	-
+ssa-06.png	Cristobal Colon	-	https://images.start.gg/images/team/3231734/image-0a01f7f357532808ec8b505d5e08cda4-optimized.png	-
+ssa-07.png	Midwest Mafia	-	https://liquipedia.net/commons/images/thumb/d/dd/Midwest_Mafia_2026_allmode.png/44px-Midwest_Mafia_2026_allmode.png	-
+ssa-08.png	Buckleys in Paris	-	-	-
+ssa-09.png	Astronic Esports	-	-	-
+ssa-10.png	ROUNDS	-	-	-
+ssa-11.png	Boring, Snoring, Scoring	-	https://images.start.gg/images/team/3231578/image-44e08c3266d12c7cab09a6c70ac50521-optimized.png	-
+ssa-12.png	The Wave	-	https://images.start.gg/images/team/2889719/image-29c79f849c7dd9487f9b150c56b46af0-optimized.png	-
+ssa-13.png	Rising Star	-	https://images.start.gg/images/team/3235666/image-361282346eb15aef4dbcf0db49f5e6ae-optimized.png	-
+ssa-14.png	Void Esports	-	https://images.start.gg/images/team/3232085/image-5c223391943fdd49faec2a3dcc6a54a2-optimized.png	-
+ssa-15.png	sao paulo	-	https://images.start.gg/images/team/3234105/image-d6a71979c36b56b82b96e21bc47da164-optimized.jpg	-
+ssa-16.png	jayysce wys	-	-	-
+ssa-17.png	Halal-lujah	-	-	-
+ssa-18.png	Super Sneaky Strikers (SSS)	-	https://images.start.gg/images/team/3235431/image-e036c76bd8fabeb15e4303c470312a5a-optimized.png	-
+ssa-19.png	we own scraf	-	-	-
+ssa-20.png	FG NOVA	-	-	-
+ssa-21.png	S.W.A.T	-	https://images.start.gg/images/team/3235160/image-0ca7466e63a46bb47c30e80cd327492e-optimized.jpg	-
+ssa-22.png	FG IMPERIAL	-	https://images.start.gg/images/team/3233026/image-24f2002958f69f6fa3a0e2c0080a20ab-optimized.png	-
+ssa-23.png	SSA IS A CHALLENGE	-	https://images.start.gg/images/team/3235143/image-ddfcbd762162d3e102c2d69f2cfe75cb-optimized.png	-
+ssa-24.png	Xenon Esports	-	-	-
+ssa-25.png	For The Beard	-	-	-
+ssa-26.png	Sceptic and his minions	-	-	-
+ssa-27.png	Full-Time Freeloaders	-	https://images.start.gg/images/team/3232690/image-b79fbfbc8b116d6e15ac20b6b5cdcd49-optimized.png	-
+ssa-28.png	Wonderer Esports	-	https://images.start.gg/images/team/3232244/image-d2cc297e9fa14fe000de257f77d35806-optimized.jpg	-
+ssa-29.png	La Fabrica	-	-	-
+ssa-30.png	Team Liquid	-	-	-
+ssa-31.png	Chillians	-	-	-
+ssa-32.png	Siegers	-	-	-
+ssa-33.png	Fast & Furious	-	-	-
+ssa-34.png	Vortex	-	-	-
+ssa-35.png	Ubuntu Construction	-	-	-
+ssa-36.png	DremeraMC	-	-	-

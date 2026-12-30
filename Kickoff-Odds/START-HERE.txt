@@ -1,0 +1,107 @@
+KICKOFF MATCHDAY | Kickoff 2027 Full
+1. Close RL Career Hub. Extract this ZIP into a new folder. Keep your old folder as backup.
+2. Copy your old Originals and Logo-cache folders here if present.
+   Copy personal Logos files only if missing. Skip duplicate filenames to
+   keep the three new Liquipedia images. See Logos\Sources.txt.
+   Keep the new Tiers system folder. No logo download is required.
+3. Launch Start-Kickoff.cmd here. If it asks, drag RL Career Hub.exe onto it.
+4. Load your existing career. No world import is needed. Compare the same
+   dates using a copy of your save if possible.
+
+TOURNAMENT VIEW
+See CHANGELOG-MATCHDAY.txt for all additions.
+Use Unplayed to choose a scheduled series. The watch panel shows Manual or Automatic.
+Use Jump to pool or Jump to round on the bracket view.
+Open Bracket-Preview.html in your browser for sample scores and draws.
+Inside Career Hub, open a custom tournament after the draw.
+Choose a group to view its upper and lower paths. Scroll down for lower rounds.
+Drag with the left mouse button to pan. Use Expand or the zoom buttons.
+Search by part of a name. Select a suggestion or press Enter.
+The arrows beside the highlighted team's name step through its matches.
+Select a match for details. Eligible 3v3 matches offer Watch live or Queue match.
+Use normal matchday controls for your own team. Only one match can be queued.
+Open pool labels come from the career draw and may differ from start.gg.
+Swiss opens on Standings. Click Detailed Results for all drawn series.
+To revert the interface, close the game and use your previous mod folder.
+
+EU AND NA | KICK OFF OPEN AND LEAGUE OPEN
+This package includes parallel simulation and spectator pauses together.
+Use this launcher alone. Do not copy older scripts or the old Tiers system.
+Use a backup save from before Day 1 to play the complete format. The mod
+recognizes the four original event names in existing careers. Completed
+matches are never replayed. A tournament already past the cutoff cannot
+recover its original Day 1 field. The included world is for fresh imports.
+
+Day 1  BO3 through upper round 3 and lower round 4. 128 teams on each side.
+Day 2  Lower round 5 is BO3. From 192 teams left, every series is BO5
+       through upper round 6 and lower round 10. No redraw or loss reset.
+Day 3  16 unbeaten teams and 16 one-loss teams enter the existing Swiss stage.
+D1 and D2 identify the day. U and L mean upper and lower bracket.
+In the World Editor these days share a single double-elimination stage.
+
+CUSTOM TOURNAMENT WATCHING
+Open Season > Tournaments > Watch a match. If the button says Turn on
+custom watch mode, click it before simulating. Club careers with no
+previous setting have watch mode enabled by default.
+Eligible other-club 3v3 matches can appear one day early when both teams
+are known. Advance to matchday and use Choose a match, Queue match, then
+Watch live. Live viewing requires the community bots. For another match
+in the same round, leave the other matches unplayed until you've watched
+everything you want. Simulate other available custom matches processes
+all eligible due fixtures across custom events except the queued one.
+Advance to reach the next round. Turn off custom watch mode for automatic
+simulation. Already recorded results require an earlier save to revisit.
+
+Parallel is already enabled. Leave Sim-Speed.txt set to parallel.
+5. Advance one in-game day. Open Parallel-Status.txt here to see if the
+   game used workers. This status file requires a writable folder.
+   Check its timestamp. In a session with no day advanced it may be absent
+   or show an older run.
+
+This setting covers AI background ranked games only. The original targets
+remain 5-100 for 1v1 and 2v2 and 40% of that for 3v3. Each region uses
+an independent random sequence. Future results, fatigue, progression and
+MMR may differ from the previous build. Club tournaments still run normally.
+The game waits for all regions to finish before it can move to the next day.
+Speed depends on your CPU and how busy it is. Startup may take longer.
+
+For a large EU region the main thread works on EU while a worker handles
+the rest. With more evenly sized regions up to two workers may be used.
+The mod leaves one logical CPU out of its thread budget. Small workloads,
+limited CPUs or unavailable workers use the regional single-thread mode.
+A worker error disables parallel processing for the session.
+
+Optional switches (close RL Career Hub before using one and relaunch after)
+- Enable-Parallel.cmd restores parallel mode.
+- Single-Thread.cmd keeps the new regional random sequences on one thread.
+- Restore-Full-Ranked.cmd uses the previous shared random sequence and full volume.
+- Enable-Light-Ranked.cmd lowers AI targets to 5-10, with 40% for 3v3.
+  This can reduce fatigue and change progression.
+Switching modes cannot undo saved results. Keep a backup of your career.
+
+OPTIONAL LOGO DOWNLOAD
+Run Download-Logos.cmd. Keep it open until the final count. Node.js 24
+   checks the public EU and NA standings in a separate temporary Edge
+   or Chrome profile, then downloads linked images from images.start.gg
+   and liquipedia.net. It does not use your personal browser session.
+Launch Start-Kickoff.cmd in THIS folder. Open your existing Kickoff
+   2027 Full world. You do not need to reimport or overwrite it.
+Check Originals/Results.txt. This lists each source ID and the result.
+   Team Rose is eu-668. Any missing team can be given a local image
+   such as Logos/eu-668.png. Restart after replacing local images.
+
+Imported clubs use a personal image, downloaded original, approved-size
+cache file or included world artwork, in that order. Where no image is
+available the original question-mark graphic from your world appears.
+No initials shields or embedded standings thumbnails are used for them.
+Personal World Editor overrides can still take priority. Protected teams
+and the stock OCE/APAC pools retain their existing logo handling.
+Images must be PNG, JPEG (.jpg) or WebP, up to 3.5 MB. Long side
+128-4096 pixels, short side at least 48. A 256 x 256 PNG is ideal.
+No images are enlarged by the downloader. High pixel dimensions alone
+cannot guarantee artwork quality. The site may have no team picture,
+a broken link or a blocked page. Downloads require internet access.
+You can rerun the downloader. It skips existing acceptable files.
+To see the source filename for each team check Logos/Team-list.txt.
+The launcher requires the installed game and Node.js. The included world
+is a backup for fresh installs. Local edits live in your existing world.

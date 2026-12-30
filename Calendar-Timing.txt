@@ -1,9 +1,5 @@
 CIRCUIT 04.6 STUDIO | milliseconds since launch | overlapping intervals, do not add
 Start .. End | duration | activity
-555441 .. 555565 | 124 | LongTask
-561282 .. 561438 | 156 | LongFrame
-561282 .. 561282 | 0 | ReportedScripts
-561287 .. 561438 | 151 | LongTask
 574724 .. 574840 | 116 | LongFrame
 574724 .. 574724 | 0 | ReportedScripts
 574732 .. 574840 | 108 | LongTask
@@ -150,3 +146,7 @@ Start .. End | duration | activity
 745066 .. 746044 | 978 | LongFrame
 745066 .. 745066 | 0 | ReportedScripts
 746044 .. 746044 | 0 | LayoutToFrameEnd
+868937 .. 868990 | 53 | Render
+868990 .. 869025 | 35 | Frame
+876271 .. 876322 | 51 | Render
+876322 .. 876345 | 23 | Frame

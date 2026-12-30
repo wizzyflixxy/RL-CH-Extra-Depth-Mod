@@ -1,0 +1,2 @@
+2026-12-23T17:05:25.901Z
+Parallel ranked active. 2 background worker(s) plus main thread. Full ranked targets.
