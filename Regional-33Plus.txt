@@ -1,0 +1,58 @@
+CIRCUIT 04.6   /   REGIONAL STANDINGS
+
+MATCH CENTRE > RANKINGS > RLCS SEASON
+Choose a region or search for a club. The Total column sums the five
+event columns. Each club can score only once per column each season.
+World Elo is separate. This is a custom Circuit scoring system.
+
+KICK-OFF OPEN AND LEAGUE OPEN
+Each Open has its own 30-point limit. Match volume, wins, goals and
+series length do not directly award points. Completed group positions
+are local to each group. Results at subsequent stages retain bonuses.
+
+Reach Swiss                         +1
+Swiss group 1-4 / 5-8 / 9-12 / 13-16 +3 / +2 / +1 / +0
+Reach GSL                           +4
+GSL group 1-2 / 3-4 / 5-6 / 7-8     +3 / +2 / +1 / +0
+Playoffs 7-8 / 5-6 / 3-4 / 2        +4 / +6 / +10 / +14
+Win the Open                        30 TOTAL
+
+Reaching playoffs provisionally grants +4. The final placement bonus
+replaces that +4. A title replaces the entire run with 30.
+A Kick-Off invite and an Open qualification are both worth exactly 30
+in the Kick-Off Open column. There is no second qualification bonus.
+A direct Regional League berth also earns 30 in the League Open
+column when the regional League Open starts. This covers the Kick-Off
+Open winner exempt from the League Open as well as direct invites.
+
+FINAL PLACEMENTS
+Regional League, ranks 1 to 12 in order
+50 / 44 / 38 / 33 / 28 / 24 / 20 / 17 / 14 / 12 / 10 / 8
+Eight-team leagues use the first eight values.
+
+Kick-Off LAN, 24 teams
+1      200       2      176       3      156       4      144
+5-6    132       7-8    120       9-12   108       13-16   96
+17-24   90
+
+Club Finale, 16 teams
+1      380       2      340       3-4    300       5-6    270
+7-8    250       9-12   235       13-16  220
+
+LAN participation earns the minimum once play starts. The placement
+score replaces the minimum. Regional League points post at event close.
+No points for EWC, monthlies or other events. MVP rules are unchanged.
+
+Example
+Second in the Kick-Off Open after winning both groups earns 25.
+With a League Open title and first in the League that adds up to 105.
+Finishing last at Kick-Off LAN earns 30 + 90 = 120 before League play.
+
+STANDINGS AND MONTHLIES
+Rankings recalculate from the current season. Ties use best placement,
+latest placement, then opening order. To avoid rewarding an extra event,
+Open titles and direct berths are excluded from placement tiebreaks.
+Older results without stage data only receive the guaranteed milestones
+for their final placement. Existing draws remain fixed.
+
+Top 32 and 33+ are roster categories. Only regional ranks 1-12 are blocked from monthlies. See Monthly-Draw.txt for the five pots.

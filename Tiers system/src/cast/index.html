@@ -1,0 +1,106 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: 'self' http://127.0.0.1:3000; media-src 'self'; font-src 'self' data: http://127.0.0.1:3000; connect-src ws://127.0.0.1:*"><title>IRL Depth · Match broadcast</title><link rel="stylesheet" href="cast.css"></head>
+<body><main id="stage">    <div id="hud">
+      <div id="hud-outer">
+        <div id="hud-header">
+          <i class="hh-badge blue"></i><i class="hh-badge orange"></i>
+          <span id="hud-header-text"><span id="hud-header-full"></span><span id="hud-header-short">Rocket League Championship Series</span></span>
+        </div>
+        <div id="scoreboard">
+          <div class="name-slide" id="blue-slide">
+            <div class="name-slide-inner">
+              <span class="slide-team-name" id="blue-slide-name">BLUE</span>
+            </div>
+          </div>
+          <div id="scoreboard-core">
+            <div class="logo-box" id="blue-logo-box">
+              <div class="logo-placeholder">
+              </div>
+            </div>
+            <div class="score-cell blue" id="blue-score-cell">
+              <span class="score-digit" id="blue-score">0</span>
+            </div>
+            <div id="clock-block">
+              <span id="clock-time"><span id="wizzy-digits">5:00</span></span>
+            </div>
+            <div class="score-cell orange" id="orange-score-cell">
+              <span class="score-digit" id="orange-score">0</span>
+            </div>
+            <div class="logo-box" id="orange-logo-box">
+              <div class="logo-placeholder">
+              </div>
+            </div>
+          </div>
+          <div class="name-slide" id="orange-slide">
+            <div class="name-slide-inner">
+              <span class="slide-team-name" id="orange-slide-name">ORANGE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="abbrev-bar">
+        <span id="blue-abbrev">BLU</span>
+        <div id="series-pips">
+        </div>
+        <span id="orange-abbrev">ORG</span>
+      </div>
+    </div>
+
+<aside id="left"></aside><aside id="right"></aside>
+    <div id="player-card">
+      <div id="pc-left">
+        <div id="pc-boost-box">
+          <span id="pc-boost-val">0</span> <span id="pc-name">PLAYER</span>
+          <div id="pc-boost-fill-track">
+            <div id="pc-boost-fill-bar">
+            </div>
+          </div>
+        </div>
+        <div id="pc-name-box">
+        </div>
+      </div>
+      <div id="pc-stats">
+        <div class="pc-stat">
+          <span class="pc-stat-val" id="pc-goals">0</span> <span class="pc-stat-label">Goals</span>
+        </div>
+        <div class="pc-stat">
+          <span class="pc-stat-val" id="pc-shots">0</span> <span class="pc-stat-label">Shots</span>
+        </div>
+        <div class="pc-stat">
+          <span class="pc-stat-val" id="pc-assists">0</span> <span class="pc-stat-label">Assists</span>
+        </div>
+        <div class="pc-stat">
+          <span class="pc-stat-val" id="pc-saves">0</span> <span class="pc-stat-label">Saves</span>
+        </div>
+        <div class="pc-stat">
+          <span class="pc-stat-val" id="pc-demos">0</span> <span class="pc-stat-label">Demos</span>
+        </div>
+      </div>
+    </div>
+    <div id="boost-wheel">
+      <svg id="boost-wheel-svg" width="125" height="125" viewBox="0 0 125 125">
+        <circle cx="62.5" cy="62.5" r="52.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+        <path id="boost-wheel-placeholder" d="" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="butt"/>
+        <path id="boost-wheel-arc" d="" fill="none" stroke="#21afd7" stroke-width="8" stroke-linecap="butt"/>
+        <line x1="62.5" y1="15.5" x2="62.5" y2="10.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="109.5" y1="62.5" x2="114.5" y2="62.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="62.5" y1="109.5" x2="62.5" y2="114.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="15.5" y1="62.5" x2="10.5" y2="62.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="44.5" y1="106.9" x2="42.6" y2="110.5" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="29.3" y1="95.7" x2="25.8" y2="99.3" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="18.1" y1="80.5" x2="14.5" y2="82.4" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="18.1" y1="44.5" x2="14.5" y2="42.6" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="29.3" y1="29.3" x2="25.8" y2="25.8" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="44.5" y1="18.1" x2="42.6" y2="14.5" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="80.5" y1="18.1" x2="82.4" y2="14.5" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="95.7" y1="29.3" x2="99.3" y2="25.8" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="106.9" y1="44.5" x2="110.5" y2="42.6" stroke="#000000" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="62.5" cy="62.5" r="40" fill="#000000"/>
+      </svg>
+      <div id="boost-wheel-text">0</div>
+    </div>
+
+<div id="review"><div id="review-ribbon"></div><div id="review-stats"><span id="scorer"></span><span id="speed"></span><span id="assist"></span></div></div>
+<div id="cams0" class="cams"></div><div id="cams1" class="cams"></div>
+<img hidden id="sponsor" alt="">
+<div hidden id="feed-status" style="position:absolute;top:158px;left:50%;transform:translateX(-50%);background:#101720e8;color:white;font:bold 14px Arial;padding:5px 12px"></div></main><script src="model.js"></script><script src="view.js"></script><script src="live.js"></script></body></html>

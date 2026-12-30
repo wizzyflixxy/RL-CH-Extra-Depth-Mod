@@ -1,0 +1,12 @@
+{
+  "fullPool": false,
+  "protected": {
+    "eu": ["Gentle Mates|M8", "Team Vitality|Vitality", "Karmine Corp|KC", "Ninjas in Pyjamas|NIP", "All Gamers Global|AGG", "Man City Esports|Manchester City Esports|Man City|Manchester City|ManCity|MCFC", "Team Heretics|Heretics"],
+    "na": ["Shopify Rebellion|Shopify", "Spacestation Gaming|SSG|Spacestation", "FUT Esports|FUT", "Gen.G Mobil1 Racing|Gen.G|Gen.G Mobil 1", "NRG|NRG Esports"],
+    "sam": ["FaZe Clan|FaZe", "FURIA|Furia Esports"],
+    "mena": ["Team Falcons|Falcons", "Twisted Minds"],
+    "oce": ["PWR", "Wildcard|Wildcard Gaming"],
+    "apac": ["Wolves Esports|Wolves"],
+    "ssa": ["Pioneers|Kansas City Pioneers|KCP"]
+  }
+}

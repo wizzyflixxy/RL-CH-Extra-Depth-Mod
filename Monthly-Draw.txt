@@ -1,0 +1,45 @@
+CIRCUIT 04.6   /   MONTHLY DRAW
+See START-HERE.txt for setup.
+
+WHAT CHANGED
+All ten Redirect and ten Frost editions use regional draws. The top 12 are
+ineligible and shown in red. Rank 13 and below can enter. The standings
+show pot and individual selection probability in EU and NA. Other regions
+have no draw. Monthly results award no RLCS points.
+
+Regional rank       EU Redirect     NA Frost
+ 13-32                  3                1
+ 33-64                 12                5
+ 65-128                20               10
+129-256                31               15
+257 and below          45               21
+Total                 111               52
+
+Random selection without replacement within each pot. No priority from prior
+monthlies. If a pot is short, vacancies are drawn from the remaining eligible
+clubs. If the region cannot fill the field, the event cannot run.
+The top 56 EU and 26 NA selected clubs are seeded in regional order.
+The other 55 EU and 26 NA clubs are shuffled. The highest 17 EU and 12 NA
+seeds receive byes. Opening matches total 47 EU and 20 NA.
+
+Draw playback uses the saved picks, club crests when available, regional
+rank, seed, bye and pot counts. Replaying does not redraw the event.
+Existing live and finished brackets keep their results. New draws use
+the revised rules. The editor explains the preset for these named events.
+
+3v3 DOUBLE ELIMINATION
+Upper rounds BO3, upper final BO5. Early lower rounds BO1.
+EU lower quarterfinal BO3, semifinal BO3, final BO5.
+NA lower quarterfinal BO1, semifinal BO3, final BO3.
+Both grand finals BO7. Upper winner starts 1-0, first to four wins.
+No bracket reset. The advantage appears on the bracket and does not create
+a played game or individual stats.
+
+The field sizes, monthly scheduling and draws are Circuit rules.
+EU series format uses Redirect Monthly 42. For NA, the reference is
+Frost's weekly Blizzard 238, adapted to the Circuit monthly calendar.
+https://liquipedia.net/rocketleague/RedirectGG/Monthly_3v3/42
+https://liquipedia.net/rocketleague/Frost_Esports/EgoScrims/238
+
+Automated tests cover all 20 draws, byes, series and save continuity.
+Browser checks used simulated careers. Windows in-game testing remains outstanding.

@@ -1,0 +1,40 @@
+RLCH Circuit Mod 04.6D | Beta.38 | 28 December 2026
+
+Close both games and back up your career and 04.6 mod folder.
+Extract the contents into the folder that already contains Start-Circuit.cmd.
+Merge Tiers system and replace the included files. Launch Play-Circuit-46.cmd.
+The existing 04.6 plugin DLL and world remain compatible. Leave them in place.
+
+SHARED CLUB LOGOS
+Each launch reads local club files from Originals, Logos and ID-named Logo-cache files.
+The first scan checks sibling RLCH Circuit builds and numbered Test folders in Documents.
+An older build needs a matching club ID and name in Logos/Team-list.txt for automatic import.
+If needed, drag an older mod folder or its Originals folder onto Check-Logos.cmd once.
+Restart Career Hub after a manual import. No download is needed for recognised logos.
+
+The shared folder is %LOCALAPPDATA%\RLCH Circuit\Logo-cache under your Windows account.
+In Season > Tournaments > Match Centre > System, check the usable club count and cache path.
+Logo-Sync.txt shows import sources and errors. Check-Logos.cmd creates Logo-Report.txt.
+Place custom art in Logos using a club filename from Logos/Team-list.txt. Custom art takes
+priority. Shared files are retained even if the original folder is removed. Use Check-Logos.cmd
+before deleting older copies. A folder with only hud-*.png files has no reliable team mapping.
+Download-Logos.cmd still needs internet for missing artwork. Shared storage works in builds
+that include this feature. Old copies of the mod do not automatically gain it.
+
+AWARDS
+Only Club Kick-Off LAN, Club Finale and the EWC main event count for Season MVP. Opens, regional leagues, qualifiers and monthlies are excluded. Individual monthly MVPs remain visible. Legacy mixed season archives show partial totals from separately retained results.
+Season > Tournaments shows the selected event and Circuit season on the same row.
+Open MVP standings & award history to see the top ten, game counts, scorer totals,
+assists, saves, series MVPs and previous tournament winners. Select another season
+using the existing Season selector. Recorded MVPs take priority. Other configured
+awards such as Finals MVP appear when present. Existing Player of the Year is separate.
+
+Circuit performance = game points / 100 + goals + 0.6 assists + 0.5 saves + 3 per series MVP.
+Finish bonuses are 10 for 1st, 6 for 2nd, 3 for 3rd–4th or 1 for 5th–8th.
+Live events show a provisional leader. Season totals use completed tracked LAN 3v3
+events only and reward cumulative performance. Ties use placement (event only), goals,
+then player ID. Older missing or purged stats cannot be recreated. The new archive
+retains top-ten season standings and tournament winner records going forward.
+
+No change to ratings, tournament prizes, draw rules, ranked simulation or plugin code.
+To roll back, use the previous folder and the backup you made before applying this patch.

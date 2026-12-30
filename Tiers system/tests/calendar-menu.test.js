@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const events=Array.from({length:42},(_,i)=>({id:i,name:'Open '+(i+1),startDate:'2026-10-10'}));
+const listeners={};
+const list={children:[],querySelector:()=>null};
+const root={querySelectorAll:()=>list.children};
+list.parentElement=root;
+list.children=events.map(e=>({textContent:e.name,parentElement:list,closest:()=>false,childElementCount:1}));
+const document={addEventListener:(k,f)=>listeners[k]=f};
+const ctx={window:{},C:()=>({season:1,startDate:'2026-10-01',events}),calendarBigHtml:()=>'',calEventList:()=>events,document};
+vm.runInNewContext(fs.readFileSync(__dirname+'/../src/ui/ux-calendar-year-ui.js','utf8').replace('  let legendPending','  window.findLegend=findLegend; let legendPending'),ctx);
+assert.equal(ctx.window.findLegend(root,events),list);
+const empty={},section={querySelector:q=>q==='p'?empty:list};
+const search=value=>listeners.input({target:{value,matches:()=>true,parentElement:section}});
+search('OPEN 4');assert.equal(list.children.filter(e=>!e.hidden).length,4);
+search('xxx');assert.equal(empty.hidden,false);
+search('');assert.equal(list.children.filter(e=>!e.hidden).length,42);
+list.querySelector=()=>true;assert.equal(ctx.window.findLegend(root,events),null);
+console.log('42-event control group, search, empty, reset and grid exclusion passed');

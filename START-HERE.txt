@@ -1,0 +1,52 @@
+CIRCUIT BUILD 04.6 DevTest   /   RL CAREER HUB 0.2.0-beta.38
+Windows offline career mod   |   Cumulative release through DevTest L5
+
+1. Close Rocket League and Career Hub. Back up your save and keep your old
+   mod folder until you have checked the new copy.
+2. Extract the entire ZIP into a fresh folder. No other Circuit patches needed.
+3. Double-click Play-Circuit-46.cmd in THIS folder. An old desktop shortcut
+   may still launch the old build. Keep your existing career and logo cache.
+4. Check for 04.6 DevTest L5 / LOGOS 80/80 on the menu. For a new world only, the
+   included file is Kickoff-2027-Full.rlworld. No reimport for an existing save.
+
+REQUIREMENTS
+Use your existing RL Career Hub beta.38, Rocket League, community bots,
+BakkesMod with its career plugin, and Node.js 24. The launcher checks
+the installed CircuitArena.dll and configures its automatic startup.
+If that DLL is missing, run Build-Arena.cmd once with Rocket League closed.
+The source is included. Compiling requires the BakkesMod SDK and Visual
+Studio 2022 C++ Build Tools with MSVC x64 and a Windows SDK.
+Keep your existing stats feed. If needed, use Setup-Scoreboard.cmd once.
+If your port differs from 49124 put it in Scoreboard-Port.txt.
+For a custom Hub location drag RL Career Hub.exe onto Play-Circuit-46.cmd.
+
+LOGOS
+The shared cache is %LOCALAPPDATA%\RLCH Circuit\Logo-cache.
+If art is missing, drag your previous mod folder onto Check-Logos.cmd.
+Check Logo-Report.txt and restart. Keep custom originals backed up.
+
+GUIDE
+Open DEVLOG.md for the in-game timeline or docs/Technical-history.md for detailed notes. See Monthly-Draw.txt,
+Regional-33Plus.txt and Club-Run-Readme.txt for rules and controls.
+The files in docs/Patch-history are historical only. Ignore their install steps.
+To revert, close both games and restore the old folder and backup save.
+
+DISCORD PREVIEW
+Open Circuit-Motion-Preview.html in a desktop browser. Press F11 to go full screen and S to start the simulated showcase. Use left and right arrows to switch scenes, Esc to return. No career is opened.
+
+BUILD 04.6 DevTest
+The Showcase folder contains square comparison sheets for the 80 changed
+club crests and the latest 30 dark-background changes. Both use the active
+Kickoff 2027 Full roster. APAC and OCE have no crest overrides.
+See All-Clubs.csv and All-Players.csv for the roster exports.
+The ZIP contains the mod, source and setup tools. Games, plugins, personal
+saves and your local logo cache are separate.
+Open Showcase/Devlog.html for an interactive preview of the in-game release history.
+
+L4 calendar
+On Home or in the full career calendar, select Sim to… then a future date or a season preset.
+Two seasons includes the remainder of this season and the next season.
+Start simulation advances your save and simulates your own matches.
+Stop takes effect between batches. Keep a backup. Finish a queued match before starting.
+Calendar simulation uses the normal daily engine and can take time.
+See Scoreboard-Labels.csv for the round names. Byes may leave some rounds empty.

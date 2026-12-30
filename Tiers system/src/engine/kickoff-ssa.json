@@ -1,0 +1,5342 @@
+[
+  {
+    "id": "ssa-01",
+    "name": "7&7 Organization",
+    "region": "SSA",
+    "placement": "1",
+    "logo": "https://images.start.gg/images/team/2810602/image-c281890cd36d8cb86662b390409fe476-optimized.png",
+    "players": [
+      {
+        "name": "Jeffフ",
+        "overall": 68,
+        "potential": 89,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2006-05-23",
+        "age": 20,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Jeff",
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25461097",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Jeff",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1,
+        "aliases": [
+          "Jeff"
+        ]
+      },
+      {
+        "name": "ravioli.",
+        "overall": 69,
+        "potential": 90,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Ravi",
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25461097",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Ravi",
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2,
+        "birthYear": 2010,
+        "ageRange": [
+          15,
+          16
+        ],
+        "aliases": [
+          "ravi"
+        ]
+      },
+      {
+        "name": "Teschow.",
+        "overall": 67,
+        "potential": 89,
+        "nationality": "RE",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2010-05-05",
+        "age": 16,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Teschow",
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25461097",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Teschow",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3,
+        "aliases": [
+          "Teschow"
+        ]
+      }
+    ],
+    "primaryColor": [
+      25,
+      27,
+      37
+    ],
+    "secondaryColor": [
+      244,
+      203,
+      82
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "7&7 Organization",
+    "standingsRow": 1,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25461097",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 6,
+      "losses": 0,
+      "setWinPercent": 100.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 68.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "7&7 Organization",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "7&7 Organization",
+      "rosterTagsChecked": [
+        "Jeffフ",
+        "ravioli.",
+        "Teschow."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25461097",
+    "wins": 6,
+    "losses": 0,
+    "setWinPercent": 100.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 150,
+    "staff": []
+  },
+  {
+    "id": "ssa-02",
+    "name": "SCR Esports",
+    "region": "SSA",
+    "placement": "2",
+    "logo": "https://images.start.gg/images/team/3231486/image-e28751e7e58cdecfdf2ff0337bde9584-optimized.png",
+    "players": [
+      {
+        "name": "Carca",
+        "overall": 67,
+        "potential": 82,
+        "nationality": "ES",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2003-07-14",
+        "age": 23,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Carca",
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25360683",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Carca",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1,
+        "aliases": [
+          "carca"
+        ]
+      },
+      {
+        "name": "Galaxyy",
+        "overall": 67,
+        "potential": 87,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2006-09-18",
+        "age": 20,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Galaxy",
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25360683",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Galaxy",
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2,
+        "aliases": [
+          "Galaxy"
+        ]
+      },
+      {
+        "name": "tweex",
+        "overall": 66,
+        "potential": 84,
+        "nationality": "NA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2007-10-11",
+        "age": 19,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Tweex",
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25360683",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Tweex",
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      53,
+      20,
+      90
+    ],
+    "secondaryColor": [
+      216,
+      188,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "SCR Esports",
+    "standingsRow": 2,
+    "teamProfileUrl": "https://liquipedia.net/rocketleague/SCR_Esports",
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25360683",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 6,
+      "losses": 2,
+      "setWinPercent": 75.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 66.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "SCR Esports",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "SCR Esports",
+      "rosterTagsChecked": [
+        "Carca",
+        "Galaxyy",
+        "tweex"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25360683",
+    "wins": 6,
+    "losses": 2,
+    "setWinPercent": 75.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 70,
+    "staff": [
+      {
+        "name": "sponsobobas",
+        "role": "coach",
+        "nationality": "ZA",
+        "source": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      }
+    ]
+  },
+  {
+    "id": "ssa-03",
+    "name": "White Monster",
+    "region": "SSA",
+    "placement": "3",
+    "logo": null,
+    "players": [
+      {
+        "name": "Lickse",
+        "overall": 64,
+        "potential": 81,
+        "nationality": "PT",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25448207",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Lickse",
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Devour",
+        "overall": 67,
+        "potential": 87,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2010-11-26",
+        "age": 16,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Devour",
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25448207",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Devour",
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Mercury",
+        "overall": 65,
+        "potential": 83,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25448207",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      21,
+      23,
+      24
+    ],
+    "secondaryColor": [
+      243,
+      255,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "White Monster",
+    "standingsRow": 3,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25448207",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 4,
+      "losses": 2,
+      "setWinPercent": 66.67,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 65.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "White Monster",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "White Monster",
+      "rosterTagsChecked": [
+        "Lickse",
+        "Devour",
+        "Mercury"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25448207",
+    "wins": 4,
+    "losses": 2,
+    "setWinPercent": 66.67,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 30,
+    "staff": []
+  },
+  {
+    "id": "ssa-04",
+    "name": "White Rabbit Gaming",
+    "region": "SSA",
+    "placement": "4",
+    "logo": "https://liquipedia.net/commons/images/thumb/5/56/White_Rabbit_Gaming_2022_lightmode.png/33px-White_Rabbit_Gaming_2022_lightmode.png",
+    "players": [
+      {
+        "name": "Wee_Casper",
+        "overall": 65,
+        "potential": 78,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2003-06-03",
+        "age": 23,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Wee_Casper",
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Wee_Casper",
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Appelsous",
+        "overall": 64,
+        "potential": 76,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2001-11-09",
+        "age": 25,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Appelsous",
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Appelsous",
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2
+      },
+      {
+        "name": "DaltonZA",
+        "overall": 64,
+        "potential": 83,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2008-02-04",
+        "age": 18,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/DaltonZA",
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/DaltonZA",
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Joreyy.",
+        "overall": 60,
+        "potential": 75,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "additional_registration_not_in_liquipedia_main",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      22,
+      25,
+      30
+    ],
+    "secondaryColor": [
+      245,
+      245,
+      245
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "liquipedia_event_logo",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "White Rabbit Gaming",
+    "standingsRow": 4,
+    "teamProfileUrl": "https://liquipedia.net/rocketleague/White_Rabbit_Gaming",
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 5,
+      "losses": 2,
+      "setWinPercent": 71.43,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 64.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "White Rabbit Gaming",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "White Rabbit Gaming",
+      "rosterTagsChecked": [
+        "Wee_Casper",
+        "Appelsous",
+        "DaltonZA",
+        "Joreyy."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25406442",
+    "wins": 5,
+    "losses": 2,
+    "setWinPercent": 71.43,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": [
+      {
+        "name": "TheNateDog",
+        "role": "coach",
+        "nationality": "US",
+        "source": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      }
+    ]
+  },
+  {
+    "id": "ssa-05",
+    "name": "Roulette Enjoyers",
+    "region": "SSA",
+    "placement": "5-6",
+    "logo": null,
+    "players": [
+      {
+        "name": "Werty",
+        "overall": 63,
+        "potential": 76,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2002-10-20",
+        "age": 24,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Werty",
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25374011",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Werty",
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Mass",
+        "overall": 64,
+        "potential": 77,
+        "nationality": "DZ",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2002-12-13",
+        "age": 24,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Mass",
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25374011",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Mass",
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Zany",
+        "overall": 64,
+        "potential": 82,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2007-12-12",
+        "age": 19,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Zany",
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25374011",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Zany",
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      149,
+      27,
+      50
+    ],
+    "secondaryColor": [
+      242,
+      208,
+      135
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Roulette Enjoyers",
+    "standingsRow": 5,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25374011",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 3,
+      "losses": 2,
+      "setWinPercent": 60.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 63.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Roulette Enjoyers",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Roulette Enjoyers",
+      "rosterTagsChecked": [
+        "Werty",
+        "Mass",
+        "Zany"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25374011",
+    "wins": 3,
+    "losses": 2,
+    "setWinPercent": 60.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-06",
+    "name": "Cristobal Colon",
+    "region": "SSA",
+    "placement": "5-6",
+    "logo": "https://images.start.gg/images/team/3231734/image-0a01f7f357532808ec8b505d5e08cda4-optimized.png",
+    "players": [
+      {
+        "name": "EliakimZA",
+        "overall": 63,
+        "potential": 77,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2003-04-14",
+        "age": 23,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/EliakimZA",
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369076",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/EliakimZA",
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "PinGu",
+        "overall": 65,
+        "potential": 79,
+        "nationality": "ES",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2004-03-29",
+        "age": 22,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/PinGu",
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369076",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/PinGu",
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2
+      },
+      {
+        "name": "JOELDIDAS",
+        "overall": 63,
+        "potential": 80,
+        "nationality": "GH",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369076",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      21,
+      41,
+      74
+    ],
+    "secondaryColor": [
+      255,
+      195,
+      71
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Cristobal Colon",
+    "standingsRow": 6,
+    "teamProfileUrl": "https://liquipedia.net/rocketleague/Cristobal_Colon",
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369076",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 4,
+      "losses": 2,
+      "setWinPercent": 66.67,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 63.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Cristobal Colon",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Cristobal Colon",
+      "rosterTagsChecked": [
+        "EliakimZA",
+        "PinGu",
+        "JOELDIDAS"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369076",
+    "wins": 4,
+    "losses": 2,
+    "setWinPercent": 66.67,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": [
+      {
+        "name": "Sebastiaan Roza",
+        "role": "coach",
+        "nationality": "NL",
+        "source": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      }
+    ]
+  },
+  {
+    "id": "ssa-07",
+    "name": "Midwest Mafia",
+    "region": "SSA",
+    "placement": "7-8",
+    "logo": "https://liquipedia.net/commons/images/thumb/d/dd/Midwest_Mafia_2026_allmode.png/44px-Midwest_Mafia_2026_allmode.png",
+    "players": [
+      {
+        "name": "Scrafi",
+        "overall": 61,
+        "potential": 75,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25394371",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Waarheid.",
+        "overall": 62,
+        "potential": 78,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25394371",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2,
+        "aliases": [
+          "Waarheid"
+        ]
+      },
+      {
+        "name": "Peanuts",
+        "overall": 63,
+        "potential": 75,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2002-11-05",
+        "age": 24,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Peanuts",
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25394371",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Peanuts",
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      22,
+      27,
+      41
+    ],
+    "secondaryColor": [
+      213,
+      85,
+      74
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "liquipedia_event_logo",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Midwest Mafia",
+    "standingsRow": 7,
+    "teamProfileUrl": "https://liquipedia.net/rocketleague/Midwest_Mafia",
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25394371",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 4,
+      "losses": 2,
+      "setWinPercent": 66.67,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 62.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Midwest Mafia",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Midwest Mafia",
+      "rosterTagsChecked": [
+        "Scrafi",
+        "Waarheid.",
+        "Peanuts"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25394371",
+    "wins": 4,
+    "losses": 2,
+    "setWinPercent": 66.67,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": [
+      {
+        "name": "Inertia",
+        "role": "coach",
+        "nationality": "US",
+        "source": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      }
+    ]
+  },
+  {
+    "id": "ssa-08",
+    "name": "Buckleys in Paris",
+    "region": "SSA",
+    "placement": "7-8",
+    "logo": null,
+    "players": [
+      {
+        "name": "SchalkG",
+        "overall": 63,
+        "potential": 78,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/SchalkG",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Friction",
+        "overall": 62,
+        "potential": 77,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": "2005-09-27",
+        "age": 21,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Friction",
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Friction",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 2
+      },
+      {
+        "name": "kayvee",
+        "overall": 61,
+        "potential": 78,
+        "nationality": "ZA",
+        "nationalityStatus": "liquipedia_tournament_flag",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "liquipedia_main",
+        "registrationOrder": 4
+      },
+      {
+        "name": "lackstar.",
+        "overall": 59,
+        "potential": 72,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "additional_registration_not_in_liquipedia_main",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      23,
+      38,
+      72
+    ],
+    "secondaryColor": [
+      244,
+      194,
+      114
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Buckleys in Paris",
+    "standingsRow": 8,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+    "rosterStatus": "startgg_registration_liquipedia_main",
+    "documentedSetRecord": {
+      "wins": 4,
+      "losses": 2,
+      "setWinPercent": 66.67,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [
+      "Buckleys In Paris"
+    ],
+    "teamOverall": 62.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Buckleys in Paris",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Buckleys in Paris",
+      "rosterTagsChecked": [
+        "SchalkG",
+        "Friction",
+        "lackstar.",
+        "kayvee"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+        "https://liquipedia.net/rocketleague/Astronic_Esports/SCR_Esports/Midwest_Mafia/SSA_Christmas_Clash"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25436773",
+    "wins": 4,
+    "losses": 2,
+    "setWinPercent": 66.67,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-09",
+    "name": "Astronic Esports",
+    "region": "SSA",
+    "placement": "9-12",
+    "logo": null,
+    "players": [
+      {
+        "name": "Anyeelo.",
+        "overall": 60,
+        "potential": 73,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25376796",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "BigFoot-26",
+        "overall": 58,
+        "potential": 74,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25376796",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Zeph",
+        "overall": 59,
+        "potential": 75,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": "2006-08-15",
+        "age": 20,
+        "ageAsOf": "2026-12-22",
+        "ageSource": "https://liquipedia.net/rocketleague/Zeph_(South_African_Player)",
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "https://liquipedia.net/rocketleague/Zeph_(South_African_Player)",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25376796",
+        "playerProfileUrl": "https://liquipedia.net/rocketleague/Zeph_(South_African_Player)",
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      20,
+      24,
+      51
+    ],
+    "secondaryColor": [
+      38,
+      220,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Astronic Esports",
+    "standingsRow": 9,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25376796",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 59.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Astronic Esports",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Astronic Esports",
+      "rosterTagsChecked": [
+        "Anyeelo.",
+        "BigFoot-26",
+        "Zeph"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25376796",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-10",
+    "name": "ROUNDS",
+    "region": "SSA",
+    "placement": "9-12",
+    "logo": null,
+    "players": [
+      {
+        "name": "Renshiro",
+        "overall": 60,
+        "potential": 76,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369152",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "marssyy",
+        "overall": 59,
+        "potential": 75,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369152",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "onizumaa<3",
+        "overall": 58,
+        "potential": 74,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369152",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      48,
+      51,
+      72
+    ],
+    "secondaryColor": [
+      247,
+      137,
+      70
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "ROUNDS",
+    "standingsRow": 10,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369152",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 59.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "ROUNDS",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "ROUNDS",
+      "rosterTagsChecked": [
+        "Renshiro",
+        "marssyy",
+        "onizumaa<3"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25369152",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-11",
+    "name": "Boring, Snoring, Scoring",
+    "region": "SSA",
+    "placement": "9-12",
+    "logo": "https://images.start.gg/images/team/3231578/image-44e08c3266d12c7cab09a6c70ac50521-optimized.png",
+    "players": [
+      {
+        "name": "Yaboikiran",
+        "overall": 60,
+        "potential": 76,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_1.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25352708",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "EvidentCable5603",
+        "overall": 59,
+        "potential": 72,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_1.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25352708",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "BlackNova-_-",
+        "overall": 60,
+        "potential": 75,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25352708",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      55,
+      36,
+      83
+    ],
+    "secondaryColor": [
+      214,
+      221,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Boring, Snoring, Scoring",
+    "standingsRow": 11,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25352708",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 3,
+      "losses": 2,
+      "setWinPercent": 60.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 59.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Boring, Snoring, Scoring",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Boring, Snoring, Scoring",
+      "rosterTagsChecked": [
+        "Yaboikiran",
+        "EvidentCable5603",
+        "BlackNova-_-"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25352708",
+    "wins": 3,
+    "losses": 2,
+    "setWinPercent": 60.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-12",
+    "name": "The Wave",
+    "region": "SSA",
+    "placement": "9-12",
+    "logo": "https://images.start.gg/images/team/2889719/image-29c79f849c7dd9487f9b150c56b46af0-optimized.png",
+    "players": [
+      {
+        "name": "galaxi",
+        "overall": 59,
+        "potential": 72,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422787",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "oji",
+        "overall": 60,
+        "potential": 74,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422787",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "pandak.",
+        "overall": 60,
+        "potential": 76,
+        "nationality": "RE",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_3.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422787",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      16,
+      54,
+      91
+    ],
+    "secondaryColor": [
+      67,
+      221,
+      250
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "The Wave",
+    "standingsRow": 12,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422787",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 3,
+      "losses": 2,
+      "setWinPercent": 60.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 59.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "The Wave",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "The Wave",
+      "rosterTagsChecked": [
+        "galaxi",
+        "oji",
+        "pandak."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422787",
+    "wins": 3,
+    "losses": 2,
+    "setWinPercent": 60.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-13",
+    "name": "Rising Star",
+    "region": "SSA",
+    "placement": "13-16",
+    "logo": "https://images.start.gg/images/team/3235666/image-361282346eb15aef4dbcf0db49f5e6ae-optimized.png",
+    "players": [
+      {
+        "name": "Drew.",
+        "overall": 57,
+        "potential": 73,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "ch1p_rl",
+        "overall": 56,
+        "potential": 69,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "myriqle",
+        "overall": 56,
+        "potential": 69,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Emexie.",
+        "overall": 54,
+        "potential": 66,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Paris_Major_Sub-Saharan_Africa_Open_5.wiki",
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      78,
+      37,
+      73
+    ],
+    "secondaryColor": [
+      255,
+      197,
+      70
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Rising Star",
+    "standingsRow": 13,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 56.33,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "Rising Star",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Rising Star",
+      "rosterTagsChecked": [
+        "Drew.",
+        "ch1p_rl",
+        "myriqle",
+        "Emexie."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25429877",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-14",
+    "name": "Void Esports",
+    "region": "SSA",
+    "placement": "13-16",
+    "logo": "https://images.start.gg/images/team/3232085/image-5c223391943fdd49faec2a3dcc6a54a2-optimized.png",
+    "players": [
+      {
+        "name": "Mcezojr0",
+        "overall": 56,
+        "potential": 71,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25438782",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Yummyl-_-l",
+        "overall": 57,
+        "potential": 71,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25438782",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Breezyy511",
+        "overall": 56,
+        "potential": 71,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25438782",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      35,
+      26,
+      63
+    ],
+    "secondaryColor": [
+      152,
+      108,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Void Esports",
+    "standingsRow": 14,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25438782",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 56.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Void Esports",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Void Esports",
+      "rosterTagsChecked": [
+        "Mcezojr0",
+        "Yummyl-_-l",
+        "Breezyy511"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25438782",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-15",
+    "name": "sao paulo",
+    "region": "SSA",
+    "placement": "13-16",
+    "logo": "https://images.start.gg/images/team/3234105/image-d6a71979c36b56b82b96e21bc47da164-optimized.jpg",
+    "players": [
+      {
+        "name": "yudi",
+        "overall": 56,
+        "potential": 70,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Mnotho.",
+        "overall": 57,
+        "potential": 72,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_2.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "jacob",
+        "overall": 56,
+        "potential": 71,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Rin511.",
+        "overall": 54,
+        "potential": 68,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      153,
+      30,
+      56
+    ],
+    "secondaryColor": [
+      253,
+      245,
+      235
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "sao paulo",
+    "standingsRow": 15,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 56.33,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "sao paulo",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "sao paulo",
+      "rosterTagsChecked": [
+        "yudi",
+        "Mnotho.",
+        "jacob",
+        "Rin511."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25462747",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-16",
+    "name": "jayysce wys",
+    "region": "SSA",
+    "placement": "13-16",
+    "logo": null,
+    "players": [
+      {
+        "name": "landinho",
+        "overall": 56,
+        "potential": 72,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Evxlq-",
+        "overall": 56,
+        "potential": 69,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Paris_Major_Sub-Saharan_Africa_Open_4.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Jayysce",
+        "overall": 57,
+        "potential": 72,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Faykxon",
+        "overall": 54,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      36,
+      82,
+      78
+    ],
+    "secondaryColor": [
+      119,
+      243,
+      174
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "jayysce wys",
+    "standingsRow": 16,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 56.33,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "jayysce wys",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "jayysce wys",
+      "rosterTagsChecked": [
+        "landinho",
+        "Evxlq-",
+        "Jayysce",
+        "Faykxon"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25401277",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-17",
+    "name": "Halal-lujah",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": null,
+    "players": [
+      {
+        "name": "Torq rl",
+        "overall": 53,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25460415",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "trstnsh",
+        "overall": 52,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25460415",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Formul___31",
+        "overall": 51,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25460415",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      23,
+      61,
+      52
+    ],
+    "secondaryColor": [
+      228,
+      219,
+      172
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Halal-lujah",
+    "standingsRow": 17,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25460415",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 1,
+      "losses": 2,
+      "setWinPercent": 33.33,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 52.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Halal-lujah",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Halal-lujah",
+      "rosterTagsChecked": [
+        "Torq rl",
+        "trstnsh",
+        "Formul___31"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25460415",
+    "wins": 1,
+    "losses": 2,
+    "setWinPercent": 33.33,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-18",
+    "name": "Super Sneaky Strikers (SSS)",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": "https://images.start.gg/images/team/3235431/image-e036c76bd8fabeb15e4303c470312a5a-optimized.png",
+    "players": [
+      {
+        "name": "gualamann",
+        "overall": 51,
+        "potential": 62,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465547",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "5W7SY",
+        "overall": 52,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465547",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "sssplashyyy",
+        "overall": 53,
+        "potential": 64,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465547",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      32,
+      55,
+      119
+    ],
+    "secondaryColor": [
+      248,
+      200,
+      68
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Super Sneaky Strikers (SSS)",
+    "standingsRow": 18,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465547",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 1,
+      "losses": 2,
+      "setWinPercent": 33.33,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 52.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Super Sneaky Strikers (SSS)",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Super Sneaky Strikers (SSS)",
+      "rosterTagsChecked": [
+        "gualamann",
+        "5W7SY",
+        "sssplashyyy"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465547",
+    "wins": 1,
+    "losses": 2,
+    "setWinPercent": 33.33,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-19",
+    "name": "we own scraf",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": null,
+    "players": [
+      {
+        "name": "azt",
+        "overall": 54,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25423176",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "KOD",
+        "overall": 53,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25423176",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "KennyYUHHH",
+        "overall": 53,
+        "potential": 68,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25423176",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      40,
+      27,
+      65
+    ],
+    "secondaryColor": [
+      253,
+      115,
+      145
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "we own scraf",
+    "standingsRow": 19,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25423176",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "we own scraf",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "we own scraf",
+      "rosterTagsChecked": [
+        "azt",
+        "KOD",
+        "KennyYUHHH"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25423176",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-20",
+    "name": "FG NOVA",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": null,
+    "players": [
+      {
+        "name": "Layx",
+        "overall": 53,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25437012",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Sityzenn",
+        "overall": 54,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25437012",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "AEjer",
+        "overall": 53,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25437012",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      20,
+      22,
+      41
+    ],
+    "secondaryColor": [
+      134,
+      222,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "FG NOVA",
+    "standingsRow": 20,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25437012",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "FG NOVA",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "FG NOVA",
+      "rosterTagsChecked": [
+        "Layx",
+        "Sityzenn",
+        "AEjer"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25437012",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-21",
+    "name": "S.W.A.T",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": "https://images.start.gg/images/team/3235160/image-0ca7466e63a46bb47c30e80cd327492e-optimized.jpg",
+    "players": [
+      {
+        "name": "Nakow",
+        "overall": 54,
+        "potential": 67,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25421014",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Balbine9741",
+        "overall": 53,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25421014",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Anthonynoya",
+        "overall": 53,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25421014",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      35,
+      43,
+      39
+    ],
+    "secondaryColor": [
+      192,
+      218,
+      147
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "S.W.A.T",
+    "standingsRow": 21,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25421014",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "S.W.A.T",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "S.W.A.T",
+      "rosterTagsChecked": [
+        "Nakow",
+        "Balbine9741",
+        "Anthonynoya"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25421014",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-22",
+    "name": "FG IMPERIAL",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": "https://images.start.gg/images/team/3233026/image-24f2002958f69f6fa3a0e2c0080a20ab-optimized.png",
+    "players": [
+      {
+        "name": "Nakive",
+        "overall": 53,
+        "potential": 64,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25445880",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "II Storm-_- II",
+        "overall": 54,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25445880",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Zangetsu",
+        "overall": 53,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25445880",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      20,
+      22,
+      41
+    ],
+    "secondaryColor": [
+      253,
+      193,
+      95
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "FG IMPERIAL",
+    "standingsRow": 22,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25445880",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "FG IMPERIAL",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "FG IMPERIAL",
+      "rosterTagsChecked": [
+        "Nakive",
+        "II Storm-_- II",
+        "Zangetsu"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25445880",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-23",
+    "name": "SSA IS A CHALLENGE",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": "https://images.start.gg/images/team/3235143/image-ddfcbd762162d3e102c2d69f2cfe75cb-optimized.png",
+    "players": [
+      {
+        "name": "Akox",
+        "overall": 53,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Dice",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "WiseJustBetter",
+        "overall": 53,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Feezer",
+        "overall": 54,
+        "potential": 68,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Dice",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "statonic",
+        "overall": 51,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      15,
+      61,
+      84
+    ],
+    "secondaryColor": [
+      228,
+      254,
+      95
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "SSA IS A CHALLENGE",
+    "standingsRow": 23,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "SSA IS A CHALLENGE",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "SSA IS A CHALLENGE",
+      "rosterTagsChecked": [
+        "Akox",
+        "WiseJustBetter",
+        "Feezer",
+        "statonic"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25422671",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-24",
+    "name": "Xenon Esports",
+    "region": "SSA",
+    "placement": "17-24",
+    "logo": null,
+    "players": [
+      {
+        "name": "VibeWithDarky",
+        "overall": 53,
+        "potential": 65,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Lax",
+        "overall": 54,
+        "potential": 69,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Janto",
+        "overall": 53,
+        "potential": 66,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Tox",
+        "overall": 51,
+        "potential": 64,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      40,
+      19,
+      82
+    ],
+    "secondaryColor": [
+      184,
+      109,
+      246
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "Xenon Esports",
+    "standingsRow": 24,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 2,
+      "losses": 2,
+      "setWinPercent": 50.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 53.33,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "Xenon Esports",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Xenon Esports",
+      "rosterTagsChecked": [
+        "VibeWithDarky",
+        "Lax",
+        "Janto",
+        "Tox"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467317",
+    "wins": 2,
+    "losses": 2,
+    "setWinPercent": 50.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-25",
+    "name": "For The Beard",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "greybeardgg",
+        "overall": 46,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Blakeos_",
+        "overall": 47,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Relentless+",
+          "Anticipate"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+        "playerProfileUrl": null,
+        "playstyle": "Relentless+",
+        "playstylePreset": "Ducky",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "KuroZ",
+        "overall": 48,
+        "potential": 59,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "Blaze_a_",
+        "overall": 45,
+        "potential": 54,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      72,
+      36,
+      31
+    ],
+    "secondaryColor": [
+      233,
+      170,
+      110
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1",
+    "standingsName": "For The Beard",
+    "standingsRow": 25,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "For The Beard",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "For The Beard",
+      "rosterTagsChecked": [
+        "greybeardgg",
+        "Blakeos_",
+        "KuroZ",
+        "Blaze_a_"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=1"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25359909",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-26",
+    "name": "Sceptic and his minions",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "sceptic 6",
+        "overall": 48,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467450",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Dice",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "prixme.",
+        "overall": 47,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467450",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "xenoµµ",
+        "overall": 46,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467450",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      35,
+      40,
+      95
+    ],
+    "secondaryColor": [
+      194,
+      206,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Sceptic and his minions",
+    "standingsRow": 26,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467450",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Sceptic and his minions",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Sceptic and his minions",
+      "rosterTagsChecked": [
+        "sceptic 6",
+        "prixme.",
+        "xenoµµ"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467450",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-27",
+    "name": "Full-Time Freeloaders",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": "https://images.start.gg/images/team/3232690/image-b79fbfbc8b116d6e15ac20b6b5cdcd49-optimized.png",
+    "players": [
+      {
+        "name": "Aprt.",
+        "overall": 46,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25458084",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "YaBoicr1ng3JR",
+        "overall": 48,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25458084",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "TT Marshhland.",
+        "overall": 47,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25458084",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      66,
+      43,
+      50
+    ],
+    "secondaryColor": [
+      255,
+      160,
+      120
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Full-Time Freeloaders",
+    "standingsRow": 27,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25458084",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Full-Time Freeloaders",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Full-Time Freeloaders",
+      "rosterTagsChecked": [
+        "Aprt.",
+        "YaBoicr1ng3JR",
+        "TT Marshhland."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25458084",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-28",
+    "name": "Wonderer Esports",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": "https://images.start.gg/images/team/3232244/image-d2cc297e9fa14fe000de257f77d35806-optimized.jpg",
+    "players": [
+      {
+        "name": "ajzn.",
+        "overall": 47,
+        "potential": 60,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_1.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465823",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Apollo ZA.",
+        "overall": 48,
+        "potential": 58,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Boston_Major_Sub-Saharan_Africa_Open_1.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465823",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Op-nighty2345",
+        "overall": 46,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465823",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      23,
+      64,
+      84
+    ],
+    "secondaryColor": [
+      170,
+      246,
+      238
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "startgg_team_image",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Wonderer Esports",
+    "standingsRow": 28,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465823",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Wonderer Esports",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Wonderer Esports",
+      "rosterTagsChecked": [
+        "ajzn.",
+        "Apollo ZA.",
+        "Op-nighty2345"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465823",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-29",
+    "name": "La Fabrica",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "Dreazy",
+        "overall": 49,
+        "potential": 62,
+        "nationality": "ZA",
+        "nationalityStatus": "prior_ssa_data_tag_match",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": "My-Edit-File-2/Tiers system/data-sources/ssa-candidates.json#Rocket_League_Championship_Series_2026_Paris_Major_Sub-Saharan_Africa_Open_4.wiki",
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467245",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Sinnergy",
+        "overall": 46,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467245",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "la_chzn",
+        "overall": 46,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467245",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "Megabyte",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      81,
+      30,
+      37
+    ],
+    "secondaryColor": [
+      235,
+      178,
+      116
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "La Fabrica",
+    "standingsRow": 29,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467245",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "La Fabrica",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "La Fabrica",
+      "rosterTagsChecked": [
+        "Dreazy",
+        "Sinnergy",
+        "la_chzn"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25467245",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-30",
+    "name": "Team Liquid",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "LTNG",
+        "overall": 46,
+        "potential": 57,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465388",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Dice",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "xyl",
+        "overall": 48,
+        "potential": 60,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465388",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "renier_tv",
+        "overall": 47,
+        "potential": 59,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465388",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      22,
+      66,
+      91
+    ],
+    "secondaryColor": [
+      166,
+      227,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Team Liquid",
+    "standingsRow": 30,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465388",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 47.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Team Liquid",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Team Liquid",
+      "rosterTagsChecked": [
+        "LTNG",
+        "xyl",
+        "renier_tv"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465388",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-31",
+    "name": "Chillians",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "FlxmeFN2092",
+        "overall": 49,
+        "potential": 60,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Technical+",
+          "Trickster",
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25450638",
+        "playerProfileUrl": null,
+        "playstyle": "Technical+",
+        "playstylePreset": "ChronosV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Smelly-Soup",
+        "overall": 48,
+        "potential": 58,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25450638",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Shaun_fer2011",
+        "overall": 49,
+        "potential": 59,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25450638",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      39,
+      60,
+      117
+    ],
+    "secondaryColor": [
+      191,
+      239,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Chillians",
+    "standingsRow": 31,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25450638",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 1,
+      "losses": 2,
+      "setWinPercent": 33.33,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 48.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Chillians",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Chillians",
+      "rosterTagsChecked": [
+        "FlxmeFN2092",
+        "Smelly-Soup",
+        "Shaun_fer2011"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25450638",
+    "wins": 1,
+    "losses": 2,
+    "setWinPercent": 33.33,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-32",
+    "name": "Siegers",
+    "region": "SSA",
+    "placement": "25-32",
+    "logo": null,
+    "players": [
+      {
+        "name": "LeviathanX3215",
+        "overall": 48,
+        "potential": 60,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25393252",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Grxndplat",
+        "overall": 49,
+        "potential": 61,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25393252",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "LmtlessRL",
+        "overall": 49,
+        "potential": 62,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25393252",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      43,
+      37,
+      56
+    ],
+    "secondaryColor": [
+      255,
+      100,
+      81
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Siegers",
+    "standingsRow": 32,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25393252",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 1,
+      "losses": 2,
+      "setWinPercent": 33.33,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 48.67,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Siegers",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Siegers",
+      "rosterTagsChecked": [
+        "LeviathanX3215",
+        "Grxndplat",
+        "LmtlessRL"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25393252",
+    "wins": 1,
+    "losses": 2,
+    "setWinPercent": 33.33,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-33",
+    "name": "Fast & Furious",
+    "region": "SSA",
+    "placement": "33-36",
+    "logo": null,
+    "players": [
+      {
+        "name": "ACE",
+        "overall": 44,
+        "potential": 55,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25424723",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Keyan davids",
+        "overall": 42,
+        "potential": 52,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25424723",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser",
+        "playstylePreset": "Ripple 1.0",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "LaMarabu",
+        "overall": 43,
+        "potential": 53,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25424723",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      50,
+      27,
+      37
+    ],
+    "secondaryColor": [
+      255,
+      87,
+      57
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Fast & Furious",
+    "standingsRow": 33,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25424723",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 43.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Fast & Furious",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Fast & Furious",
+      "rosterTagsChecked": [
+        "ACE",
+        "Keyan davids",
+        "LaMarabu"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25424723",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-34",
+    "name": "Vortex",
+    "region": "SSA",
+    "placement": "33-36",
+    "logo": null,
+    "players": [
+      {
+        "name": "EJYeh",
+        "overall": 43,
+        "potential": 53,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25400663",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "arx",
+        "overall": 44,
+        "potential": 54,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Bruiser+",
+          "Relentless"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25400663",
+        "playerProfileUrl": null,
+        "playstyle": "Bruiser+",
+        "playstylePreset": "Ripple 1.1",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "rose.",
+        "overall": 42,
+        "potential": 52,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Trickster+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25400663",
+        "playerProfileUrl": null,
+        "playstyle": "Trickster+",
+        "playstylePreset": "GalactusV2",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      31,
+      34,
+      91
+    ],
+    "secondaryColor": [
+      87,
+      211,
+      212
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Vortex",
+    "standingsRow": 34,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25400663",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 43.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Vortex",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Vortex",
+      "rosterTagsChecked": [
+        "EJYeh",
+        "arx",
+        "rose."
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25400663",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-35",
+    "name": "Ubuntu Construction",
+    "region": "SSA",
+    "placement": "33-36",
+    "logo": null,
+    "players": [
+      {
+        "name": "Bladen8a",
+        "overall": 42,
+        "potential": 53,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25420724",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Weaulooo",
+        "overall": 43,
+        "potential": 53,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25420724",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 2
+      },
+      {
+        "name": "Wispycream",
+        "overall": 44,
+        "potential": 54,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25420724",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "three_registered",
+        "registrationOrder": 3
+      }
+    ],
+    "primaryColor": [
+      37,
+      67,
+      51
+    ],
+    "secondaryColor": [
+      248,
+      186,
+      52
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "Ubuntu Construction",
+    "standingsRow": 35,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25420724",
+    "rosterStatus": "startgg_three_registered",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 43.0,
+    "teamOverallBasis": "mean_of_three_starters",
+    "eventName": "Ubuntu Construction",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "Ubuntu Construction",
+      "rosterTagsChecked": [
+        "Bladen8a",
+        "Weaulooo",
+        "Wispycream"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25420724",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  },
+  {
+    "id": "ssa-36",
+    "name": "DremeraMC",
+    "region": "SSA",
+    "placement": "33-36",
+    "logo": null,
+    "players": [
+      {
+        "name": "James",
+        "overall": 43,
+        "potential": 54,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 1
+      },
+      {
+        "name": "Crisps",
+        "overall": 44,
+        "potential": 54,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Tiki Taka"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+        "playerProfileUrl": null,
+        "playstyle": "Tiki Taka",
+        "playstylePreset": "SeerV6",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 2
+      },
+      {
+        "name": "DremeraMC",
+        "overall": 42,
+        "potential": 51,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "main",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 3
+      },
+      {
+        "name": "saeed saeed",
+        "overall": 41,
+        "potential": 52,
+        "nationality": null,
+        "nationalityStatus": "unknown",
+        "birthDate": null,
+        "age": null,
+        "ageAsOf": "2026-12-22",
+        "ageSource": null,
+        "playstyles": [
+          "Anticipate+",
+          "Technical"
+        ],
+        "playstyleStatus": "simulation_estimate",
+        "nationalitySource": null,
+        "rosterRole": "substitute",
+        "registrationSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+        "playerProfileUrl": null,
+        "playstyle": "Anticipate+",
+        "playstylePreset": "Fury",
+        "ratingStatus": "simulation_estimate_ssa_pioneers_benchmark_74_71_70",
+        "potentialStatus": "simulation_estimate",
+        "rosterRoleStatus": "provisional_registration_order",
+        "registrationOrder": 4
+      }
+    ],
+    "primaryColor": [
+      64,
+      51,
+      100
+    ],
+    "secondaryColor": [
+      235,
+      156,
+      255
+    ],
+    "colorStatus": "custom_placeholder_not_verified",
+    "logoStatus": "unavailable",
+    "source": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2",
+    "standingsName": "DremeraMC",
+    "standingsRow": 36,
+    "teamProfileUrl": null,
+    "rosterSource": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+    "rosterStatus": "startgg_registration_provisional_lineup",
+    "documentedSetRecord": {
+      "wins": 0,
+      "losses": 2,
+      "setWinPercent": 0.0,
+      "scope": "Start.gg final event standings including recorded DQs",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "teamAliases": [],
+    "teamOverall": 43.0,
+    "teamOverallBasis": "mean_of_first_three_registered_provisional",
+    "eventName": "DremeraMC",
+    "identityReview": {
+      "checkedAsOf": "2026-12-22",
+      "eventName": "DremeraMC",
+      "rosterTagsChecked": [
+        "James",
+        "Crisps",
+        "DremeraMC",
+        "saeed saeed"
+      ],
+      "changes": [],
+      "result": "event_snapshot_only",
+      "sources": [
+        "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/standings?page=2"
+      ]
+    },
+    "entrantUrl": "https://www.start.gg/tournament/ssa-christmas-clash-astr-x-scr-x-mwm/event/ssa-christmas-clash/entrant/25465413",
+    "wins": 0,
+    "losses": 2,
+    "setWinPercent": 0.0,
+    "tournament": "SSA Christmas Clash",
+    "tournamentYear": 2026,
+    "prizeUSD": 0,
+    "staff": []
+  }
+]

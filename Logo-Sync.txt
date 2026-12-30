@@ -1,0 +1,10 @@
+{
+  "dir": "C:\\Users\\Dani\\AppData\\Local\\RLCH Circuit\\Logo-cache",
+  "imported": 0,
+  "invalid": 0,
+  "errors": [],
+  "sources": [
+    "C:\\Users\\Dani\\Documents\\TEST XI\\RLCH Circuit 04.6"
+  ],
+  "stored": 572
+}

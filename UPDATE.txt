@@ -1,0 +1,84 @@
+RLCH Circuit Mod 04.6 TEST | 28 December 2026
+See START-HERE.txt and DEVLOG.md for this build. Earlier documentation follows.
+
+STANDINGS ZOOM / Beta.38 target
+Swiss, GSL and regional league Standings and Detailed Results share a per-stage zoom level. Use minus, plus, Ctrl+wheel, or click the percentage to reset. Bracket zoom stays independent.
+
+ARENA 02 / Full ranked performance update
+Full parallel AI ranked stays enabled by default. Day-Timing.txt appears after advancing. Times cover engine calls only. A call may include multiple days.
+Enable-Light-Ranked.cmd is optional and reduces AI ranked volume, affecting fatigue and progression. Enable-Parallel.cmd restores full parallel mode. Restart after changing mode.
+
+ARENA 02 / Calendar layout patch
+Season events folds large lists into a searchable menu. Event rules, saves and rosters are unchanged.
+
+ARENA  /  Display update
+Launch from the new folder using Start-Kickoff.cmd. Look for ARENA next to the Modifier version. No world reimport or rating reset needed for the theme. Keep your previous folder for rollback.
+
+2025-26 FORM UPDATE  /  Kick-Off 2027
+Existing careers: Season > Tournaments > Apply two-year ratings.
+Back up first. Previously patched saves get the OVR difference once, retaining
+progress within the 40-99 range. Unpatched saves get the new absolute ratings.
+New Kickoff careers use the new values automatically. See LAN-Ratings.csv.
+
+RLCH IRL DEPTH MOD    /    2027 CLUB CHAMPIONSHIP
+QUALIFICATION UPDATE  /    COMMUNITY MOD
+
+INSTALLATION
+1. Close Career Hub. Keep your old folder and back up your save.
+2. Extract the whole ZIP to a new folder. Copy your old Originals and
+   Logo-cache folders if present. Skip duplicate files in Logos.
+3. Run Start-Kickoff.cmd from this folder. If prompted, drag your installed
+   RL Career Hub.exe onto the launcher. Node.js 24 is required.
+4. Load your existing career. No world reimport is needed for the fix.
+5. For existing saves, open Season > Tournaments and use Apply two-year ratings
+   once to update eligible players.
+   Players must still be at the corresponding club. The new ratings are
+   applied automatically when starting a new Kickoff 2027 Full club career.
+6. Advance a day to retry incomplete tournaments. If manual viewing is on,
+   clear due series by playing, watching or simulating the unwanted ones.
+   Bulk simulation affects every due custom event except the queued match.
+   Complete your club's own matches through the normal controls.
+   A previously cancelled event or missing tournament definition is not
+   restored. Keep your old save until you verify progress.
+
+TOURNAMENT PROGRESSION
+Fixed the 129th-place crash by giving places outside the fallback top 128
+zero circuit points. Event-specific scoring is retained. The next update
+of the calendar can finalize blocked Opens without replaying results.
+The Club Finale reserves 15 standard league berths and one additional
+berth for the Kick-Off winner's region. This is decided by your career.
+An already drawn field is preserved.
+
+BRACKET AND TABLES
+- New dark slate tournament backdrop, angular header and red accents.
+- Separate Day 1 and Day 2 tabs for the large EU and NA Opens. Each has
+  its own list, search, pools and qualifiers. The same elimination draw
+  carries losses and seeding across the two dates. No redraw.
+- One hybrid view with nine series. Dashed lines show lower-bracket drops.
+  Use Fit bracket or Expand for the full view.
+- Qualified tab, destination labels, end-of-stage columns and legends.
+  Green means qualified. Yellow marks the additional LAN regional place.
+  Red means eliminated for that destination. Grey means undecided or
+  projected. A team may have separate results for Club Finale and EWC.
+- OVR left of each logo. Series odds above and below the pairing.
+  Newly scheduled custom series keep the opening estimates on their
+  tournament slots. Click for individual game odds and lineup ratings.
+  Before scheduling, previews may change. Missing history displays a dash.
+  Retention follows the career's existing tournament history window.
+- Improved match, roster and bracket lookups, shared draw calculations,
+  fewer calendar scans and less offscreen rendering. No simulation volume
+  reduction is required.
+
+RATINGS
+All 24 LAN teams, including Geekay Esports, M80, PCS Stride and Team
+Vision. Includes the 72 active starters. Unused substitutes keep their
+existing ratings. Team and player names and rosters are unchanged.
+LAN-Ratings.csv lists the new values. LAN-Sources.txt lists the method
+and the 46 series used. The OVR conversion is a community estimate.
+
+PREVIEW
+Open Bracket-Preview.html locally to browse sample results. These are
+illustrative draws. The preview does not load or edit your career.
+
+COMING SOON
+Arabic Monthly, APAC and OCE roster refreshes, and CRL.

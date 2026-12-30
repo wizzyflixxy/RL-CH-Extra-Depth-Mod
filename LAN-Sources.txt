@@ -1,0 +1,43 @@
+CIRCUIT 04.3 | 28 December 2026
+All OVR values are Circuit estimates. Liquipedia supplies results. The mod supplies the scale.
+LAN-Teams.csv and All-Clubs.csv compare the top three ratings averaged to one decimal.
+Changes compare the displayed averages. See LAN-Ratings.csv for individual arithmetic.
+
+LAN starters receive the mean of two scores, rounded down.
+Half comes from the team's final placement, with no individual game-stat multiplier.
+1 = 99, 2 = 97, 3 = 95, 4 = 92, 5–6 = 90, 7–8 = 87, 9–12 = 83, 13–16 = 77, 17–24 = 68.
+Half comes from the previous 2025–26 individual history grade plus one point for each
+matched Paris Major or EWC 2026 final, capped at 99. See docs/Rating-history-04.2L.csv.
+These grades include estimates. Vatira retains 99.
+
+Outside the LAN, missing participation incurs no zero score. See docs/Regional-Scale.csv.
+Each placement threshold starts a band and the final band continues to the end of the field.
+Regional anchors are design choices to reflect depth. Players retain 75% of their deviation
+from the old starting trio, bounded between −8 and +5. Matched Paris Major and EWC appearances
+add 3 for top four, 2 for top eight or 1 for other finishes per event. Selected Open 6 top
+eights add 1 in NA, SAM, APAC and SSA. Substitutes are capped four points below the anchor.
+The final range is 20–99. Player matching uses normalized tags and may miss aliases or
+confuse namesakes. The new individual event matches cover 79 records across the database.
+Other players rely on prior grades and team evidence. No new roster moves were inferred.
+
+Evidence in All-Clubs.csv
+24 LAN finishes, 246 Liquipedia Open finishes, 1,310 saved EU/NA Open standings from
+the previous Start.gg data and 36 saved SSA standings. For 34 clubs the estimate mixes
+60% prior regional order with 40% Paris Major Open 6 placement. The remaining 120 use
+prior regional order alone. These order estimates are not verified Kick-Off finishes.
+
+Liquipedia pages consulted
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/Europe
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/North_America
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/Middle_East_and_North_Africa
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/South_America
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Oceania/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Europe/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/North_America/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Middle_East_and_North_Africa/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/South_America/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Asia-Pacific/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_6
+https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major
+https://liquipedia.net/rocketleague/Esports_World_Cup/2026
