@@ -7,3 +7,4 @@ CIRCUIT 04.6 | engine ms including ranked | main-thread samples only
 #6 Regular 300 ms | ranked 185 ms | ID hits 8961 | scans 3 | other 0
 #7 Regular 233 ms | ranked 123 ms | ID hits 8976 | scans 3 | other 0
 18% ux-ranked.js:286 anonymous via ux-ranked.js:318 simulateRegion / 14% ux-ranked.js:318 simulateRegion via ranked-pool.js:63 run / 9% league.js:1 processAbsences via league.js:1 processDailyEvents / 9% league.js:1 anonymous via league.js:1 computeTable / 5% ux-ranked.js:360 anonymous via ux-ranked.js:318 simulateRegion / 5% ux-development.js:21 work via ux-ranked.js:286 anonymous
+#8 Regular 299 ms | ranked 166 ms | ID hits 8980 | scans 3 | other 0
