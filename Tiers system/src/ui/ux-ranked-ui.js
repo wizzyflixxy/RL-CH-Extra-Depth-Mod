@@ -131,5 +131,9 @@
       if (typeof showToast === 'function') showToast(tl('Could not load the ranked result.'), 'error');
     }
   });
+<<<<<<< HEAD
   if (!window.__crBoot && typeof render === 'function') render();
+=======
+  if (typeof render === 'function') render();
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 })();

@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 2027-01-02T13:33:42.876Z
 Parallel ranked active. 2 background worker(s) plus main thread. Full ranked targets.
+=======
+2026-12-30T16:06:15.918Z
+Parallel ranked active. 1 background worker(s) plus main thread. Full ranked targets.
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

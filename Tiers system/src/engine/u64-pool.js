@@ -82,6 +82,7 @@ function install(engine, h, { log = () => {}, reserve } = {}) {
     safe('staff', () => { if (engine.uxClub) engine.uxClub.staff.fixStart(state); }); // organisations too small for the game's three scouts
   }
 
+<<<<<<< HEAD
   // Match the exact preview order, including custom rankings.
   engine.generateLeague = function generateLeagueUnified(config, rand) {
     if (!config || (config.mode === 'player' && config.extended==null && engine.playerExtended==null && !config.real?.__kickoffSplit) || !config.real || !Array.isArray(config.real.regions)) return generate.apply(this, arguments);
@@ -98,6 +99,15 @@ function install(engine, h, { log = () => {}, reserve } = {}) {
     const state = generate.call(this, { ...config, real: pool.real }, rand); // real.__u64: the Tier B wrapper passes it through
     safe('set-up', () => setUp(state, pool));
     if(limited) state.u64.normal32=true;
+=======
+  // Player Career: Normal (default) plays the game's own clubs and events, Extended plays the 64-club pool and our events.
+  engine.generateLeague = function generateLeagueUnified(config, rand) {
+    if (!config || (config.mode === 'player' && !config.extended && !engine.playerExtended) || !config.real || !Array.isArray(config.real.regions)) return generate.apply(this, arguments);
+    let pool;
+    try { pool = poolOf(config.real); } catch (e) { if(config.real.__kickoffSplit)throw e; log('u64: could not build the pool, old system used: ' + e.stack); return generate.apply(this, arguments); }
+    const state = generate.call(this, { ...config, real: pool.real }, rand); // real.__u64: the Tier B wrapper passes it through
+    safe('set-up', () => setUp(state, pool));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return state;
   };
 

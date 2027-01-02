@@ -23,6 +23,7 @@ const APP = path.join(__dirname, '..', '..', 'app_extracted');
     assert(hook.loadLate(file, live, ()=>{}) && hook.ready());
     const state={currentDate:'2027-03-05',uxTransferWindows:[{from:'03-01',to:'03-10'}],events:[],fixtures:[]};
     assert(live.transferWindow(state).open && live.transferWindow(state).windowId === '0:2027');
+<<<<<<< HEAD
     assert(!live.transferWindow({...state,currentDate:'2027-06-05'}).open);
     state.fixtures.push({date:'2027-03-05',round:0,ctId:24});
     assert.strictEqual(live.transferWindow(state).kind,'custom-0');
@@ -31,6 +32,9 @@ const APP = path.join(__dirname, '..', '..', 'app_extracted');
     const replaced={...state,season:1,baseTournaments};
     assert.strictEqual(live.transferWindow(replaced).kind,'pre-season');
     assert.deepStrictEqual(replaced.events,[]);`;
+=======
+    assert(!live.transferWindow({...state,currentDate:'2027-06-05'}).open);`;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const child = spawnSync(process.execPath, ['-e', script], { encoding: 'utf8' });
   assert.strictEqual(child.status, 0, (child.stderr || '').slice(-800));
 }

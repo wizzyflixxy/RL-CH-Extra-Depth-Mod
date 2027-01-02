@@ -186,7 +186,10 @@
     if (a && a.dataset.action === 'ux-reg-ev') { e.stopImmediatePropagation(); if (uxReg) { uxReg.ev = Number(a.dataset.ev); render(); } return; }
     if (hasWorld && bigList === 'world' && t.closest('.tb-dark') && !t.closest('.ow-close') && !(a && a.dataset.action === 'club-detail')) {
       e.stopImmediatePropagation(); e.preventDefault();
+<<<<<<< HEAD
       if(window.__circuitAwards?.circuit(C())&&window.__openRegion9){window.__openRegion9(worldRegionNow());return;}
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       uxReg = { rid: worldRegionNow(), season: null, ev: null };
       bigList = 'season'; officeOpen = false; windowJustOpened = true;
       if (leagueView !== 'table') leagueView = 'fixtures';

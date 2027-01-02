@@ -45,10 +45,13 @@ async function connect() {
 }
 
 (async () => {
+<<<<<<< HEAD
   if(!PROBE){
     try { say('Circuit menu check passed ('+require('./check-ui')()+' scripts).'); }
     catch(e){say('Circuit startup stopped before launching the game: '+e.message);process.exit(1);}
   }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   say('starting ' + exe + ' (inspector 127.0.0.1:' + PORT + ', log ' + LOG + ')');
   spawn(exe, ['--inspect=' + PORT], { detached: true, stdio: 'ignore', cwd: path.dirname(exe) }).unref();
   const ws = new WebSocket(await connect());

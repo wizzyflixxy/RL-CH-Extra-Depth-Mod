@@ -1,0 +1,1596 @@
+mena-01  Team Vision  Logos
+mena-02  5Head  Shared club
+mena-03  Team X  Shared club
+mena-04  b3den nsme  Default crest
+mena-05  shmn8a mr7  Default crest
+mena-06  Room Mate London  Default crest
+mena-07  1v1  Default crest
+mena-08  The white horse  Default crest
+mena-09  ΞØN Esports  Shared club
+mena-10  Buried  Default crest
+mena-11  yarb 100 8drat w algnh  Default crest
+mena-12  Vorpal Sword  Default crest
+mena-13  TheFirst  Default crest
+mena-14  ASTRION ESPORT  Default crest
+mena-15  We don't know  Default crest
+mena-16  Nihil  Default crest
+mena-17  MWF  Default crest
+mena-18  Not bad  Default crest
+mena-19  team ala7lam  Default crest
+mena-20  Nashmi  Default crest
+mena-21  Mdmryn  Default crest
+mena-22  SQ  Default crest
+mena-23  ELITE  Default crest
+mena-24  Unreal  Default crest
+mena-25  Shadow  Default crest
+mena-26  ZZN  Default crest
+mena-27  team alm9d3en  Default crest
+mena-28  DAMS  Default crest
+mena-29  Don't Underestimate  Default crest
+mena-30  kakak  Default crest
+mena-31  SXB  Default crest
+mena-32  sit down  Default crest
+mena-33  SDA  Default crest
+mena-34  TLN  Default crest
+mena-35  Team Neon  Default crest
+mena-36  To Be Determined  Default crest
+mena-37  No mercy!  Default crest
+mena-38  MMA  Default crest
+mena-39  Nov 5th  Default crest
+mena-40  8maile  Default crest
+mena-41  G3bog  Default crest
+mena-42  asad  Default crest
+mena-43  3mesh  Default crest
+mena-44  Fast Esport  Default crest
+mena-45  rj  Default crest
+mena-46  just miss no fake  Default crest
+mena-47  360  Default crest
+mena-48  MFM  Default crest
+mena-49  Twenty One After Dark  Default crest
+mena-50  Whispers in the Dark  Default crest
+mena-51  Team Void.  Default crest
+mena-52  Halal ball  Default crest
+mena-53  Three Bears  Default crest
+mena-54  2 harissa 1 koshari  Default crest
+mena-55  Jaz1  Default crest
+mena-56  Team ITZ  Default crest
+mena-57  Lex  Default crest
+mena-58  67  Default crest
+mena-59  Antbhlk  Default crest
+mena-60  klna darwn  Default crest
+mena-61  2MS  Default crest
+mena-62  NYR  Default crest
+eu-01  Geekay Esports  Shared club
+eu-02  BIG  Bundled
+eu-03  Radosin Corp  Default crest
+eu-04  Ikkaku  Default crest
+eu-05  Rotation Station  Bundled
+eu-06  Pirate Token  Default crest
+eu-07  WLT Gaming  Bundled
+eu-08  Hey, its me, its joshyv.  Default crest
+eu-10  TheCollector  Default crest
+eu-12  RMH EZ  Default crest
+eu-09  CKA  Default crest
+eu-11  Oxalys Bunch  Bundled
+eu-13  Frites Esports Club  Bundled
+eu-15  Detect Esports  Logos
+eu-14  OGC FC  Bundled
+eu-16  joseadores  Default crest
+eu-20  RRG  Shared club
+eu-17  Seleçao  Bundled
+eu-18  Phoenix Esports  Bundled
+eu-21  No Balls Just Chase  Shared club
+eu-19  Kundalini  Default crest
+eu-22  NOKAR Esport  Bundled
+eu-26  The Great Grizzlies  Default crest
+eu-23  mommy asmr  Default crest
+eu-28  PxR Team  Shared club
+eu-24  SniR Esport  Shared club
+eu-25  Reijin Corp  Shared club
+eu-27  Kaydop Corp  Default crest
+eu-29  NVS EV8  Shared club
+eu-31  NOVO Esports  Shared club
+eu-30  ola me llamo arturo y tu?  Default crest
+eu-32  Aucune Chance Esports  Shared club
+eu-33  ASV  Shared club
+eu-47  hunter bob with 7mm rifle  Default crest
+eu-38  TAS  Default crest
+eu-35  goopdy goop goop goop  Shared club
+eu-36  pigeons  Shared club
+eu-39  erg of mnu?  Default crest
+eu-40  Crunchyzz  Shared club
+eu-43  Power Puff Girls  Shared club
+eu-48  Omen reapers  Shared club
+eu-45  RB Corp  Shared club
+eu-44  Next Generation  Default crest
+eu-42  WWLC (Winners Win Losers Complain)  Default crest
+eu-37  Tak bojuj ne  Default crest
+eu-34  3 kebab lovers  Default crest
+eu-41  Toon esport  Shared club
+eu-46  the gegen boys are coming through  Default crest
+eu-52  Enisorail  Shared club
+eu-53  Old AF  Default crest
+eu-55  gooby goobers  Default crest
+eu-59  d middle of chown (part 2)  Default crest
+eu-61  Ruthless Unity  Shared club
+eu-62  ABS Esports  Shared club
+eu-60  Silent Reign  Default crest
+eu-56  Fenerbahlers  Shared club
+eu-50  Vörtex  Default crest
+eu-63  2 Uncs 1 Baby  Default crest
+eu-64  Team Very Good Job  Default crest
+eu-57  run it back  Default crest
+eu-58  Leveling Esport  Shared club
+eu-51  Tripple B's  Default crest
+eu-49  el Manipulator's  Shared club
+eu-54  Glizzy  Default crest
+eu-065  TSK Odin  Default crest
+eu-066  Trazza  Shared club
+eu-067  PMR  Default crest
+eu-068  IceHorde  Bundled
+eu-069  Sidewalk sniffa  Shared club
+eu-070  DayLight ESC  Shared club
+eu-071  DOMUS Oblivion  Shared club
+eu-072  Godalions  Bundled
+eu-073  FLY5 Esports  Bundled
+eu-074  Wooka Esport  Bundled
+eu-075  cloumsage tactique  Default crest
+eu-076  Cheeky Tarts  Shared club
+eu-077  smartizz company  Shared club
+eu-078  Last Three Stars  Shared club
+eu-079  KEBAB FTW  Default crest
+eu-080  Galaxy Gaming  Shared club
+eu-081  Esport BERG  Shared club
+eu-082  Play that funky music white boy  Default crest
+eu-083  EmporX Esports  Default crest
+eu-084  G2  Shared club
+eu-085  Boinas Bravas  Default crest
+eu-086  chkoun is bro  Default crest
+eu-087  Aran try  Default crest
+eu-088  TimeToShine | Quartz  Shared club
+eu-089  Laima  Default crest
+eu-090  Visentra eSports  Shared club
+eu-091  AW67 esports  Default crest
+eu-092  mental gates  Default crest
+eu-093  Lionera esport  Default crest
+eu-094  LKK  Default crest
+eu-095  Charlie´s Angels  Default crest
+eu-096  Drafted Late Esports  Default crest
+eu-097  TSK Valkyrie  Default crest
+eu-098  Nätverket E-sport  Default crest
+eu-099  DSQ Esports  Bundled
+eu-100  Bulgaria  Default crest
+eu-101  Lilmix Esports  Default crest
+eu-102  The Dirty Dawgs  Shared club
+eu-103  Les boosted  Default crest
+eu-104  ssl sans aim  Default crest
+eu-105  TimeToShine | Moonstone  Shared club
+eu-106  Vafan gör min bil  Default crest
+eu-107  Team Brute  Shared club
+eu-108  Team Deluxe  Shared club
+eu-109  Rex Esports  Bundled
+eu-110  Goat Esports  Default crest
+eu-111  Reapzi Esport  Default crest
+eu-112  DeadRiZe  Default crest
+eu-113  Atom Esport  Default crest
+eu-114  Enisorail ACA  Shared club
+eu-115  NightWolves Éclipse  Shared club
+eu-116  Golden Horde  Shared club
+eu-117  Bancosoam  Default crest
+eu-118  DBZ Gaming  Default crest
+eu-119  OH! TENGO SUERTE  Shared club
+eu-120  ZRASIK  Default crest
+eu-121  Obsidian-Phoenix  Default crest
+eu-122  Mbappi Twizzy  Default crest
+eu-123  Valkor Community  Shared club
+eu-124  NGF  Default crest
+eu-125  idk team  Default crest
+eu-126  The Purge  Shared club
+eu-127  SKITTLIZZ  Shared club
+eu-128  Chupapi Gaming  Shared club
+eu-129  yensae corp  Default crest
+eu-130  qore  Shared club
+eu-131  GhostWhite  Shared club
+eu-132  ZURA E-Sports  Shared club
+eu-133  DBK Esport  Default crest
+eu-134  IDM  Default crest
+eu-135  MME  Default crest
+eu-136  FISK  Shared club
+eu-137  Rhovyx  Default crest
+eu-138  Ham Sandwich  Default crest
+eu-139  Roman Empire Biscuit  Shared club
+eu-140  Team Inertia  Default crest
+eu-141  KDT Corp  Default crest
+eu-142  First Try 67  Shared club
+eu-143  2 PS5´s and 1 Xbox  Default crest
+eu-144  MSUP Academy XXL Black  Shared club
+eu-145  HoloFyrn Esports  Shared club
+eu-146  RHOVYX ELYGIO  Default crest
+eu-147  projeto max  Default crest
+eu-148  Melon river by ivyteal & more  Default crest
+eu-149  Tengen  Shared club
+eu-150  Les 3 Esquinteurs  Default crest
+eu-151  Oi anergoi  Default crest
+eu-152  20yx esport  Default crest
+eu-153  Exode  Shared club
+eu-154  Socio hand Connpaniss  Default crest
+eu-155  Shinobu  Shared club
+eu-156  Chavi & co  Default crest
+eu-157  Night Wolves Vortex  Shared club
+eu-158  psychol enjoyer-1  Default crest
+eu-159  Losh Tresh  Default crest
+eu-160  Dumb, Dumber and Dumbest  Default crest
+eu-161  BED zzz  Shared club
+eu-162  Hamar  Default crest
+eu-163  NFJM  Shared club
+eu-164  DAWN  Shared club
+eu-165  The Burgers.  Default crest
+eu-166  LVW  Shared club
+eu-167  Zenyx  Shared club
+eu-168  KSR  Default crest
+eu-169  Oblivion  Default crest
+eu-170  Malyce  Shared club
+eu-171  Minkz Gaming  Shared club
+eu-172  Dönerhändler  Shared club
+eu-173  Mozart Corp  Default crest
+eu-174  Fennex Esport  Shared club
+eu-175  We don't know  Shared club
+eu-176  AKYBA  Default crest
+eu-177  Team Ruff  Default crest
+eu-178  RedBlood Esport  Default crest
+eu-179  SAAAAAJTOS GOLYOOOOK  Default crest
+eu-180  Mutual custody of Unitz  Shared club
+eu-181  blaze_rl.'s team  Default crest
+eu-182  idk name.  Default crest
+eu-183  ORB Esports  Default crest
+eu-184  SniR Académie  Default crest
+eu-185  The Flying Dutchman  Default crest
+eu-186  ELYSIUM-1  Shared club
+eu-187  Wocket Liege  Default crest
+eu-188  lo siento  Shared club
+eu-189  FAMILLE RECOMPOSÉE  Shared club
+eu-190  Kami-1  Default crest
+eu-191  Backboardbenders  Shared club
+eu-192  AToM KYU  Default crest
+eu-193  Dachdecker  Shared club
+eu-194  Love For That  Shared club
+eu-195  Kuro Neko Esport  Default crest
+eu-196  3DG Academy  Shared club
+eu-197  Binary  Shared club
+eu-198  saturlity2  Default crest
+eu-199  m&m's esport  Default crest
+eu-200  Vezyn  Default crest
+eu-201  super team  Default crest
+eu-202  NightWatch  Shared club
+eu-203  MoonLab Galaxy  Shared club
+eu-204  Les Baraki  Default crest
+eu-205  Gael force  Default crest
+eu-206  VZN  Shared club
+eu-207  Bokadi  Shared club
+eu-208  Satella  Default crest
+eu-209  Badonkadonk  Default crest
+eu-210  Koya Esport  Shared club
+eu-211  LCE Rouge  Shared club
+eu-212  TLL Mechanicals Abuses  Default crest
+eu-213  Booty Bouncers  Default crest
+eu-214  NFD  Default crest
+eu-215  bring back prize money  Default crest
+eu-216  Elerix-Esport  Shared club
+eu-217  joseo2k  Default crest
+eu-218  Billy Bob and jerry  Default crest
+eu-219  UncNation  Default crest
+eu-220  VANTA  Shared club
+eu-221  ZRAALL  Shared club
+eu-222  AFE  Default crest
+eu-223  💅Rocket League Baddies💅  Shared club
+eu-224  Retirement home  Shared club
+eu-225  Spartans  Default crest
+eu-226  XenoCorp 511  Shared club
+eu-227  Vantex eSport  Shared club
+eu-228  2 dropkicks 1 fountain boy  Default crest
+eu-229  Noctiv Lairon  Shared club
+eu-230  Kierrätetyt mielet  Default crest
+eu-231  no u  Default crest
+eu-232  Crow 6  Default crest
+eu-233  EC Alsace  Default crest
+eu-234  Sandwock Gaming  Shared club
+eu-235  Youkoso  Shared club
+eu-236  BOP HOUSE ON TOP  Default crest
+eu-237  Papaoutai  Default crest
+eu-238  OCEAN MEN ESPORTS  Shared club
+eu-239  Hyper Raze  Shared club
+eu-240  Team Mentality  Default crest
+eu-241  Top right (Never back down)  Shared club
+eu-242  dobre chłopaki  Default crest
+eu-243  Friction  Default crest
+eu-244  Le Refuge  Shared club
+eu-245  Tripple T  Default crest
+eu-246  Noir E-Sport  Shared club
+eu-247  Powerpuff girls  Default crest
+eu-248  Tu as tort  Default crest
+eu-249  Azure Dragons  Default crest
+eu-250  TPS Main  Default crest
+eu-251  #needthat  Default crest
+eu-252  Fennec Airlines  Default crest
+eu-253  abdukodir khusanov  Default crest
+eu-254  No money all honey  Default crest
+eu-255  PUH  Shared club
+eu-256  Alvin i wiewiórki  Default crest
+eu-257  Promiscuous Girl's  Shared club
+eu-258  No Clue  Default crest
+eu-259  Team ReVere  Shared club
+eu-260  V1-Esport -2  Default crest
+eu-261  Spanish Boys  Default crest
+eu-262  RLGym  Default crest
+eu-263  La Secte  Default crest
+eu-264  KFC Lovers  Default crest
+eu-265  spacestation GAYming  Default crest
+eu-266  TEAM SOA  Shared club
+eu-267  100 Boost Still Lost  Shared club
+eu-268  Sina  Shared club
+eu-269  Kuro Neko 1K7  Default crest
+eu-270  chill guys-1  Default crest
+eu-271  Starköl mains  Default crest
+eu-272  Radon E-Sports  Default crest
+eu-273  Brick Wallz  Default crest
+eu-274  Azura  Shared club
+eu-275  The fat squad  Default crest
+eu-276  die trying  Shared club
+eu-277  currantes  Shared club
+eu-278  Tipico main  Shared club
+eu-279  ZX9 Katsumaru  Shared club
+eu-280  Team Vision  Shared club
+eu-281  FC Brighton  Shared club
+eu-282  Elisium  Default crest
+eu-283  Team Glowstar  Shared club
+eu-284  i just packed tradable jude bellingham  Shared club
+eu-285  PEC HUMANt  Default crest
+eu-286  eSport Line Horizon  Shared club
+eu-287  eSport Line Erebos  Default crest
+eu-288  goats in boats  Default crest
+eu-289  BNB FC  Shared club
+eu-290  y que fouette  Default crest
+eu-291  DZMafia  Shared club
+eu-292  jamal66156157  Default crest
+eu-293  Kuro Neko  Shared club
+eu-294  SLR Académique  Shared club
+eu-295  Hashtag Fairs  Shared club
+eu-296  Lightning Eleven Esports  Shared club
+eu-297  Mediocre Cheddah  Default crest
+eu-298  Team Flype  Shared club
+eu-299  EXALTIA CORP  Default crest
+eu-300  BEOWULF  Default crest
+eu-301  2 crumpets 1 waffle  Shared club
+eu-302  Pink Fluffy Unicorns  Default crest
+eu-303  OikawaSR4  Shared club
+eu-304  Karmine Dort  Default crest
+eu-305  The Domesday Book  Default crest
+eu-306  3 Moggeteers  Default crest
+eu-307  Nautic A  Default crest
+eu-308  train sim enthusiasts  Default crest
+eu-309  Oryx-1  Default crest
+eu-310  burger buns  Default crest
+eu-311  Tiguidou  Shared club
+eu-312  Atom 5G-A  Shared club
+eu-313  Knapp On Money  Shared club
+eu-314  Nocturne Gale  Shared club
+eu-315  Power Keeper  Default crest
+eu-316  Godalions Traze  Shared club
+eu-317  TRP  Default crest
+eu-318  CCP  Default crest
+eu-319  Vertex  Default crest
+eu-320  Umbrella  Default crest
+eu-321  Team Justice  Shared club
+eu-322  5M Marítimo  Default crest
+eu-323  ZAP ZAP  Default crest
+eu-324  Galactica  Default crest
+eu-325  Gabrielli Martinelli  Default crest
+eu-326  Austrian Force  Default crest
+eu-327  K2  Default crest
+eu-328  Vanguards  Default crest
+eu-329  Binary B  Default crest
+eu-330  Sweild  Shared club
+eu-331  Obesiktas  Shared club
+eu-332  Chi Latte  Shared club
+eu-333  APOKEFALOS B  Default crest
+eu-334  V1Bomen  Default crest
+eu-335  Eclipse VX  Shared club
+eu-336  I'm Steel Standing  Default crest
+eu-337  LCE Blanc  Shared club
+eu-338  TimeToShine | Umbrix  Default crest
+eu-339  LMN Lynqor  Shared club
+eu-340  Brexit, Bikes & Bagpipes  Shared club
+eu-341  I got up out my Birkin  Default crest
+eu-342  speedy rice cookers  Default crest
+eu-343  cosmic esport  Default crest
+eu-344  ELU Esport  Default crest
+eu-345  Nexora  Shared club
+eu-346  Northampton Kinetix  Shared club
+eu-347  1FA eSports  Default crest
+eu-348  FAMtastik  Default crest
+eu-349  FC Hors Jeu  Default crest
+eu-350  Zx9 Bubble  Shared club
+eu-351  EYS Esports  Shared club
+eu-352  OUTLAW  Default crest
+eu-353  Aerial Taker  Default crest
+eu-354  No Boost No Brain  Default crest
+eu-355  No Limit 999  Shared club
+eu-356  Ministarstvo vanjskih poslova  Shared club
+eu-357  Mushroom Esports  Shared club
+eu-358  Zgegos Prime  Default crest
+eu-359  valkor ragnakor  Default crest
+eu-360  Zbub  Default crest
+eu-361  Free sigeon  Default crest
+eu-362  Baldys a nerd  Default crest
+eu-363  Foward  Shared club
+eu-364  Doordashers  Default crest
+eu-365  Vexium Esport  Shared club
+eu-366  winuh  Default crest
+eu-367  Scuti  Shared club
+eu-368  Crimson Bloom  Shared club
+eu-369  V1  Shared club
+eu-370  Atletico de la Barra del Bar  Default crest
+eu-371  BREXIT MEANS BREXIT  Shared club
+eu-372  Skôll  Shared club
+eu-373  The Avengers  Shared club
+eu-374  Rhovyx Apex  Default crest
+eu-375  Vantyx Esport  Shared club
+eu-376  CrazeGaming  Default crest
+eu-377  Vengeance Experts  Shared club
+eu-378  Croustille corp  Default crest
+eu-379  Exaltia Vega  Shared club
+eu-380  ADAM SQUARED  Shared club
+eu-381  Gitanos primes fc  Default crest
+eu-382  GentleBoys  Default crest
+eu-383  Sky Académique  Shared club
+eu-384  Yo les bg j'espère que c'était Notix埉 Ciao !!!!  Shared club
+eu-385  Manginho  Shared club
+eu-386  Kovarg  Shared club
+eu-387  Team NeGan  Default crest
+eu-388  Zoldyck esport  Shared club
+eu-389  Valkor Académie  Default crest
+eu-390  Moonlab Crescent  Default crest
+eu-391  FJV  Shared club
+eu-392  No Fake Only Miss  Shared club
+eu-393  Västerås Esports  Shared club
+eu-394  Triple Ronzi  Shared club
+eu-395  UNIcos  Shared club
+eu-396  Biomix's kittens  Default crest
+eu-397  Zenyx eSports  Shared club
+eu-398  Zx9  Shared club
+eu-399  UnculturedPoultry  Default crest
+eu-400  Els Torracollons  Default crest
+eu-401  Néit Esports  Shared club
+eu-402  NOVACAIN  Default crest
+eu-403  Woletin  Default crest
+eu-404  Esport prout  Default crest
+eu-405  9f1  Shared club
+eu-406  IP Esport  Shared club
+eu-407  Lallarna  Default crest
+eu-408  Japko Esport  Shared club
+eu-409  les troubadours  Shared club
+eu-410  trent/uon  Default crest
+eu-411  DSQ Academy  Shared club
+eu-412  zero boost and a dream  Default crest
+eu-413  Electium eS  Shared club
+eu-414  Jova Esp.  Default crest
+eu-415  Angelic  Default crest
+eu-416  League Of Potatoes  Default crest
+eu-417  Mushu’s Unpaid Interns  Shared club
+eu-418  All Hate'M  Shared club
+eu-419  ORIGINS ECLIPSE  Default crest
+eu-420  Mirage  Shared club
+eu-421  What Would Jesus Do? Esport  Default crest
+eu-422  Predicators  Default crest
+eu-423  Los Canariones eSports  Shared club
+eu-424  NDC  Default crest
+eu-425  Thefastroute.  Shared club
+eu-426  TBD Under Review  Default crest
+eu-427  Aran zenitsu  Default crest
+eu-428  Gracz Spocuch  Shared club
+eu-429  london's saviours  Default crest
+eu-430  Edam in Brazil  Shared club
+eu-431  Les Exilés  Default crest
+eu-432  DM Harpie  Shared club
+eu-433  idk bro  Shared club
+eu-434  Wallix E-sport  Shared club
+eu-435  MERICLESS GAMING  Shared club
+eu-436  Delta Garuda  Default crest
+eu-437  SBR Esports  Default crest
+eu-438  rosko mafia  Shared club
+eu-439  Hamaqua  Shared club
+eu-440  PKU eSports e.V.  Default crest
+eu-441  PSP MOON  Default crest
+eu-442  Shadow Esport  Default crest
+eu-443  TRIPLE F  Default crest
+eu-444  ATOM IDC  Default crest
+eu-445  #wifedat  Shared club
+eu-446  Les ténèbres  Default crest
+eu-447  Team Complex  Shared club
+eu-448  Three Hungry Hogs  Default crest
+eu-449  LOFI Esports  Shared club
+eu-450  ROC eSports  Default crest
+eu-451  Rocket Losers  Shared club
+eu-452  Team Urgent  Default crest
+eu-453  MDU  Default crest
+eu-454  Lechia Gdańsk  Shared club
+eu-455  La Team du Peuple  Default crest
+eu-456  idk  Default crest
+eu-457  SCB Reign  Default crest
+eu-458  Vantyx 1  Default crest
+eu-459  fury corp  Default crest
+eu-460  Team HZ  Shared club
+eu-461  NCKS  Shared club
+eu-462  Whiff Khalifa  Shared club
+eu-463  Team Vapitra  Shared club
+eu-464  Team TXR  Shared club
+eu-465  PapisSinPijama eSports  Shared club
+eu-466  zhma on scrim  Default crest
+eu-467  oreilly's pawns  Default crest
+eu-468  No Luck Just Clutch  Default crest
+eu-469  just spain  Default crest
+eu-470  Sharkz  Shared club
+eu-471  NFA  Default crest
+eu-472  NWUN  Shared club
+eu-473  Vernon gang  Default crest
+eu-474  Uncs of Norway  Shared club
+eu-475  Valoria Esport  Default crest
+eu-476  NOVA Eclipse  Shared club
+eu-477  FAN  Default crest
+eu-478  Kortlings goodboys  Default crest
+eu-479  Jörmungand  Default crest
+eu-480  ICE_ESPORTS  Default crest
+eu-481  HSP eSports  Default crest
+eu-482  OL Ignition Dynasty A  Shared club
+eu-483  ULL FOR THE WIN  Default crest
+eu-484  Ruthless  Default crest
+eu-485  No Fake Just Miss-2  Default crest
+eu-486  Chronix  Default crest
+eu-487  Las Caritas  Default crest
+eu-488  Exe Dynasty  Shared club
+eu-489  Lionera Persica  Default crest
+eu-490  Lumina !  Default crest
+eu-491  podyaK Corp  Default crest
+eu-492  legends  Default crest
+eu-493  DeadRiZe X Team  Shared club
+eu-494  LKS  Default crest
+eu-495  ♠ On est la l'équipe ♠  Default crest
+eu-496  Leader Drive  Shared club
+eu-497  Faqzy Esports | Fryqxest  Shared club
+eu-498  Dies Das Ananas  Shared club
+eu-499  ww team  Default crest
+eu-500  SWL Legacy  Shared club
+eu-501  Team Vz  Default crest
+eu-502  Et Boom Boom Boom!!  Default crest
+eu-503  Elysium  Shared club
+eu-504  Brilliant Esport  Default crest
+eu-505  FCL écureuil  Shared club
+eu-506  FC Counia Mawmaw  Default crest
+eu-507  Team HB  Default crest
+eu-508  Electium eS B  Shared club
+eu-509  Reverb's team  Default crest
+eu-510  OH GANG  Default crest
+eu-511  Rocket Dojo  Default crest
+eu-512  Electium eS G  Shared club
+eu-513  les fruits  Default crest
+eu-514  PaNier Delice  Shared club
+eu-515  Become Legends  Shared club
+eu-516  regnum4games Elite  Shared club
+eu-517  Al barkah  Default crest
+eu-518  Baguette Dragon  Default crest
+eu-519  Antonio Recio  Default crest
+eu-520  KEP KREW  Default crest
+eu-521  Roman bananas  Default crest
+eu-522  good question homie  Default crest
+eu-523  Asnero eSports II  Shared club
+eu-524  Synergy Esport  Default crest
+eu-525  Team Desire  Shared club
+eu-526  On est là ça suffit  Default crest
+eu-527  Ghent  Default crest
+eu-528  whatever  Default crest
+eu-529  Oryx  Default crest
+eu-530  Cierzo Academy  Shared club
+eu-531  We Overslept  Shared club
+eu-532  Karhujen kopla  Shared club
+eu-533  Iberos  Default crest
+eu-534  ISR  Default crest
+eu-535  Nautic B  Default crest
+eu-536  Throat Goats  Default crest
+eu-537  The Big Three.  Default crest
+eu-538  3DG NoBoostSlowi  Shared club
+eu-539  La Guilde  Default crest
+eu-540  Nopepperoid  Default crest
+eu-541  AAM Esports  Default crest
+eu-542  Rhovyx Error  Shared club
+eu-543  Boulickers  Shared club
+eu-544  PxR Sith  Default crest
+eu-545  Triple Trouble  Default crest
+eu-546  R.I.M  Default crest
+eu-547  HSP ACADEMY B  Default crest
+eu-548  Lightning E-sport  Default crest
+eu-549  Curveball Cartel  Shared club
+eu-550  Shadow force  Default crest
+eu-551  UL  Default crest
+eu-552  TITAN TEAM  Default crest
+eu-553  Artificial Team  Shared club
+eu-554  Tom Pearls  Default crest
+eu-555  Greecy Flavourless Baguetti  Shared club
+eu-556  Taco Rebellion  Default crest
+eu-557  THEskittles  Default crest
+eu-558  NO FAKE JUST MISS-2  Default crest
+eu-559  NISH COUZ TEAM  Default crest
+eu-560  Ctrl Alt Défaite  Default crest
+eu-561  Final Form (FFM)  Shared club
+eu-562  Lock In Tm8  Default crest
+eu-563  The Arthystical Black Sheep  Default crest
+eu-564  Akuku  Default crest
+eu-565  Lightning Light Esports  Shared club
+eu-566  Gardeners  Shared club
+eu-567  austrian force academy  Default crest
+eu-568  Team Gremory  Default crest
+eu-569  moskoog  Default crest
+eu-570  NameLess E-Sports  Default crest
+eu-571  SP Satyr  Shared club
+eu-572  Apex Genesis Exotics  Shared club
+eu-573  Shabab Rocket  Default crest
+eu-574  KESITOX  Shared club
+eu-575  Atlantic RL  Default crest
+eu-576  ASTRA  Default crest
+eu-577  The 6m Deniers  Shared club
+eu-578  The Last Night  Default crest
+eu-579  Luftverkehrskontrolle  Default crest
+eu-580  Lumina esport (Astra)  Shared club
+eu-581  Raddia Dictator  Shared club
+eu-582  AERYX  Default crest
+eu-583  Sunrise  Shared club
+eu-584  CTT  Default crest
+eu-585  Blindspot  Default crest
+eu-586  OVGU REAPERS  Shared club
+eu-587  Los Chicos  Default crest
+eu-588  Los Multiculturales  Shared club
+eu-589  Kassadinha2's team  Default crest
+eu-590  TMate  Shared club
+eu-591  Raze Esport  Default crest
+eu-592  NoBak  Shared club
+eu-593  3DG Seahwaks  Shared club
+eu-594  ODL Esports  Default crest
+eu-595  GIOGGIO AMMANI ESPORTS  Default crest
+eu-596  No Fake Just Miss  Default crest
+eu-597  SJK  Default crest
+eu-598  Nafe  Shared club
+eu-599  SBF  Default crest
+eu-600  tiktokerki  Default crest
+eu-601  HSP Academy A-1  Default crest
+eu-602  DOMUS Astra  Shared club
+eu-603  Cordon Bleu Penders  Default crest
+eu-604  Bracelet électronique  Default crest
+eu-605  Golden Snitch  Shared club
+eu-606  London Legion  Default crest
+eu-607  Pulpe Clan  Default crest
+eu-608  Team UKI  Shared club
+eu-609  Chill Guys-1  Default crest
+eu-610  Sklejka  Shared club
+eu-611  Canarios  Default crest
+eu-612  AEROWISP ESPORTS  Default crest
+eu-613  VANTAGE  Shared club
+eu-614  RLS  Default crest
+eu-615  HATED  Shared club
+eu-616  Zok corp  Default crest
+eu-617  DOSE  Shared club
+eu-618  One Piece  Shared club
+eu-619  Apex Genesis Vanguard  Default crest
+eu-620  2goats1joe-1  Default crest
+eu-621  Trinity  Shared club
+eu-622  ZeroX  Shared club
+eu-623  LD Legacy  Shared club
+eu-624  MFR  Shared club
+eu-625  Garu karosszéria  Default crest
+eu-626  SBQ  Default crest
+eu-627  Gorpus  Default crest
+eu-628  7&7 Frost  Shared club
+eu-629  les mécréants  Default crest
+eu-630  ATOM VDC  Default crest
+eu-631  TAP sports  Default crest
+eu-632  Team W1n  Shared club
+eu-633  PxR Heisenberg  Default crest
+eu-634  Novaris Esports  Shared club
+eu-635  Los Picha  Default crest
+eu-636  Wiertarka spalinowa  Default crest
+eu-637  MKD  Default crest
+eu-638  GKG  Default crest
+eu-639  The Unemployed  Default crest
+eu-640  Wwarden  Default crest
+eu-641  Golditos  Shared club
+eu-642  last min  Shared club
+eu-643  apex genesis  Default crest
+eu-644  Blackfennec Glazing  Shared club
+eu-645  whiff merchants  Default crest
+eu-646  HandicapRL  Default crest
+eu-647  Tuga Esports  Shared club
+eu-648  cl4sh on top  Default crest
+eu-649  RECKON  Default crest
+eu-650  CKF  Shared club
+eu-651  HORYA  Default crest
+eu-652  Keilat  Default crest
+eu-653  Void clan  Shared club
+eu-654  Palomeros  Default crest
+eu-655  LAS TEAM  Default crest
+eu-656  Burger Burger Big Mac  Default crest
+eu-657  No Fake Just Miss-1  Default crest
+eu-658  Passenger Princess’s  Default crest
+eu-659  PsychoTacosAddict  Shared club
+eu-660  ARDOR CREW  Shared club
+eu-661  SKS  Shared club
+eu-662  Drakvenesports  Shared club
+eu-663  NPO RL  Shared club
+eu-664  xs family  Default crest
+eu-665  supersonic shadows  Shared club
+eu-666  Weird Car Guys  Default crest
+eu-667  squrcz  Default crest
+eu-668  Team Rosè  Shared club
+eu-669  Trabalhadores da obra  Default crest
+eu-670  Neuille Corp  Default crest
+eu-671  Elora  Shared club
+eu-672  No Licensed Drivers  Default crest
+eu-673  mal dies mal das  Default crest
+eu-674  Team Phase  Default crest
+eu-675  Space Corp  Shared club
+eu-676  Exerticus  Shared club
+eu-677  SP F.Blitz  Shared club
+eu-678  Boost Before Ball  Default crest
+eu-679  Emperior eSports  Default crest
+eu-680  ReplayLabs  Shared club
+eu-681  CNS  Default crest
+eu-682  WhiteDragon  Default crest
+eu-683  Revault Esports  Default crest
+eu-684  NovaCore  Shared club
+eu-685  Shadow Unite  Shared club
+eu-686  Honored  Default crest
+eu-687  Team Baller  Default crest
+eu-688  Altarion Esports (eclipse)  Shared club
+eu-689  Noxera eSport  Default crest
+eu-690  Good Game  Default crest
+eu-691  Bonzai  Shared club
+eu-692  Evil Mates  Default crest
+eu-693  paleta  Default crest
+eu-694  K-Team  Default crest
+eu-695  La Meute RC  Shared club
+eu-696  JOVA Clarity Esport  Default crest
+eu-697  Limitless Esports  Shared club
+eu-698  YCK  Default crest
+eu-699  big mac enjoyers  Default crest
+eu-700  APFSDS  Default crest
+eu-701  Vision  Default crest
+eu-702  Vorpal Esport  Default crest
+eu-703  101%  Default crest
+eu-704  Ionik V  Default crest
+eu-705  Polaris Gaming  Default crest
+eu-706  ZyberCorp Esports  Shared club
+eu-707  Trap Boys  Default crest
+eu-708  Leganés RL  Shared club
+eu-709  White Star line  Shared club
+eu-710  team CYBER  Default crest
+eu-711  WBC  Default crest
+eu-712  GC MENTAL  Shared club
+eu-713  Pitogyro  Default crest
+eu-714  AOL  Default crest
+eu-715  BRUH  Default crest
+eu-716  RHY CHAOS  Default crest
+eu-717  Genesis 1x  Shared club
+eu-718  MRV  Default crest
+eu-719  Casually Better  Shared club
+eu-720  Peanut Butter Jelly Time  Shared club
+eu-721  Big Woo  Shared club
+eu-722  The Mediatok Alliance  Shared club
+eu-723  pasta al ragu  Default crest
+eu-724  Fear our Pops  Shared club
+eu-725  CRUSTACIO CRUJIENTE  Default crest
+eu-726  BPS  Default crest
+eu-727  LKR  Default crest
+eu-728  Nova esport  Shared club
+eu-729  Lunaria Esport  Shared club
+eu-730  4Fun  Default crest
+eu-731  Newcomers  Default crest
+eu-732  Obesiktas B  Shared club
+eu-733  Stół z Powyłamywanymi Nogami  Default crest
+eu-734  Team MT  Default crest
+eu-735  Claire de Lune  Shared club
+eu-736  Free Title  Default crest
+eu-737  Nie Pojem  Default crest
+eu-738  Octane Fuel Gaming  Shared club
+eu-739  Arqon  Shared club
+eu-740  Bums  Default crest
+eu-741  NBR  Default crest
+eu-742  Team Vortex  Default crest
+eu-743  On the top  Default crest
+eu-744  Low Cortisol Bellakos  Shared club
+eu-745  Academy Show Esport  Shared club
+eu-746  No Fake Just Miss-2  Shared club
+eu-747  N4tty Esports  Shared club
+eu-748  Noxious  Shared club
+eu-749  Triple amenaza  Shared club
+eu-750  KSB  Default crest
+eu-751  Fenrir  Default crest
+eu-752  sons of stick  Shared club
+eu-753  Shawerma  Default crest
+eu-754  The Killierz  Default crest
+eu-755  Geordie Giants  Default crest
+eu-756  e7d  Default crest
+eu-757  Panique au Plafond  Default crest
+eu-758  M7byn 67  Default crest
+eu-759  Nova Esports  Default crest
+eu-760  Wooden Spoon Limited  Default crest
+eu-761  Team Kairos  Default crest
+eu-762  Team Nexus  Shared club
+eu-763  Blocus Modbus  Shared club
+eu-764  Team Nitroze  Shared club
+eu-765  Saluuuut  Default crest
+eu-766  KRYSA ESPORTS  Default crest
+eu-767  Paskosen kipinä esport  Default crest
+eu-768  Tini Ninja Rats  Shared club
+eu-769  GET UALED  Default crest
+eu-770  Eclipse  Shared club
+eu-771  OskiRL  Default crest
+eu-772  7LTITA team  Default crest
+eu-773  Maghreb esports  Default crest
+eu-774  ESPORT LEMELE  Shared club
+eu-775  Atropelleiros  Default crest
+eu-776  Nexus  Shared club
+eu-777  WWW  Default crest
+eu-778  RG Twilight  Default crest
+eu-779  yes i miss no fake  Default crest
+eu-780  G2 x C&K  Default crest
+eu-781  jajeczka fc  Default crest
+eu-782  MTBT  Default crest
+eu-783  Moon Walkers  Shared club
+eu-784  Fluorite Esports  Default crest
+eu-785  Caked up Caveliers  Default crest
+eu-786  Errand Boys  Default crest
+eu-787  Anchoa eSports  Shared club
+eu-788  PxR Venom  Shared club
+eu-789  Buxton defenders  Default crest
+eu-790  Road to Title  Shared club
+eu-791  Lostres12345  Default crest
+eu-792  iNeRT  Shared club
+eu-793  MR8  Default crest
+eu-794  Touché Noir  Shared club
+eu-795  Team Mind Second main  Shared club
+eu-796  Kamikaze  Shared club
+eu-797  Kors R Esport  Shared club
+eu-798  Covadongä  Default crest
+eu-799  Bmw  Default crest
+eu-800  Duxx RL  Shared club
+eu-801  Kovalt Rocket Core (KRC)  Shared club
+eu-802  The ragebaiters  Default crest
+eu-803  Psy od Renty  Shared club
+eu-804  La Subsistance  Shared club
+eu-805  MHRL  Default crest
+eu-806  Pinguteam  Default crest
+eu-807  Potato E-Sports  Default crest
+eu-808  NG Ascenders  Default crest
+eu-809  Breizh Legacy  Default crest
+eu-810  ATM  Default crest
+eu-811  QWQ  Default crest
+eu-812  HSP Academy A  Default crest
+eu-813  NavySeals  Default crest
+eu-814  MILK HUNTERS 420  Shared club
+eu-815  Minavo de kiev  Shared club
+eu-816  Sosig Roll FC  Default crest
+eu-817  Extra Gaming  Default crest
+eu-818  Yuta e-sport  Shared club
+eu-819  Voidline  Default crest
+eu-820  FC WE TRIED  Shared club
+eu-821  GOAT ESPORT  Default crest
+eu-822  SP Phantom  Default crest
+eu-823  table salt  Shared club
+eu-824  Paletones  Shared club
+eu-825  Karmine Porc  Default crest
+eu-826  MALAGUISTASFC  Default crest
+eu-827  Frotti Frottas  Shared club
+eu-828  SSC Napoli  Default crest
+eu-829  The Kwigglers  Shared club
+eu-830  Cromosomicals  Shared club
+eu-831  MONOS PERJUDICADOS  Default crest
+eu-832  f band + i band  Shared club
+eu-833  Team jade  Shared club
+eu-834  Austrian Force Ersatzbank  Shared club
+eu-835  ComebCk  Default crest
+eu-836  MMZ  Default crest
+eu-837  nebulx e-sports  Default crest
+eu-838  BBV  Default crest
+eu-839  OHKO  Default crest
+eu-840  Team BR  Default crest
+eu-841  MVP  Default crest
+eu-842  Ana meeyt  Default crest
+eu-843  Team FlyHigh  Shared club
+eu-844  BravoSix eSports  Shared club
+eu-845  Ninis 0 job  Shared club
+eu-846  E'2Ms  Shared club
+eu-847  4letters  Shared club
+eu-848  Gadir Esports  Shared club
+eu-849  Les Trois Poteaux  Shared club
+eu-850  Cierzo Esports  Shared club
+eu-851  Ophion E-sports  Default crest
+eu-852  TFC  Default crest
+eu-853  Cornish Catboys  Default crest
+eu-854  Munkanélküliek eSport Team  Shared club
+eu-855  ZRA Magnifique  Shared club
+eu-856  EUSBTJ  Default crest
+eu-857  Team Titan  Shared club
+eu-858  Ceuta Defenders  Default crest
+eu-859  Ctrl Alt Defeat  Default crest
+eu-860  RADNICKI KG ESPORTS  Shared club
+eu-861  UAB Esports  Default crest
+eu-862  NOXIAN ESPORT  Default crest
+eu-863  Cortiños  Default crest
+eu-864  ORX  Default crest
+eu-865  Red RUBY  Shared club
+eu-866  MJC  Shared club
+eu-867  Oblivion Esports  Shared club
+eu-868  worldss  Default crest
+eu-869  Simply Relentless  Default crest
+eu-870  NGCP TEAM  Default crest
+eu-871  SR ESPOIR  Default crest
+eu-872  3DG Desire  Shared club
+eu-873  Team Mentality  Default crest
+eu-874  poczekaj  Default crest
+eu-875  KoulaCorp  Shared club
+eu-876  The Republic Of The Four Chairs  Shared club
+eu-877  HeX9 Team  Shared club
+eu-878  Black Pill  Shared club
+eu-879  TIRA Y REZA  Default crest
+eu-880  Lardon fc  Shared club
+eu-881  Vortex  Default crest
+eu-882  Eskleboss  Default crest
+eu-883  Nova Apex  Shared club
+eu-884  nan bread  Shared club
+eu-885  Strasbourg RL Club  Shared club
+eu-886  PHANTOM  Default crest
+eu-887  FDL  Default crest
+eu-888  Mango Bangos FC  Shared club
+eu-889  Quantum-1  Default crest
+eu-890  JNR  Default crest
+eu-891  Team Phantoms  Default crest
+eu-892  Washed Stars  Default crest
+eu-893  Vectro AMS  Default crest
+eu-894  Howls Esports  Default crest
+eu-895  La Plateforme  Default crest
+eu-896  Electium eS  Shared club
+eu-897  Bitchless FC  Default crest
+eu-898  Nexora-1  Default crest
+eu-899  PapisSinPijama B  Default crest
+eu-900  GiveWinPlease  Default crest
+eu-901  Axumites  Default crest
+eu-902  RSC Cuhh  Default crest
+eu-903  Masters Salchichon  Default crest
+eu-904  EX Team  Shared club
+eu-905  FreeCompresas (1,96 m)  Shared club
+eu-906  NOVA  Shared club
+eu-907  Roentgen Rollers  Default crest
+eu-908  Wataha  Shared club
+eu-909  VEYN esport  Shared club
+eu-910  LarpLarpLarp  Default crest
+eu-911  Ascend  Shared club
+eu-912  La Dinastia  Default crest
+eu-913  Rl for Life  Default crest
+eu-914  Emotionally Instable  Default crest
+eu-915  Ullerne  Default crest
+eu-916  Cotton Peekers  Shared club
+eu-917  Amongoose esports  Default crest
+eu-918  Team Infinity  Shared club
+eu-919  2008 problem  Default crest
+eu-920  No Fake Just Miss  Default crest
+eu-921  V7 esport  Default crest
+eu-922  N1 Acid  Default crest
+sam-01  PCS Stride  Shared club
+sam-02  True Neutral  Shared club
+sam-03  T18 Esports  Shared club
+sam-04  MIBR  Shared club
+sam-05  BS+COMPETITION  Shared club
+sam-06  Arrogantchi  Default crest
+sam-07  Dynasty  Default crest
+sam-08  parmiticos  Default crest
+sam-09  ExOdreams  Shared club
+sam-10  Finishers Esports  Shared club
+sam-11  No need memory  Default crest
+sam-12  Atypical  Shared club
+sam-13  pobres team  Default crest
+sam-14  Totem  Default crest
+sam-15  BoDySplash  Default crest
+sam-16  Dreamstation  Shared club
+sam-17  VORTEX  Default crest
+sam-18  AVID Esports  Shared club
+sam-19  teletubies  Default crest
+sam-20  timezin  Default crest
+sam-21  Eighty6 Esports  Shared club
+sam-22  Moonastery E-Sports  Default crest
+sam-23  JOYA'S  Shared club
+sam-24  Losh Tresh  Default crest
+sam-25  Anashe  Default crest
+sam-26  Go to 2027  Default crest
+sam-27  Corta Pa  Default crest
+sam-28  farofeiros  Default crest
+sam-29  bizaaarru RL  Default crest
+sam-30  Triozin  Default crest
+sam-31  cansacofc67  Default crest
+sam-32  pluh  Default crest
+sam-33  UNLOVED E-SPORTS  Default crest
+sam-34  Bafacho Team  Default crest
+sam-35  8KS  Default crest
+sam-36  os sem earnings  Default crest
+sam-37  The Boys  Default crest
+sam-38  Bad Way  Shared club
+sam-39  Sulistas  Default crest
+sam-40  Last Hope slk  Default crest
+sam-41  Redragon  Default crest
+sam-42  jogadores de jogos  Default crest
+sam-43  so caqui grandao  Default crest
+sam-44  Allmyfellas  Default crest
+sam-45  abacate  Default crest
+sam-46  Baity challenge  Default crest
+sam-47  jhon e 2 randoms  Default crest
+sam-48  Skull Cracker  Shared club
+sam-49  seloko  Default crest
+sam-50  Black Boost  Shared club
+sam-51  Corta Pa  Default crest
+sam-52  7T  Default crest
+sam-53  Brassilentinos  Default crest
+sam-54  Ademar Motta  Default crest
+sam-55  Space 3  Default crest
+sam-56  tsubasa e-sports  Default crest
+sam-57  Four GC Group...  Default crest
+sam-58  !!!  Default crest
+sam-59  Familia Pani  Default crest
+sam-60  nao tem doll  Default crest
+sam-61  AQD  Default crest
+sam-62  Skillz Team  Default crest
+na-01  M80gg  Shared club
+na-02  lsf  Shared club
+na-03  WASSUP  Shared club
+na-04  Tubby Troubles  Default crest
+na-05  arancini  Default crest
+na-06  Next2Nu Esports  Logos
+na-07  Passion FC  Default crest
+na-08  LOB  Default crest
+na-12  1  Shared club
+na-11  Team Silenced  Shared club
+na-09  gulp  Default crest
+na-10  PLAYHOUSE  Default crest
+na-16  melekiyms burgers  Shared club
+na-14  LSR  Default crest
+na-15  NorthStar  Shared club
+na-13  Blackout  Shared club
+na-17  Polars Redemption  Default crest
+na-20  chiwiwis  Shared club
+na-18  Space Bound Cowboys  Shared club
+na-21  Cumberland-Parker tech  Default crest
+na-19  ET  Shared club
+na-22  Lil Step Bros  Shared club
+na-23  krusty krab pziza  Default crest
+na-26  Paw Patrollers  Default crest
+na-27  goblinz  Default crest
+na-24  Zero2One  Shared club
+na-28  Dead End  Default crest
+na-25  Inner Sircle  Shared club
+na-29  Dimelo  Default crest
+na-31  alr bro wtv  Default crest
+na-32  Fromage SkouikSkouik  Default crest
+na-30  AVID Esports Academy  Shared club
+na-34  Dignitas Academy  Default crest
+na-35  DRAYMOND DOWN THE LANEEEEEEEE!!!!!!!!  Default crest
+na-38  smack salad  Default crest
+na-40  CLRTY Esports  Shared club
+na-39  DNZ  Default crest
+na-42  NTX Esports  Shared club
+na-44  Top Chedda  Default crest
+na-48  KYE  Default crest
+na-47  LENocity  Default crest
+na-45  pink  Shared club
+na-46  for the vibes  Default crest
+na-43  Cold  Default crest
+na-41  Queso and Crackers  Default crest
+na-37  synesthesia!  Default crest
+na-36  Gentlemen  Shared club
+na-33  BOOQ BOOQ BOOQ SAHUR  Default crest
+na-49  Night Night  Default crest
+na-51  Norms University  Default crest
+na-54  Chewy  Default crest
+na-55  MIGHT cause fear.  Default crest
+na-57  Darkside  Shared club
+na-59  Famous  Default crest
+na-61  2 Vols, 1 C  Default crest
+na-63  Pickup Squad  Default crest
+na-64  RAHHHH  Default crest
+na-62  Harlequincymarket  Default crest
+na-60  Arepas  Default crest
+na-58  Bred  Default crest
+na-56  closed captions  Default crest
+na-53  Local Geniuses  Default crest
+na-52  Wii Tennis Pros  Default crest
+na-50  Keiser University  Shared club
+na-065  Unyielding  Default crest
+na-066  vapers  Default crest
+na-067  mosaic  Shared club
+na-068  Snoaf's Minions  Default crest
+na-069  yeaaa meve  Default crest
+na-070  Wolfpack  Default crest
+na-071  John, Dequavious, and Tung Tung  Default crest
+na-072  poured a four of quagen  Default crest
+na-073  SLO Fast  Default crest
+na-074  Alvin and the Chipmunks  Default crest
+na-075  burger king foot lettuce  Default crest
+na-076  I like Turtles  Default crest
+na-077  G11 Gaming  Shared club
+na-078  sup  Default crest
+na-079  Generational Stress  Default crest
+na-080  Peanut Butter Oreo  Default crest
+na-081  navacaine  Default crest
+na-082  La Masia  Default crest
+na-083  The Jonkler's Minions  Shared club
+na-084  G11  Default crest
+na-085  youngins  Default crest
+na-086  Maow ₍^. .^₎⟆  Shared club
+na-087  Coupons  Default crest
+na-088  Tarnished  Shared club
+na-089  Team .EXE  Default crest
+na-090  LTK  Default crest
+na-091  KCB  Default crest
+na-092  Rascal Does Not Dream Of Top 32  Default crest
+na-093  Solace Current  Default crest
+na-094  7  Default crest
+na-095  Andrew Sammich  Shared club
+na-096  silent  Default crest
+na-097  syracuse?  Default crest
+na-098  lane splittin  Default crest
+na-099  Imperium Umbrae  Default crest
+na-100  we dont bump  Default crest
+na-101  Ping pong  Shared club
+na-102  Ignis Imperium  Default crest
+na-103  Team Select  Shared club
+na-104  Unc FC  Shared club
+na-105  Dart  Default crest
+na-106  Overlooked  Shared club
+na-107  Technique  Default crest
+na-108  UNCStation Gaming  Default crest
+na-109  Luvrs  Default crest
+na-110  team minorities  Default crest
+na-111  Monkey Bars  Default crest
+na-112  Team Iris  Default crest
+na-113  Fall Guy Pros  Default crest
+na-114  friendly fish  Default crest
+na-115  .  Shared club
+na-116  Anti Peakers v2  Default crest
+na-117  Humber Polytechnic  Default crest
+na-118  Royal Ascent  Default crest
+na-119  The Naysayers  Default crest
+na-120  Chrome  Default crest
+na-121  Randoms  Default crest
+na-122  why bebe  Shared club
+na-123  Zafiro Esports  Shared club
+na-124  SNS  Default crest
+na-125  Bomboclatt  Default crest
+na-126  Torrent Corp  Default crest
+na-127  Give Me The Rock  Default crest
+na-128  Fallen Angels  Shared club
+na-129  Silent Aura  Default crest
+na-130  The Unction  Default crest
+na-131  Hurricains  Shared club
+na-132  Lacabrachoycl-diegonsiojejecreativegk1994superespinozaterekapacobitz  Shared club
+na-133  Brewton Parker  Default crest
+na-134  Master Ready  Default crest
+na-135  Salt's Minions  Default crest
+na-136  Timeless  Default crest
+na-137  Piggy Bois  Default crest
+na-138  Double Ope7  Default crest
+na-139  Exiled  Default crest
+na-140  Gimme the Gush  Shared club
+na-141  Rocket Bunnies  Shared club
+na-142  Verocious ants  Default crest
+na-143  Clan Housen  Default crest
+na-144  Infinity  Default crest
+na-145  Team VMA  Default crest
+na-146  RAST WHJ  Shared club
+na-147  G11 eSports  Shared club
+na-148  Syx's team  Default crest
+na-149  Retirement Home  Default crest
+na-150  Ascend  Shared club
+na-151  Zoinks  Default crest
+na-152  Haramball enthusiasts  Shared club
+na-153  Pearl River Community College  Shared club
+na-154  Ukiyo  Default crest
+na-155  The Chuds  Default crest
+na-156  Team Not Found  Default crest
+na-157  NA's Last Hope  Default crest
+na-158  4Kings  Shared club
+na-159  Greg  Default crest
+na-160  Barnacle Bandits  Shared club
+na-161  White  Default crest
+na-162  We Miss Opens  Default crest
+na-163  Bomb Squad  Default crest
+na-164  DIN AND SLYS BIGGEST NIGHTMARE  Default crest
+na-165  The o  Default crest
+na-166  Grey  Shared club
+na-167  LYK  Default crest
+na-168  Team WSK  Default crest
+na-169  Dark Matter Esports  Default crest
+na-170  bmaster d  Default crest
+na-171  6-Speed  Shared club
+na-172  Blazers  Shared club
+na-173  Void Esports  Shared club
+na-174  RJM  Default crest
+na-175  corndog cat reborn  Default crest
+na-176  Aqua  Shared club
+na-177  Activity Maxxers  Default crest
+na-178  SP Sins  Shared club
+na-179  buns.  Default crest
+na-180  American Lightning  Shared club
+na-181  Virtus.Bro  Shared club
+na-182  NachoAsian Fan Club  Default crest
+na-183  Typical Party Guys  Default crest
+na-184  Sunny Days  Shared club
+na-185  DYA  Default crest
+na-186  AJU  Default crest
+na-187  Chud Fc  Default crest
+na-188  Big Man Ball Game  Default crest
+na-189  MESSIDENER  Shared club
+na-190  Ascend  Shared club
+na-191  Two and A Half Twinks  Default crest
+na-192  Dainbramage's team  Default crest
+na-193  CJR  Default crest
+na-194  The Monster, The Bread, The Burger  Shared club
+na-195  Seafood  Default crest
+na-196  HTM  Default crest
+na-197  Tuff Mods Plus One  Default crest
+na-198  Team nfs  Shared club
+na-199  Own Goal FC  Default crest
+na-200  Yi Eleven Dark  Default crest
+na-201  JBL  Default crest
+na-202  SKV  Default crest
+na-203  Tza  Default crest
+na-204  Saturday Larpers  Default crest
+na-205  Fruity Baskets  Default crest
+na-206  TNL  Shared club
+na-207  fieles 11  Default crest
+na-208  perro diegogo  Shared club
+na-209  Ludicrous Speed  Default crest
+na-210  A+  Shared club
+na-211  GUACK GUACK FREDDY FAZBEAR HAR HAR HAR HAR  Shared club
+na-212  oz and his sidekicks  Default crest
+na-213  Team Collateral  Shared club
+na-214  GSR  Default crest
+na-215  SPK  Default crest
+na-216  m7 gamers  Default crest
+na-217  12 Squad  Default crest
+na-218  RLTN's  Default crest
+na-219  Simplify Esports  Default crest
+na-220  Gran Colombia  Shared club
+na-221  iRatherBePlayin  Default crest
+na-222  Black Apple K0R  Default crest
+na-223  Skinless Lemons  Shared club
+na-224  S  Default crest
+na-225  Starlight  Default crest
+na-226  Crossfire  Default crest
+na-227  Cab in the Pink, Shocks in the Zink  Default crest
+na-228  UNF Ospreys  Default crest
+na-229  losing round 1  Default crest
+na-230  Double Stuffed Oreo  Default crest
+na-231  Saints United  Default crest
+na-232  USF DIARRHEA  Default crest
+na-233  Agenda Piece  Shared club
+na-234  dreams and nightmares  Default crest
+na-235  Ruthless Esports  Default crest
+na-236  Oblivion  Default crest
+na-237  Chudmaxxers  Default crest
+na-238  Phase II  Default crest
+na-239  Les Chameaux  Default crest
+na-240  rock sniffers  Default crest
+na-241  JoegotMotion  Shared club
+na-242  Logan Logan Logan  Default crest
+na-243  Brothas Too Turnt  Shared club
+na-244  Version 2  Shared club
+na-245  Larping a Job  Default crest
+na-246  UCSD  Default crest
+na-247  Shaapwiseda  Default crest
+na-248  VAMOS  Default crest
+na-249  Sky  Shared club
+na-250  Rule 0  Shared club
+na-251  BBNM  Default crest
+na-252  W&M Beasts  Shared club
+na-253  We love goldfish  Shared club
+na-254  Cool Kids  Shared club
+na-255  Project DMG  Default crest
+na-256  White Lotus  Default crest
+na-257  Dream Run  Default crest
+na-258  trouble2-u's team  Default crest
+na-259  Rocket Randies  Default crest
+na-260  STARCREW  Shared club
+na-261  V1SION  Shared club
+na-262  MYC  Default crest
+na-263  Valas Esports  Default crest
+na-264  1NUT  Shared club
+na-265  Ball don't lie  Default crest
+na-266  Spartan Esports  Shared club
+na-267  LightsOut  Shared club
+na-268  Oklahoma  Shared club
+na-269  Yagi Clan  Default crest
+na-270  DAWNS  Default crest
+na-271  SkyOne Gaming  Shared club
+na-272  Lil Step Babies  Shared club
+na-273  Pavo FC  Shared club
+na-274  Snugglebears  Shared club
+na-275  JZE  Default crest
+na-276  DaLarpers  Default crest
+na-277  Le76ers  Default crest
+na-278  UVM Green  Shared club
+na-279  Novara Esports  Default crest
+na-280  diddy pops  Default crest
+na-281  USMI  Default crest
+na-282  Solar Gravity  Shared club
+na-283  round 1 exits  Default crest
+na-284  Alberta's stand  Default crest
+na-285  Team Toyotathon  Default crest
+na-286  Team Quesillo Esports  Shared club
+na-287  The GSquad  Default crest
+na-288  Step Aside Bro  Default crest
+na-289  The boys  Default crest
+na-290  Spider Monkeys  Default crest
+na-291  Synapse Esports  Shared club
+na-292  NUD  Default crest
+na-293  Ooga Boogas  Default crest
+na-294  LDR  Default crest
+na-295  The Avengers  Default crest
+na-296  Team Dark Esports  Shared club
+na-297  Tears in the Rain  Default crest
+na-298  shai malone goblin army  Default crest
+na-299  Tinto Frio RL  Shared club
+na-300  SuperBloh27  Default crest
+na-301  Falconeta  Default crest
+na-302  Uncions  Default crest
+na-303  Momentum Esports  Shared club
+na-304  Doodle Bangers  Default crest
+na-305  G Platoon  Default crest
+na-306  PGLO  Default crest
+na-307  Jaundice Juveniles  Default crest
+na-308  Soren  Default crest
+na-309  Team Overtime  Shared club
+na-310  Jits  Default crest
+na-311  ReFlex  Default crest
+na-312  Rice and Beans  Default crest
+na-313  Wyffindor Version 2  Shared club
+na-314  Valor Esports  Default crest
+na-315  Group Project Survivors  Default crest
+na-316  IRON LEGACY  Default crest
+na-317  G A Z E R S  Default crest
+na-318  wallahi we're finished  Default crest
+na-319  Byakko  Default crest
+na-320  Los pichosos RL  Default crest
+na-321  BACK THE TRADES  Shared club
+na-322  DCRH  Default crest
+na-323  Academy  Shared club
+na-324  Chocolate Milk Drinkers  Default crest
+na-325  Brock U  Shared club
+na-326  Team BHB  Shared club
+na-327  The Ghosts  Default crest
+na-328  Fast Forward Gaming  Default crest
+na-329  The Ghostly Legumes  Default crest
+na-330  Altarion eSports  Shared club
+na-331  SILVERHEART ESPORTS  Shared club
+na-332  darkless dragons  Default crest
+na-333  Phasvore  Default crest
+na-334  Grande Guppy FC  Default crest
+na-335  ConsistentC  Default crest
+na-336  Crafty Crew Esports  Default crest
+na-337  Team Apex  Shared club
+na-338  Balright Boys  Default crest
+na-339  VoidWalkers  Shared club
+na-340  Huzz Esports  Default crest
+na-341  Scooby Jews  Default crest
+na-342  Drov's team  Default crest
+na-343  Galaxy esports  Shared club
+na-344  Aurora Gaming  Shared club
+na-345  This is Crossbar League  Default crest
+na-346  NMB SYNERGY  Shared club
+na-347  Havoc  Shared club
+na-348  One Tap.  Default crest
+na-349  Midnight Flyers  Shared club
+na-350  Catboy Connoisseurs  Shared club
+na-351  The Spear Goblins  Default crest
+na-352  Cuervos RL  Default crest
+na-353  Garage Doors  Default crest
+na-354  Whiffer Schnappers  Shared club
+na-355  Oh Boy  Default crest
+na-356  RED 3 REMIX  Default crest
+na-357  Technic Esports  Shared club
+na-358  Reborn Esports  Shared club
+na-359  Team HID  Default crest
+na-360  The PEAKERS  Default crest
+na-361  Snitches Get Stitches  Shared club
+na-362  EmaZ Esports  Shared club
+na-363  Off The Bench  Default crest
+na-364  CBOSNK  Shared club
+na-365  NA Depth  Default crest
+na-366  TXS  Default crest
+na-367  sko buffs  Default crest
+na-368  Beatles  Shared club
+na-369  High Tide  Shared club
+na-370  otr  Default crest
+na-371  Clarity  Default crest
+na-372  UC Bearcats White  Shared club
+na-373  bubble guppies  Default crest
+na-374  Pacemakers  Default crest
+na-375  Hypnotic Eclipse Esports  Shared club
+na-376  i gotta make cereal my milk bouta go bad  Shared club
+na-377  Rank C With a Dream  Default crest
+na-378  Apex Genesis Vanguard  Shared club
+na-379  Triple Crown's  Shared club
+na-380  aventic.  Default crest
+na-381  diabetus rebellion  Default crest
+na-382  nathan eating burger in living room  Shared club
+na-383  larpers  Default crest
+na-384  Seimen's Demons  Shared club
+na-385  Henry VII  Shared club
+na-386  sixty seven  Shared club
+na-387  Gentle Mates  Shared club
+na-388  GCUTD  Default crest
+na-389  SP Shadow Monarchs  Default crest
+na-390  For The City  Shared club
+na-391  Silly Geese  Shared club
+na-392  FoundationRL  Default crest
+na-393  Kyrox eSports  Default crest
+na-394  GBG ESPORTS  Default crest
+na-395  vanquished  Default crest
+na-396  Complex Co.  Shared club
+na-397  ETHEREAL  Shared club
+na-398  DingleBobs  Default crest
+na-399  Bean Buddies  Shared club
+na-400  NWGEN  Default crest
+na-401  Eclipse 🌙  Default crest
+na-402  Waypoint United  Shared club
+na-403  The G  Default crest
+na-404  BRCL eSports  Shared club
+na-405  Université de Sherbrooke White  Shared club
+na-406  La Élite 3  Default crest
+na-407  La Chupacabra  Default crest
+na-408  Homie Gees  Shared club
+na-409  DICEYY  Shared club
+na-410  Roblox assassin's  Shared club
+na-411  IMS Esports  Default crest
+na-412  Zjx  Shared club
+na-413  Faith Over Fear Esports  Default crest
+na-414  Dark esports  Default crest
+na-415  Team Genesis  Default crest
+na-416  Crossbar Mafiosos  Default crest
+na-417  gp2  Default crest
+na-418  The Streets™  Shared club
+na-419  The Taken  Default crest
+na-420  Jerry Atrix  Default crest
+na-421  Winds  Default crest
+na-422  Doki Doki FC  Default crest
+na-423  Team Sky  Default crest
+na-424  Nexus Vortex  Shared club
+na-425  DOOM  Shared club
+na-426  The Fellas  Default crest
+na-427  Giant Laser  Default crest
+na-428  Redbull  Default crest
+na-429  The feiners  Default crest
+na-430  TheDerpyFoods  Default crest
+na-431  K.C.P  Default crest
+na-432  TMU Bold  Default crest
+na-433  MR8  Default crest
+na-434  BOTB  Default crest
+na-435  Ghostline  Default crest
+na-436  STX  Default crest
+na-437  The Quintessential Triplets  Default crest
+na-438  NOVASPORT  Default crest
+na-439  Fusion  Shared club
+na-440  Boba._-'s team  Default crest
+na-441  Carnitymaster  Default crest
+na-442  No fake just miss  Default crest
+na-443  BlackJack Esports  Shared club
+na-444  Warrior Gang  Default crest
+na-445  Orchestrated  Shared club
+na-446  ESY MX  Default crest
+na-447  EMU Esports Academy  Default crest
+na-448  Ultimate Whiffers  Default crest
+na-449  Altix's team  Default crest
+na-450  Cosmic  Shared club
+na-451  kylian dictador  Shared club
+na-452  Big Whiffs  Shared club
+na-453  Cincy Tribe  Default crest
+na-454  Carbonated  Shared club
+na-455  Team Pizors  Default crest
+na-456  Spring Arbor University  Default crest
+na-457  FRCS  Shared club
+na-458  ThreeAmigos  Default crest
+na-459  Malaysian Fish Market  Shared club
+na-460  Costco Executive Members  Default crest
+na-461  NOVABYTES E-SPORT  Default crest
+na-462  jade  Default crest
+na-463  Alo  Default crest
+na-464  Reign Satori  Default crest
+na-465  Red Warriors  Default crest
+na-466  Puzzles  Default crest
+na-467  Floating Fairies  Default crest
+na-468  Changua con Pan  Default crest
+na-469  Project V  Default crest
+na-470  TRINITY  Default crest
+na-471  Eclypt  Shared club
+na-472  MAVERICK´S  Default crest
+na-473  Phantom  Shared club
+na-474  Withered esports  Shared club
+na-475  MTJ  Default crest
+na-476  SANGRE FRIA  Shared club
+na-477  The Ravengers  Shared club
+na-478  GFU  Default crest
+na-479  EGO Esports  Shared club
+na-480  Frope  Default crest
+na-481  teaming stuff and what not  Default crest
+na-482  Fc golmon  Default crest
+na-483  tua turn the ball over  Default crest
+na-484  Mutt esports  Default crest
+na-485  Taquitos de suaperro :3  Shared club
+na-486  Shenandoah University  Shared club
+na-487  C4 Esports  Default crest
+na-488  Cheesy Mexican Pigeons  Default crest
+na-489  NPC Mentality  Default crest
+na-490  Sub Zero Gaming  Shared club
+na-491  Team Tonka  Shared club
+na-492  RISING TIDE  Shared club
+na-493  Vaelix GM  Default crest
+na-494  TKR  Default crest
+na-495  Happy day  Default crest
+na-496  AG Overdrive  Shared club
+na-497  MASTERS OF PRECISION  Shared club
+na-498  Reality  Shared club
+na-499  Coco Spankers  Default crest
+na-500  SSG v2  Default crest
+na-501  UKY Black  Default crest
+na-502  Black Blizzard  Default crest
+na-503  DGM  Default crest
+na-504  Out Pizzaing The Hut  Shared club
+na-505  Ather esports  Default crest
+na-506  Fortnite Flick  Default crest
+na-507  Cooked CS Majors  Default crest
+na-508  Lil Fruit Cups  Default crest
+na-509  Horizon Gaming  Default crest
+na-510  mental mates  Default crest
+na-511  Rotation? I barely know her.  Shared club
+na-512  the boys-1  Default crest
+na-513  Snow Bunny Haven  Default crest
+na-514  Trizzy too Busy  Default crest
+ssa-01  7&7 Organization  Shared club
+ssa-02  SCR Esports  Shared club
+ssa-03  White Monster  Default crest
+ssa-04  White Rabbit Gaming  Shared club
+ssa-05  Roulette Enjoyers  Default crest
+ssa-06  Cristobal Colon  Shared club
+ssa-07  Midwest Mafia  Shared club
+ssa-08  Buckleys in Paris  Default crest
+ssa-09  Astronic Esports  Default crest
+ssa-10  ROUNDS  Default crest
+ssa-11  Boring, Snoring, Scoring  Shared club
+ssa-12  The Wave  Shared club
+ssa-13  Rising Star  Shared club
+ssa-14  Void Esports  Shared club
+ssa-15  sao paulo  Shared club
+ssa-16  jayysce wys  Default crest
+ssa-17  Halal-lujah  Default crest
+ssa-18  Super Sneaky Strikers (SSS)  Shared club
+ssa-19  we own scraf  Default crest
+ssa-20  FG NOVA  Default crest
+ssa-21  S.W.A.T  Shared club
+ssa-22  FG IMPERIAL  Shared club
+ssa-23  SSA IS A CHALLENGE  Shared club
+ssa-24  Xenon Esports  Default crest
+ssa-25  For The Beard  Default crest
+ssa-26  Sceptic and his minions  Default crest
+ssa-27  Full-Time Freeloaders  Shared club
+ssa-28  Wonderer Esports  Shared club
+ssa-29  La Fabrica  Default crest
+ssa-30  Team Liquid  Default crest
+ssa-31  Chillians  Default crest
+ssa-32  Siegers  Default crest
+ssa-33  Fast & Furious  Default crest
+ssa-34  Vortex  Default crest
+ssa-35  Ubuntu Construction  Default crest
+ssa-36  DremeraMC  Default crest

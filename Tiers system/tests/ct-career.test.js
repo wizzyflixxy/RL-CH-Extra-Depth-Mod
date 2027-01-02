@@ -81,11 +81,18 @@ const tab = page.standLeftHtml(), card = page.standBodyHtml(5);
 assert(tab.includes('Total') && tab.includes('ct-in') && /Your club/.test(tab) && !/undefined|NaN|\[object/.test(tab) && card.includes('stand-event'), 'circuit standings');
 // brackets are trees: boxes at fixed places, lines between them, named rounds
 const tree = page.eventPanelHtml(page.calEventById(first.id));
+<<<<<<< HEAD
 assert(tree.includes('ct-tree') && tree.includes('<path d="M') && tree.includes('Grand Final') && tree.includes('Upper Final') && tree.includes('Lower Final'));
+=======
+assert(tree.includes('ct-tree') && tree.includes('<path d="M') && tree.includes('Grand final') && tree.includes('Upper final') && tree.includes('Lower final'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const boxes = [...tree.split('ct-scroll')[1].matchAll(/ct-match[^"]*" style="left:(\d+)px;top:(\d+)px/g)].map((m) => m[1] + ':' + m[2]);
 assert(boxes.length > 3 && new Set(boxes).size === boxes.length, 'no two matches on one spot');
 // an official event is passed to the game's own screens
 assert.strictEqual(page.eventPanelHtml(state.events[0]), 'game');
 console.log('ct-career ok');
+<<<<<<< HEAD
 assert(state.players.some(p=>p.cr48?.history?.length),'completed series retained');
 assert(state.players.some(p=>p.cr48?.awards?.length),'individual awards retained');
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

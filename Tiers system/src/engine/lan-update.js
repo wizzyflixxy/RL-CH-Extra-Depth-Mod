@@ -28,7 +28,11 @@ function updateTeam(team){
  const core=players.filter(p=>get(team,p)!=null);
  return {...team,players,strength:Math.round(core.reduce((a,p)=>a+p.baseStrength,0)/core.length)};
 }
+<<<<<<< HEAD
 const fields=['rating','ratingExact','potential'], markers=['koLan2027','koLanBalance2','koForm26','circuit43','circuitRex49'];
+=======
+const fields=['rating','ratingExact','potential'], markers=['koLan2027','koLanBalance2','koForm26','circuit43'];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const pick=(o,keys)=>Object.fromEntries(keys.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
 function restore(s){
  const backup=s.depthRatingsBackup;
@@ -62,7 +66,11 @@ function apply(s,manual=false){
    const delta=ovr-before;
    if(prior&&!delta)continue;
    const current=Number.isFinite(p.ratingExact)?p.ratingExact:p.rating;
+<<<<<<< HEAD
    const value=prior&&Number.isFinite(current)?Math.min(200,Math.max(40,current+delta)):ovr;
+=======
+   const value=prior&&Number.isFinite(current)?Math.min(99,Math.max(40,current+delta)):ovr;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    matches.push([p,value]);
  }
  if(!matches.length)return {ok:false,error:'No matching players need a rating change.'};

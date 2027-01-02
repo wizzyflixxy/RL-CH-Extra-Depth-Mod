@@ -11,7 +11,10 @@ function install(log) {
   installed = true;
   globalThis.__uxTransferWindow = rules.status;
   globalThis.__uxSignedThisWindow = rules.signedThisWindow;
+<<<<<<< HEAD
   globalThis.__uxTransferCalendar = rules.withSeasonCalendar;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const compile = Module.prototype._compile;
   let handled = false;
   Module.prototype._compile = function transferWindowCompile(source, filename) {
@@ -35,7 +38,11 @@ function patch(source, log) {
       return null;
     }
     const inserts = [
+<<<<<<< HEAD
       { match: transfer[0], code: (state, date) => state + '=globalThis.__uxTransferCalendar(' + state + ');const __uxWindow=globalThis.__uxTransferWindow(' + state + ',' + date + ');if(__uxWindow!==null){if(__uxWindow.open){const __uxNative=transferWindow(Object.assign({},' + state + ',{uxTransferWindows:null}),' + date + ');if(__uxNative.kind==="off-season"||__uxNative.kind==="pre-season")__uxWindow.kind=__uxNative.kind;}return __uxWindow;}' },
+=======
+      { match: transfer[0], code: (state, date) => 'const __uxWindow=globalThis.__uxTransferWindow(' + state + ',' + date + ');if(__uxWindow!==null){if(__uxWindow.open){const __uxNative=transferWindow(Object.assign({},' + state + ',{uxTransferWindows:null}),' + date + ');if(__uxNative.kind==="off-season"||__uxNative.kind==="pre-season")__uxWindow.kind=__uxNative.kind;}return __uxWindow;}' },
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       { match: signed[0], code: (state, player) => 'if(Array.isArray(' + state + '.uxTransferWindows)){const __uxNative=transferWindow(Object.assign({},' + state + ',{uxTransferWindows:null}));return globalThis.__uxSignedThisWindow(' + state + ',' + player + ',__uxNative.kind);}' }
     ].sort((a, b) => b.match.index - a.match.index);
     let updated = source;
@@ -43,6 +50,7 @@ function patch(source, log) {
       const end = match.index + match[0].length;
       updated = updated.slice(0, end) + code(match[1].trim(), match[2].trim()) + updated.slice(end);
     }
+<<<<<<< HEAD
     // Only optimize the tested beta.38 implementation. Keep the native fallback for special teams and unknown IDs.
     if(require('node:crypto').createHash('sha256').update(source).digest('hex')==='d257c305db83a6cd58e3df14a9bb878b1622db75cf11c820da9fa7624e6fb278'){
       // Older saves can lack the retained calendar. A round-zero-only fixture list has no mid-season break.
@@ -69,6 +77,9 @@ function patch(source, log) {
       log('Circuit beta.38 live indexes enabled');
     }
     return require('./ovr200').league(updated);
+=======
+    return updated;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 }
 
 // The game loads its engine before the injector can attach, so load a patched copy and move its functions onto the live exports.
@@ -77,7 +88,10 @@ function loadLate(file, live, log) {
   if (!updated) return false;
   globalThis.__uxTransferWindow = rules.status;
   globalThis.__uxSignedThisWindow = rules.signedThisWindow;
+<<<<<<< HEAD
   globalThis.__uxTransferCalendar = rules.withSeasonCalendar;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const copy = new Module(file, null);
   copy.filename = file;
   copy.paths = Module._nodeModulePaths(path.dirname(file));

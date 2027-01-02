@@ -6,7 +6,11 @@ set "RLCH_LEGACY_HUD=0"
 set "ROOT=%~dp0Tiers system"
 if not exist "%ROOT%\launcher\start.js" goto folder
 if not exist "%ROOT%\src\engine\kickoff-data.json" goto folder
+<<<<<<< HEAD
 echo [1/3] Build 04.7 - "%~dp0"
+=======
+echo [1/3] DevTest L5 - "%~dp0"
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 set "NODEEXE=%ProgramFiles%\nodejs\node.exe"
 if exist "%NODEEXE%" goto check
 set "NODEEXE=%ProgramW6432%\nodejs\node.exe"
@@ -22,7 +26,11 @@ if /i "%~1"=="/undo" goto undo
 "%NODEEXE%" -e "const fs=require('fs');const s=fs.readFileSync(process.argv[1],'utf8');const code=s.slice(s.lastIndexOf('rem ===JS===')+12);new Function('require','module',code)(require,{exports:{}})" "%~f0"
 if errorlevel 1 goto stop
 if exist "%~dp0Play-Circuit-46.cmd" (
+<<<<<<< HEAD
  powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $p=Join-Path ([Environment]::GetFolderPath('Desktop')) 'Play RLCH Circuit Build 04.7.lnk'; $w=New-Object -ComObject WScript.Shell; $s=$w.CreateShortcut($p); if(!(Test-Path -LiteralPath $p) -or $s.TargetPath -eq (Join-Path $pwd.Path 'Play-Circuit-Fix.cmd') -or $s.TargetPath -eq (Join-Path $pwd.Path 'Play-Circuit.cmd') -or ([IO.Path]::GetFileName($s.TargetPath) -eq 'Play-Circuit-46.cmd')){ $s.Arguments=''; $s.TargetPath=Join-Path $pwd.Path 'Play-Circuit-46.cmd'; $s.WorkingDirectory=$pwd.Path; $s.Description='Play RLCH Circuit Build 04.7'; $i=Join-Path $env:LOCALAPPDATA 'Programs\RL Career Hub\RL Career Hub.exe'; if(Test-Path -LiteralPath $i){$s.IconLocation=$i}; $s.Save(); Set-Content -LiteralPath 'Shortcut-46.txt' -Value $p }"
+=======
+ powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $p=Join-Path ([Environment]::GetFolderPath('Desktop')) 'Play RLCH Circuit 04.6 DevTest L5.lnk'; $w=New-Object -ComObject WScript.Shell; $s=$w.CreateShortcut($p); if(!(Test-Path -LiteralPath $p) -or $s.TargetPath -eq (Join-Path $pwd.Path 'Play-Circuit-Fix.cmd') -or $s.TargetPath -eq (Join-Path $pwd.Path 'Play-Circuit.cmd') -or ([IO.Path]::GetFileName($s.TargetPath) -eq 'Play-Circuit-46.cmd')){ $s.Arguments=''; $s.TargetPath=Join-Path $pwd.Path 'Play-Circuit-46.cmd'; $s.WorkingDirectory=$pwd.Path; $s.Description='Play RLCH Circuit 04.6'; $i=Join-Path $env:LOCALAPPDATA 'Programs\RL Career Hub\RL Career Hub.exe'; if(Test-Path -LiteralPath $i){$s.IconLocation=$i}; $s.Save(); Set-Content -LiteralPath 'Shortcut-46.txt' -Value $p }"
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 )
 set "GAME=%ProgramFiles%\RL Career Hub\RL Career Hub.exe"
 if exist "%LOCALAPPDATA%\Programs\RL Career Hub\RL Career Hub.exe" set "GAME=%LOCALAPPDATA%\Programs\RL Career Hub\RL Career Hub.exe"

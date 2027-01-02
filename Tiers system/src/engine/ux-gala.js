@@ -58,7 +58,11 @@ function install(engine, opts = {}) {
     return {
       rookie: young.map((x) => ({ m: x.v, row: row(x, x.p.age + ' years old, ' + got(x, 'goals') + ' goals') })),
       wall: skill('saves'), playmaker: skill('assists'), scorer: skill('goals'),
+<<<<<<< HEAD
       poty: require("./circuit-awards").circuit(s) ? [] : all.map((x) => ({ m: x.v, row: whole(x) })),
+=======
+      poty: all.map((x) => ({ m: x.v, row: whole(x) })),
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       team: all.map((x) => ({ m: x.v, row: row(x, got(x, 'mvps') + ' MVPs, ' + got(x, 'goals') + ' goals') }))
     };
   }
@@ -152,7 +156,11 @@ function install(engine, opts = {}) {
     if (arrival) boost(you(), ARRIVALS[arrival]);
     if (speech) boost(you(), SPEECHES[speech]);
     const poty = night.awards.find((a) => a.id === 'poty');
+<<<<<<< HEAD
     if (poty && !require("./circuit-awards").circuit(s)) { // the same Player of the Year on every profile and in the trophy room
+=======
+    if (poty) { // the same Player of the Year on every profile and in the trophy room
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       const w = poty.nominees[poty.winner], u = engine.uxAwards.ens(s), p = engine.playerById(s, w.playerId);
       if (!u.poty.some((x) => x.season === s.season)) u.poty.push({ season: s.season, playerId: w.playerId, name: w.name, teamId: w.teamId, teamName: w.club, score: 0, rating: p ? p.rating : 0 });
     }

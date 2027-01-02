@@ -66,13 +66,19 @@ function install(engine) {
   if(typeof migrate==='function')engine.migrateState=function(s){
     const value=migrate.apply(this,arguments);
     updateTag(value?.players?value:s);
+<<<<<<< HEAD
     require("./circuit-profiles").sync(value?.players?value:s);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return value;
   };
   engine.generateLeague=function(){
     const state=generateLeagueWithWorldRosters.apply(this,arguments);
     updateTag(state);
+<<<<<<< HEAD
     require("./circuit-profiles").sync(state);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return state;
   };
   function generateLeagueWithWorldRosters(config) {
@@ -117,7 +123,10 @@ function install(engine) {
     return state;
   };
   engine.advance = function advanceWithWorldRosters(state, rand, mode) {
+<<<<<<< HEAD
     if(state&&!state.crProfiles6)require("./circuit-profiles").sync(state);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (state && Array.isArray(state.worldRosterAutoFill) && state.worldRosterAutoFill.length && mode === 'next') {
       let result = { stopped: 'day' };
       for (let i = 0; i < 200 && result.stopped === 'day'; i++) {

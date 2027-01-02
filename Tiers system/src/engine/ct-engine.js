@@ -6,8 +6,11 @@
 const F = require('./ct-format');
 const desk=require('./depth-core');
 const snapshot = require('./match-snapshot');
+<<<<<<< HEAD
 const living = require('./living-world');
 const identity = require('./competitive');
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const { mvpFromFixtures } = require('./ux-awards');
 
 const { BYE, records, ranked } = F;
@@ -288,13 +291,17 @@ function install(engine, ev, opts = {}) {
   // winners of official events, kept as they finish (the game replaces its own events every season)
   function logOfficial(s) {
     const u = s.customTournaments, log = u.official || (u.official = []);
+<<<<<<< HEAD
     const keys = new Set(log.map(r => r.key));
     const unseen = key => { if (keys.has(key)) return false; keys.add(key); return true; };
     let definitions;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     for (const list of [s.events || [], ...Object.values(s.regionEvents || {})]) for (const x of list) {
       if (x.stage !== 'done' || !F.OFFICIAL[x.kind] || !x.endDate) continue;
       const id = x.championId != null ? x.championId : ((x.standings || [])[0] || {}).teamId;
       const key = x.kind + ':' + (x.regionId || '') + ':' + x.endDate;
+<<<<<<< HEAD
       if (id != null && unseen(key)) log.push({ key, kind: x.kind, teamId: id, date: x.endDate });
     }
     for (const e of u.events) {
@@ -305,6 +312,16 @@ function install(engine, ev, opts = {}) {
       const kind = def.replaces.split(':')[0], teamId = e.championId != null ? e.championId : ((e.standings || [])[0] || {}).teamId;
       const key = 'replacement:' + e.defId + ':' + e.k;
       if (teamId != null && F.OFFICIAL[kind] && unseen(key)) log.push({ key, kind, teamId, date: e.endDate });
+=======
+      if (id != null && !log.some((r) => r.key === key)) log.push({ key, kind: x.kind, teamId: id, date: x.endDate });
+    }
+    for (const e of u.events) {
+      const def = u.defs.find((x) => x.id === e.defId);
+      if (e.status !== 'done' || !def || !def.replaces) continue;
+      const kind = def.replaces.split(':')[0], teamId = e.championId != null ? e.championId : ((e.standings || [])[0] || {}).teamId;
+      const key = 'replacement:' + e.defId + ':' + e.k;
+      if (teamId != null && F.OFFICIAL[kind] && !log.some((r) => r.key === key)) log.push({ key, kind, teamId, date: e.endDate });
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     }
     u.official = log.filter((r) => days(r.date, s.currentDate) < 400);
   }
@@ -425,9 +442,12 @@ function install(engine, ev, opts = {}) {
     e.field=drawOrder.field;
     if(drawOrder.labels)e.regionalSeeds=drawOrder.labels;
     e.stages = [buildStage(ev, e.plan[0], e.field)];
+<<<<<<< HEAD
     if (indexes.livingWorld && (!e.format || e.format === '3v3') && (e.field.includes(s.userTeamId) || desk.lan(e))) {
       living.publish(s, 'Preview', e.name + ' field confirmed', e.field.length + ' clubs · ' + e.startDate);
     }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if(e.potDraw)e.stages[0].slots.at(-1).upperAdvantage=1;
     e.status = 'live';
     if (field.has(s.userTeamId)) note(s, e.name + ': you are in', 'Your club plays the ' + e.name + ' from ' + e.startDate + ' to ' + e.endDate + '.');
@@ -438,6 +458,7 @@ function install(engine, ev, opts = {}) {
   function createFixture(s, e, slot, date) {
     const fx = { id: s.nextId++, eventId: e.id, ctId: e.id, ctStage: e.at, slotId: slot.id, stage: slot.stage, round: 0, homeId: slot.teamA, awayId: slot.teamB, date, played: false, overtime: false, userPlayed: false,
       bestOf: slot.bestOf, games: [], homeWins: 0, awayWins: 0, homeGoals: 0, awayGoals: 0, scorerIds: [], assistIds: [], mvpId: -1 };
+<<<<<<< HEAD
     if(desk.lan(e))fx.crLan=true;
     const phase=e.stages[e.at];
     if(phase.type==='swiss'||phase.type==='gsl'){
@@ -446,6 +467,8 @@ function install(engine, ev, opts = {}) {
       if(danger.length)fx.crDanger=danger;
     }
     if(slot.side==='lower'||e.stages[e.at]?.type==='single'||e.stages[e.at]?.type==='hybrid'&&slot.stage==='semi')fx.crElim=true;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if(slot.upperAdvantage){fx.homeWins=1;fx.upperAdvantage=1;}
     if(e.stages[e.at]?.openDays){
       fx.openDay=slot.r<7?1:2;
@@ -469,11 +492,15 @@ function install(engine, ev, opts = {}) {
   }
 
   const watchMode = s => !!engine.uxSpectator && (s.uxWatchCustom ?? (s.mode!=='player'));
+<<<<<<< HEAD
   const holdForWatching = (s, fx) => !!(
     (s.uxWatchFixtureId != null && String(s.uxWatchFixtureId) === String(fx.id) && engine.uxSpectator?.canWatch(s, fx)) ||
     fx.games?.length ||
     (s.mode !== 'player' && watchMode(s) && desk.held(s, fx) && engine.uxSpectator.canWatch(s, fx))
   );
+=======
+  const holdForWatching = (s, fx) => !!(s.uxWatchFixtureId===fx.id || fx.games?.length || watchMode(s) && desk.held(s,fx) && engine.uxSpectator.canWatch(s, fx));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   // The host may simulate the next day's fixtures before returning control.
   // Keep the pending custom club games out of that pass, including previews
   // created before watch mode was turned off. The bracket owns these results.
@@ -494,6 +521,7 @@ function install(engine, ev, opts = {}) {
       for(const f of held)if(!ids.has(f.id))s.fixtures.push(f);
     }
   }
+<<<<<<< HEAD
   // Player Career keeps other clubs' rounds moving. Previewing a match or
   // following a club must not turn every AI fixture into a calendar stop.
   const waitingForWatch = s => s.mode !== 'player' && !!engine.uxSpectator?.pendingCustom(s).length;
@@ -504,6 +532,9 @@ function install(engine, ev, opts = {}) {
       s.userTeamId != null && mine(s, f.homeId, f.awayId));
     return match ? { stopped: 'matchday', fixtureId: match.id } : null;
   }
+=======
+  const waitingForWatch = (s) => !!(engine.uxSpectator && engine.uxSpectator.pendingCustom(s).length);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 
   // The four large Opens have a 1024-slot upper/lower bracket. Keep it
   // intact across both dates. U3 and L4 finish Day 1. L5 decides the top 192.
@@ -600,6 +631,7 @@ function install(engine, ev, opts = {}) {
           if (!user && fx.date <= s.currentDate && !holdForWatching(s, fx)) engine.simulateFixture(s, fx, rand);
         } else if (!fx.played && !mine(s, fx.homeId, fx.awayId) && fx.date <= s.currentDate && !holdForWatching(s, fx)) engine.simulateFixture(s, fx, rand);
         harvest(slot, fx);
+<<<<<<< HEAD
         if(fx.played){
           const tracked = desk.record(s, e, slot, fx);
           const trackWorld = tracked && indexes.livingWorld;
@@ -613,6 +645,9 @@ function install(engine, ev, opts = {}) {
             }
           }
         }
+=======
+        if(fx.played)desk.record(s,e,slot,fx);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       }
       if (slots.some((x) => x.winner == null)) return;
       st.round++;
@@ -700,8 +735,12 @@ function install(engine, ev, opts = {}) {
     desk.finish(s,e,true);
     e.status = 'done';
     e.awards = [];
+<<<<<<< HEAD
     const eventFixtures = s.fixtures.filter(f => f.ctId === e.id);
     const fixtures = eventFixtures.filter(f => f.played);
+=======
+    const fixtures = s.fixtures.filter((f) => f.ctId === e.id && f.played);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     for (const row of e.standings) {
       const b = def.rewards.find((x) => row.placement <= x.upTo), t = team(s, row.teamId);
       if (!b || !t) continue;
@@ -714,6 +753,7 @@ function install(engine, ev, opts = {}) {
     }
     for (const a of def.awards) give(s, e, a, fixtures, rand);
     safe('event MVP',()=>require('./circuit-awards').capture(s,e));
+<<<<<<< HEAD
     for(const award of [...e.awards,...(e.circuitWinner?[{...e.circuitWinner,label:'MVP'}]:[])]){
       if(award.playerId==null)continue;
       const winner=player(s,Number(award.playerId));if(!winner)continue;
@@ -722,6 +762,9 @@ function install(engine, ev, opts = {}) {
     }
     if (living.circuit(s)) safe('living world history', () => living.finish(s, e, engine));
     for (const f of eventFixtures) if (!mine(s, f.homeId, f.awayId)) { f.games = []; f.scorerIds = []; f.assistIds = []; f.compact = true; }
+=======
+    for (const f of s.fixtures) if (f.ctId === e.id && !mine(s, f.homeId, f.awayId)) { f.games = []; f.scorerIds = []; f.assistIds = []; f.compact = true; }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const champ = team(s, e.championId), me = e.standings.find((x) => x.teamId === s.userTeamId);
     if (champ) {
       const head = champ.name + ' win the ' + e.name;
@@ -741,7 +784,11 @@ function install(engine, ev, opts = {}) {
         !u.events.some(x=>x.defId===d.id&&x.status==='live'))F.monthlyRules(d);
     }
     safe('official winners', () => logOfficial(s));
+<<<<<<< HEAD
     const indexes={livingWorld: living.circuit(s)};
+=======
+    const indexes={};
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const soon=addDays(s.currentDate,2);
     for(const e of u.events.slice()){
       if(e.status==='pending'&&e.startDate<=soon)draw(s,e,u.defs.find(x=>x.id===e.defId),rand||Math.random,indexes);
@@ -808,6 +855,7 @@ function install(engine, ev, opts = {}) {
   };
   const advance = engine.advance;
   if (typeof advance === 'function') engine.advance = function advanceWithCustom(s, rand, mode) {
+<<<<<<< HEAD
     if (!open(s)) {
       const result = withBaseContext(s, () => advance.apply(this, arguments));
       engine.livingWorld?.tick(s);
@@ -817,11 +865,17 @@ function install(engine, ev, opts = {}) {
     if (waitingForWatch(s)) return { stopped: 'watch-selection' };
     const due = playerMatchday(s);
     if (due) return due;
+=======
+    if (!open(s)) return withBaseContext(s, () => advance.apply(this, arguments));
+    safe('step', () => step(s, rand));
+    if (waitingForWatch(s)) return { stopped: 'watch-selection' };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     // the game's "next" can pass many days in one call; our rounds have to be looked at every day
     let r = { stopped: 'day' };
     for (let i = 0; i < (mode === 'next' ? 200 : 1) && r.stopped === 'day'; i++) {
       r = advanceDay(s, () => withBaseContext(s, () => advance.call(this, s, rand, 'day')));
       safe('step', () => step(s, rand));
+<<<<<<< HEAD
       engine.livingWorld?.tick(s);
       if (waitingForWatch(s)) return { stopped: 'watch-selection' };
       // Brackets can create matchday after the native check. A queued
@@ -830,18 +884,25 @@ function install(engine, ev, opts = {}) {
         const due = playerMatchday(s);
         if (due) return due;
       }
+=======
+      if (waitingForWatch(s)) return { stopped: 'watch-selection' };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     }
     return r;
   };
   const nextSeason = engine.startNextSeason;
   if (typeof nextSeason === 'function') engine.startNextSeason = function startNextSeasonWithCustom(state) {
     safe('season MVP',()=>require('./circuit-awards').close(state));
+<<<<<<< HEAD
     const previous=state.season;
     let plan;
     safe('invite order',()=>{plan=require('./depth-core').nextInvites(state)});
     const result=withBaseContext(state, () => nextSeason.apply(this, arguments));
     if(previous!==state.season&&plan)safe('invite update',()=>require('./depth-core').applyInvites(state,plan));
     return result;
+=======
+    return withBaseContext(state, () => nextSeason.apply(this, arguments));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   };
   // after your match the next series of the same tournament is handed over at once (today's or tomorrow's)
   const next = engine.nextUserSeries;

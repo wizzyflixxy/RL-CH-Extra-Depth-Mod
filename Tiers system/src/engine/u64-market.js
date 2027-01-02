@@ -70,7 +70,11 @@ function install(engine, opts = {}) {
     const ids = new Set(early.map((e) => e.id));
     if (((s.uxMajors && s.uxMajors.events) || []).some((e) => e.kind === 'challenger' && e.season === s.season && e.region === t.region && ids.has(e.openId) && e.stage !== 'done')) return;
     s.u64.checked = s.season; // also with the market off: switched on later in the season, it can not warn with less than a split's notice
+<<<<<<< HEAD
     if (!on(s) || require('./living-world').circuit(s) || t.orgless || s.sacked || !settled(t, s.season)) return;
+=======
+    if (!on(s) || t.orgless || s.sacked || !settled(t, s.season)) return;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const place = seasonTable(s, t.region).findIndex((x) => x.id === t.id) + 1;
     if (place <= TOP && !(t.budget < 0)) return;
     s.u64.warned = s.season;
@@ -182,7 +186,11 @@ function install(engine, opts = {}) {
   const next = engine.startNextSeason;
   if (typeof next === 'function') engine.startNextSeason = function startNextSeasonWithMarket(s) {
     const prev = s && s.season;
+<<<<<<< HEAD
     const snap = on(s) && !require('./living-world').circuit(s) ? safe('survey', () => survey(s)) : null;
+=======
+    const snap = on(s) ? safe('survey', () => survey(s)) : null;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const r = next.apply(this, arguments);
     if (snap && s.season !== prev) safe('roll', () => roll(s, snap));
     return r;

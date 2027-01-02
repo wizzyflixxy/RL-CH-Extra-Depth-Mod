@@ -94,8 +94,12 @@ function install(engine, ev, opts = {}) {
   }
   function seasonEnd(s) {
     const u = ens(s); if (u.poty.some((x) => x.season === s.season)) return; // the Awards Night may have crowned them already
+<<<<<<< HEAD
     const A=require('./circuit-awards');
     const best = (A.circuit(s)?A.annual(s):ranking(s))[0];
+=======
+    const best = ranking(s)[0];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (!best) return;
     u.poty.push({ season: s.season, playerId: best.p.id, name: best.p.name, teamId: best.t.id, teamName: best.t.name, score: Math.round(best.v * 10) / 10, rating: best.p.rating });
     if (best.p.teamId === s.userTeamId && s.inbox) s.inbox.push({ id: s.nextId++, date: s.currentDate, unread: true, resolved: false, type: 'news', title: best.p.name + ' is Player of the Year', link: 'inbox', body: 'Season ' + s.season + ': ' + best.p.name + ' of your club is crowned Player of the Year.' });

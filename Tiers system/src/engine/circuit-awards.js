@@ -40,28 +40,41 @@ function summary(s,n){
  const seen=new Set(history.map(h=>h.key));
  for(const e of (s.customTournaments?.events||[]).filter(e=>eligible(e)&&seasonOf(s,e)==n).sort((a,b)=>String(a.endDate).localeCompare(String(b.endDate)))){
   if(seen.has(key(e)))continue;
+<<<<<<< HEAD
   const list=rows(e);
   const win=(e.awards||[]).find(a=>a.type==='mvp')||e.circuitWinner;
   const best=list.reduce((a,b)=>!a||order(a,b)>0?b:a,null);
   reward(list,win||best);merge(pool,list);
+=======
+  const list=rows(e);merge(pool,list);
+  const win=(e.awards||[]).find(a=>a.type==='mvp')||e.circuitWinner;
+  const best=list.reduce((a,b)=>!a||order(a,b)>0?b:a,null);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(best||win)history.push({key:key(e),event:e.name,date:e.endDate,id:win?.playerId??best?.id,name:win?.name,club:win?.teamId??best?.club});
   seen.add(key(e));
  }
  return {history,partial,top:Object.values(pool).sort(order).slice(0,10)};
 }
 function capture(s,e){
+<<<<<<< HEAD
  try {
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  e.circuitSeason=seasonOf(s,e);
  if(e.awards?.some(a=>a.type==='mvp'))return;
  const winner=rows(e).sort(order)[0];
  if(winner)e.circuitWinner={playerId:Number(winner.id),teamId:winner.club,name:s.players?.find(p=>String(p.id)===winner.id)?.name,score:winner.score/100};
 }
+<<<<<<< HEAD
  finally {
   const h=honour(s,e);if(h)(s.crHonours??={})[h.key]=h;
  }
 }
 function preserve(s,e){
  const h=honour(s,e);if(h)(s.crHonours??={})[h.key]??=h;
+=======
+function preserve(s,e){
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  if(!eligible(e)||!e.depthPlayers)return;
  const n=seasonOf(s,e);
  const original=(s.circuitAwards??={})[n]??={history:[],pool:{}};
@@ -73,7 +86,11 @@ function preserve(s,e){
  if(acc.closed||acc.history.some(h=>h.key===key(e)))return;
  const list=rows(e).sort(order),win=e.awards?.find(a=>a.type==='mvp')||e.circuitWinner;
  if(!list.length&&!win)return;
+<<<<<<< HEAD
  reward(list,win||list[0]);merge(acc.pool,list);
+=======
+ merge(acc.pool,list);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  acc.history.push({key:key(e),event:e.name,date:e.endDate,id:win?.playerId??list[0]?.id,name:win?.name,club:win?.teamId??list[0]?.club});
 }
 function close(s){
@@ -88,6 +105,7 @@ function close(s){
  (s.circuitAwards??={})[s.season]={closed};
 }
 module.exports={eligible,rows,order,summary,capture,preserve,close};
+<<<<<<< HEAD
 
 // Keep lightweight honours even when old event brackets are discarded.
 function honour(s,e){
@@ -117,3 +135,5 @@ function reward(list,win){
   p.score+=100*(placement+(String(win?.playerId??win?.id)===p.id?25:0));
  }
 }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

@@ -5,7 +5,10 @@
 (function () {
   'use strict';
   if (window.__overview) return;
+<<<<<<< HEAD
   const stored = (key) => { try { return localStorage.getItem(key) === '1'; } catch (e) { return false; } };
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const T = (text, vars) => (typeof tl === 'function' ? tl(text, vars) : text.replace(/\{(\w+)\}/g, (m, k) => (vars && vars[k] != null ? vars[k] : m)));
   const h = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
   const STATES = { on: 'On', off: 'Off', locked: 'Locked', ready: 'Ready' };
@@ -30,7 +33,10 @@
     const groups = data.groups.map((g) => group(T(g.title), g.rows.map((r) => line(T(r.name), T(r.detail), r.switchOn === undefined ? pill(r) : toggle(r.switchOn, 'career', r.id, T(r.name))))));
     if (screen) groups.push(group(T('Screen settings · this computer'), [
       line(T('Animations'), T('The motion the Modifier adds. The game’s own is left alone.'), toggle(screen.animations, 'screen', 'ux-animations', T('Animations'))),
+<<<<<<< HEAD
       line('Menu sound', 'Play separate sounds for select and back.', toggle(!stored('cr9-muted'), 'sound', 'menu-sound', 'Menu sound')),
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       line(T('Fast sim'), T('Sim match plays the whole series at once.'), toggle(screen.fast, 'screen', 'ux-fastsim', T('Fast sim')))]
       .concat(screen.music ? [line(T('Music bar style'), T('The look of the music bar in the top left corner.'), looks(screen.music))] : [])));
     return chips + '<div class="bc-main mo-scroll" tabindex="0">' + groups.join('') + '</div>';
@@ -39,7 +45,11 @@
   // the game's start menu: the Modifier's own tab beside "RL Career Hub" (its shape turned round, so the two lock together) and a settings button
   const door = (html) => html
     .replace(/<div class="pm-crumb">[\s\S]*?<\/div>/, (m) => '<div class="mo-crumbs">' + m + '<div class="pm-crumb mo-crumb">' + h(T('Modifier')) + '</div></div>')
+<<<<<<< HEAD
     .replace(/<button class="btn ghost" data-action="tab" data-tab="setup">[\s\S]*?<\/button>/, (m) => m + '<button type="button" class="btn ghost" data-mo="open">' + h(T('Modifier Settings')) + '</button>');
+=======
+    .replace(/<button class="btn ghost" data-action="tab" data-tab="setup">[\s\S]*?<\/button>/, (m) => m + '<button type="button" class="btn ghost" data-mo="open">' + h(T('Modifier Settings')) + '</button><button type="button" class="btn ghost" data-depth="log">Devlog</button>');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 
   window.__overview = { body, door };
 
@@ -58,7 +68,11 @@
     '.mo-foot{display:flex;flex:none;align-items:center;justify-content:flex-end;gap:12px;padding:16px 28px;background:var(--bc-panel);border-top:1px solid var(--bc-line)}.mo-foot span{margin-right:auto;font-size:13px;color:var(--bc-dim)}.mo-done{height:44px;padding:0 28px;border:0;border-radius:12px;background:var(--bc-acc);color:var(--bc-bg);font:inherit;font-size:15px;font-weight:700;letter-spacing:.02em;cursor:pointer}';
   document.head.appendChild(css);
 
+<<<<<<< HEAD
 
+=======
+  const stored = (key) => { try { return localStorage.getItem(key) === '1'; } catch (e) { return false; } };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const music = () => { const m = window.__btierMusic; return m ? { style: m.style(), styles: m.styles() } : null; };
   const screen = () => (window.__uxFastSim ? { fast: stored('uxFastSim'), animations: !stored('btier-recap-still'), music: music() } : null);
   const send = (message) => window.hub.placeBet({ kind: 'uxo:' + JSON.stringify(message), ref: 0, teamId: 0, stake: 0 });
@@ -100,7 +114,10 @@
     e.preventDefault(); e.stopImmediatePropagation();
     const { mo, id } = b.dataset;
     if (mo === 'open') return void open();
+<<<<<<< HEAD
     if (mo === 'sound') { localStorage.setItem('cr9-muted', stored('cr9-muted')?'0':'1'); return void draw(); }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (mo === 'music') { window.__btierMusic.setStyle(id); return void draw(); }
     if (mo === 'screen') { // the owner of the setting handles it, as if its own menu row were pressed
       const press = document.createElement('button'); press.type = 'button'; press.dataset.action = id; press.hidden = true;

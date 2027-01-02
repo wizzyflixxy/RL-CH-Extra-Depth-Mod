@@ -71,7 +71,10 @@ function record(s,e,slot,f){
      }
    });
  });
+<<<<<<< HEAD
  return true;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 }
 function finish(s,e,batch=false){
  const d=s.depth4;if(!d||!e.depthStats)return;
@@ -295,6 +298,7 @@ function monthlyField(s,e,def,byId,rand=Math.random){
   picks:selected.map(r=>[r.id,r.pot,r.rank,slots.get(r.id)])};
  return order.map(r=>r.id);
 }
+<<<<<<< HEAD
 Object.assign(module.exports,{circuitRound,coefficient,monthlyField,monthlyPots,potOdds});
 
 // Same eligibility boundaries as the monthly draw. Invite slots follow the world's LAN definition.
@@ -337,3 +341,6 @@ function applyInvites(s,plan){
  }
 }
 Object.assign(module.exports,{nextInvites,applyInvites});
+=======
+Object.assign(module.exports,{coefficient,monthlyField,monthlyPots,potOdds});
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

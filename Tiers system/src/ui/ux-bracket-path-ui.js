@@ -110,7 +110,11 @@
     const at = new Map(p.boxes.map((b) => [b.id, b]));
     const lines = p.boxes.flatMap((b) => b.links.map((from) => '<path d="' + wire(at.get(from), b) + '"/>')).join('');
     const way = p.steps.slice(1).map((s, i) => '<path class="bpath-way" data-to="' + s.id + '" pathLength="1" d="' + wire(at.get(p.steps[i].id), at.get(s.id)) + '"/>').join('');
+<<<<<<< HEAD
     const side = (s) => '<div class="bpath-side' + (s.won ? ' win' : '') + (s.id === me ? ' me' : '') + '">' + (club(s.id) && typeof crest === 'function' ? (window.__crTeamMark?.(club(s.id))||crest(club(s.id), 'small')) : '') + '<span>' + h(nameOf(s.id)) + '</span><b>' + (s.score == null ? '&ndash;' : s.score) + '</b></div>';
+=======
+    const side = (s) => '<div class="bpath-side' + (s.won ? ' win' : '') + (s.id === me ? ' me' : '') + '">' + (club(s.id) && typeof crest === 'function' ? crest(club(s.id), 'small') : '') + '<span>' + h(nameOf(s.id)) + '</span><b>' + (s.score == null ? '&ndash;' : s.score) + '</b></div>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return '<svg width="' + p.width + '" height="' + p.height + '">' + lines + way + '</svg>' + p.heads.map((x) => '<div class="bpath-h" style="left:' + x.x + 'px">' + h(T(x.text, { g: x.g })) + '</div>').join('') +
       p.boxes.map((b) => '<div class="bpath-box' + (b.mine ? ' mine' : '') + '" data-id="' + h(b.id) + '" style="left:' + b.x + 'px;top:' + b.y + 'px"><small>' + h(T(b.round)) + '</small>' + b.sides.map(side).join('') + '</div>').join('');
   }

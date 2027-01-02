@@ -4,9 +4,13 @@ const row=name=>{
  const list=Object.hasOwn(db,name)?db[name]:null;
  return name==='Twisted Minds'&&list?.Ghaazi?{...list,Ghaazi511:list.Ghaazi}:list;
 };
+<<<<<<< HEAD
 // Previous 04.9 roster values for one-time save compatibility.
 const rexPrevious = Object.freeze({ CatalysmForehead: 69, 'platoon-peaky464': 35, jhdr: 64, 'Oh Win': 50 });
 const clamp=n=>Math.min(200,Math.max(1,n));
+=======
+const clamp=n=>Math.min(99,Math.max(20,n));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 function club(t){
  const list=row(t.origName)||row(t.name);
  if(!list||!Array.isArray(t.players))return t;
@@ -22,7 +26,11 @@ function prepare(pool){
  if(!pool.real.__kickoffSplit)return pool;
  return {...pool,real:{...pool.real,regions:pool.real.regions.map(r=>({...r,teams:r.teams.map(club)}))},reserve:pool.reserve.map(club)};
 }
+<<<<<<< HEAD
 const fields=['rating','ratingExact','potential'],markers=['koLan2027','koLanBalance2','koForm26','circuit43','circuitRex49'];
+=======
+const fields=['rating','ratingExact','potential'],markers=['koLan2027','koLanBalance2','koForm26','circuit43'];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const pick=(p,ks)=>Object.fromEntries(ks.filter(k=>p[k]!==undefined).map(k=>[k,p[k]]));
 function apply(s,manual=false){
  if(s.circuit43)return {ok:false,error:'Global ratings already applied.'};
@@ -56,7 +64,10 @@ function apply(s,manual=false){
  }
  if(manual)changes.forEach(([p],i)=>s.depthRatingsBackup.rows[i].after=pick(p,fields));
  s.circuit43=changes.length;
+<<<<<<< HEAD
  s.circuitRex49=true;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  return {ok:true,count:changes.length};
 }
 function install(engine){
@@ -68,6 +79,7 @@ function install(engine){
   const orig=model.carFor;
   model.carFor=function(p){
    const car=orig.apply(this,arguments);
+<<<<<<< HEAD
    // Preserve the original scale through 99. The beta maps one high OVR
    // point to roughly 0.5 bot points. Extend the simulator past stock bot limits.
    if(p?.rating>99 && Number.isFinite(arguments[1]) && Number.isFinite(car?.theta)){
@@ -80,6 +92,10 @@ function install(engine){
    }
    if(p?.rating<40&&Number.isFinite(car?.theta)){
     const gap=Math.min(20,Math.max(0,40-(20+(p.rating-1)*20/39)-(p.form||0)));
+=======
+   if(p?.rating<40&&Number.isFinite(car?.theta)){
+    const gap=Math.min(20,Math.max(0,40-p.rating-(p.form||0)));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return {...car,theta:car.theta-gap*0.022};
    }
    return car;
@@ -93,12 +109,17 @@ function install(engine){
   let gap=0;
   for(const id of ids){
    const p=engine.playerById(s,id);
+<<<<<<< HEAD
    if(p?.rating<40)gap+=Math.max(0,40-(20+(p.rating-1)*20/39)-(p.form||0));
+=======
+   if(p?.rating<40)gap+=Math.max(0,40-p.rating-(p.form||0));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
   return base-gap/ids.length;
  };
 }
 module.exports={apply,prepare,club,install};
+<<<<<<< HEAD
 function updateRexSave(s){
  if(!s?.circuit43||s.circuitRex49||!Array.isArray(s.teams)||!Array.isArray(s.players))return;
  const club=s.teams.find(t=>t.name==='Rex Esports'&&!t.nation&&!t.national&&!t.duelSide);
@@ -115,6 +136,8 @@ function updateRexSave(s){
  s.circuitRex49=true;
 }
 
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 // Wrap the base engine before training, fatigue and ranked work are added.
 // Beta.38 shiftRating can discard the raw delta at its hard-coded floor.
 // Preserve the previous fractional value on that exact reset.
@@ -122,21 +145,34 @@ function guard(engine){
  for(const op of ['advance','startNextSeason','migrateState']){
   const original=engine[op];if(typeof original!=='function')continue;
   engine[op]=function(s){
+<<<<<<< HEAD
    if(op!=='migrateState')updateRexSave(s);
    if(!s?.circuit43||!s.players)return original.apply(this,arguments);
    const under=[];
    for(const p of s.players)if(p.rating<40)under.push(p,p.ratingExact??p.rating,p.rating);
    let result;
    try{result=original.apply(this,arguments);return result}
+=======
+   if(!s?.circuit43||!s.players)return original.apply(this,arguments);
+   const under=[];
+   for(const p of s.players)if(p.rating<40)under.push(p,p.ratingExact??p.rating,p.rating);
+   try{return original.apply(this,arguments)}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    finally{
     for(let i=0;i<under.length;i+=3){
      const p=under[i],prior=under[i+1];
      if(p.rating===40&&p.ratingExact===40&&prior<40){
       p.rating=under[i+2];p.ratingExact=prior;
+<<<<<<< HEAD
      }else if(p.rating===40&&p.ratingExact<40)p.rating=Math.max(1,Math.floor(p.ratingExact));
      if(p.rating<1){p.rating=1;p.ratingExact=1}
     }
     if(op==='migrateState')updateRexSave(result?.players?result:s);
+=======
+     }else if(p.rating===40&&p.ratingExact<40)p.rating=Math.max(20,Math.floor(p.ratingExact));
+     if(p.rating<20){p.rating=20;p.ratingExact=20}
+    }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    }
   };
  }

@@ -1,4 +1,5 @@
 Latest engine calls in milliseconds. Excludes UI and disk saves.
+<<<<<<< HEAD
 Days 1 | Engine 371 | Ranked 291 | Other engine 80 | standard searches
 Days 1 | Engine 264 | Ranked 211 | Other engine 53 | standard searches
 Days 1 | Engine 228 | Ranked 187 | Other engine 42 | standard searches
@@ -23,3 +24,29 @@ Days 1 | Engine 214 | Ranked 184 | Other engine 31 | standard searches
 Days 1 | Engine 230 | Ranked 184 | Other engine 46 | standard searches
 Days 1 | Engine 227 | Ranked 191 | Other engine 36 | standard searches
 Days 1 | Engine 804 | Ranked 198 | Other engine 606 | standard searches
+=======
+Days 0 | Engine 18 | Ranked 0 | Other engine 18 | ID hits 8 | scans 1 | other 0
+Days 1 | Engine 265 | Ranked 59 | Other engine 206 | ID hits 111099 | scans 285 | other 0
+Days 0 | Engine 19 | Ranked 0 | Other engine 19 | ID hits 8 | scans 1 | other 0
+Days 0 | Engine 15 | Ranked 0 | Other engine 15 | ID hits 8 | scans 1 | other 0
+Days 1 | Engine 289 | Ranked 181 | Other engine 109 | ID hits 9283 | scans 3 | other 0
+Days 1 | Engine 197 | Ranked 104 | Other engine 93 | ID hits 9274 | scans 3 | other 0
+Days 1 | Engine 180 | Ranked 93 | Other engine 87 | ID hits 9274 | scans 3 | other 0
+Days 1 | Engine 273 | Ranked 159 | Other engine 114 | ID hits 9279 | scans 3 | other 0
+Days 1 | Engine 328 | Ranked 127 | Other engine 201 | ID hits 64097 | scans 260 | other 0
+Days 0 | Engine 17 | Ranked 0 | Other engine 17 | ID hits 8 | scans 1 | other 0
+Days 1 | Engine 244 | Ranked 123 | Other engine 121 | ID hits 20524 | scans 41 | other 0
+Days 1 | Engine 275 | Ranked 132 | Other engine 143 | ID hits 49418 | scans 18 | other 3
+Days 0 | Engine 15 | Ranked 0 | Other engine 15 | ID hits 8 | scans 1 | other 0
+Days 1 | Engine 225 | Ranked 111 | Other engine 114 | ID hits 9345 | scans 3 | other 0
+Days 1 | Engine 215 | Ranked 113 | Other engine 102 | ID hits 9328 | scans 3 | other 0
+Days 1 | Engine 246 | Ranked 136 | Other engine 110 | ID hits 9322 | scans 3 | other 0
+Days 1 | Engine 258 | Ranked 127 | Other engine 132 | ID hits 49032 | scans 4 | other 0
+Days 1 | Engine 235 | Ranked 128 | Other engine 107 | ID hits 9350 | scans 3 | other 0
+Days 1 | Engine 329 | Ranked 123 | Other engine 206 | ID hits 69853 | scans 433 | other 1
+Days 1 | Engine 241 | Ranked 115 | Other engine 126 | ID hits 43888 | scans 4 | other 0
+Days 1 | Engine 198 | Ranked 105 | Other engine 93 | ID hits 9371 | scans 3 | other 0
+Days 1 | Engine 257 | Ranked 143 | Other engine 114 | ID hits 9370 | scans 3 | other 0
+Days 1 | Engine 235 | Ranked 123 | Other engine 112 | ID hits 9374 | scans 3 | other 0
+Days 1 | Engine 254 | Ranked 122 | Other engine 132 | ID hits 49115 | scans 4 | other 0
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

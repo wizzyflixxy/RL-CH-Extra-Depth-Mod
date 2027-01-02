@@ -37,7 +37,11 @@
   }
   const enabled = c => c.uxWatchCustom ?? (!!c.customTournaments && c.mode!=='player');
   const due=(c,f)=>f.ctId!=null&&f.date<=c.currentDate&&(window.__depth?.held(c,f)??true);
+<<<<<<< HEAD
   const customWaiting = (c) => c.mode !== 'player' && watchCandidates(c).some((f) => due(c,f));
+=======
+  const customWaiting = (c) => watchCandidates(c).some((f) => due(c,f));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if (typeof homeHtml === 'function') {
     const originalHome = homeHtml;
     homeHtml = function () { // eslint-disable-line no-global-assign
@@ -51,7 +55,11 @@
   function watchPanel(c) {
     const choices = watchCandidates(c);
     const customMode = state.watchCustom == null ? enabled(c) : state.watchCustom;
+<<<<<<< HEAD
     const waiting = c.mode !== 'player' && choices.some(f=>f.ctId!=null && f.date<=c.currentDate);
+=======
+    const waiting = choices.some(f=>f.ctId!=null && f.date<=c.currentDate);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const teamsById=new Map((c.teams||[]).map(t=>[String(t.id),t]));
     const names=new Map((c.customTournaments?.events||[]).map(e=>[String(e.id),e.name]));
     if (!state.watchOverride) state.watchFixtureId = c.uxWatchFixtureId == null ? null : c.uxWatchFixtureId;
@@ -78,11 +86,17 @@
       ? '<button type="button" class="btn primary" data-action="ux-watch-live" data-id="' + esc(queued.id) + '">' + T('Watch live') + '</button>'
       : '';
     const notice = state.watchNotice ? '<p class="ut-watch-status">' + esc(state.watchNotice) + '</p>' : '';
+<<<<<<< HEAD
     return '<section class="ut-watch"><details class="c44-watch"'+(waiting||state.watchNotice||state.watchFixtureId!=null||state.openWatch?' open':'')+'><summary>' + T('Watch a match') + '<span class="ut-mode">'+(customMode ? (c.mode === 'player' ? 'Match previews' : 'Manual · '+choices.filter(f=>due(c,f)).length+' due') : 'Automatic')+'</span></summary><p class="ut-note">' +
       T('Choose an unplayed 3v3 match between other clubs. Live watching requires the community bots.') + '</p>' +
       '<p class="ut-note">' + T(c.mode === 'player'
         ? 'Custom watch mode previews eligible 3v3 matches up to one day early. Queue a match to stop on its date and choose Watch live.'
         : 'Custom watch mode shows eligible 3v3 pairings up to one day early and pauses on matchday. Queue a match, then choose Watch live when it is due.') + '</p>' +
+=======
+    return '<section class="ut-watch"><details class="c44-watch"'+(waiting||state.watchNotice||state.watchFixtureId!=null||state.openWatch?' open':'')+'><summary>' + T('Watch a match') + '<span class="ut-mode">'+(customMode?'Manual · '+choices.filter(f=>due(c,f)).length+' due':'Automatic')+'</span></summary><p class="ut-note">' +
+      T('Choose an unplayed 3v3 match between other clubs. Live watching requires the community bots.') + '</p>' +
+      '<p class="ut-note">' + T('Custom watch mode shows eligible 3v3 pairings up to one day early and pauses on matchday. Queue a match, then choose Watch live when it is due.') + '</p>' +
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       select + '<div class="ut-watch-actions"><button type="button" class="btn primary" data-ut-watch-queue' +
       (selected ? '' : ' disabled') + '>' + T('Queue match') + '</button>' +
       (state.watchFixtureId != null ? '<button type="button" class="btn ghost" data-ut-watch-clear>' + T('Clear queued match') + '</button>' : '') +
@@ -90,7 +104,11 @@
       T(customMode ? 'Turn off custom watch mode' : 'Turn on custom watch mode') + '</button>' +
       (customMode && waiting ? '<button type="button" class="btn ghost" data-ut-watch-simulate>' + T('Simulate other available custom matches') + '</button>' : '') +
       '</div>' + (customMode && waiting ? '<p class="ut-watch-status">' + T('Custom tournament matches are paused. Queue one to watch, or simulate the remaining matches to continue.') + '</p>' : '') +
+<<<<<<< HEAD
       queuedInfo + notice + '</details><div class="c44-actions"><button type="button" class="btn ghost" data-desk>Match Centre</button>   ' + (c.depthRatingsBackup&&c.depthRatingsBackup.date===c.currentDate?'<button type="button" class="btn ghost" data-depth-undo>Undo rating update</button>':'') + (!c.circuit43&&c.customTournaments?.defs?.some(x=>x.name==='EU - Kick Off Open')?'<button type="button" class="btn ghost" data-lan-update>'+(c.koForm26?'Apply 04.8 global ratings':'Apply prior LAN baseline')+'</button>':'') + '</div></section>';
+=======
+      queuedInfo + notice + '</details><div class="c44-actions"><button type="button" class="btn ghost" data-desk>Match Centre</button> <button type="button" class="btn ghost" data-depth="log">Devlog</button> <button type="button" class="btn ghost" data-depth="archive">Archived odds</button> ' + (c.depthRatingsBackup&&c.depthRatingsBackup.date===c.currentDate?'<button type="button" class="btn ghost" data-depth-undo>Undo rating update</button>':'') + (!c.circuit43&&c.customTournaments?.defs?.some(x=>x.name==='EU - Kick Off Open')?'<button type="button" class="btn ghost" data-lan-update>'+(c.koForm26?'Apply 04.3 global ratings':'Apply prior LAN baseline')+'</button>':'') + '</div></section>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
   document.addEventListener?.('toggle',ev=>{if(ev.target.classList?.contains('c44-watch'))state.openWatch=ev.target.open;},true);
   function entries(c) {
@@ -285,8 +303,13 @@
       (chosen ? (chosen.kind==='custom' && chosen.event.plan ? '' : '<h2>' + esc(chosen.event.name) + (chosen.region ? ' · ' + esc(regionName(chosen.region)) : '') + '</h2>') + details(chosen, c) : '<p class="ut-note">' + T('No tournaments are available.') + '</p>');
   }
   const season = BIG_LISTS.season, tabs = season.tabs, renderSeason = season.render;
+<<<<<<< HEAD
   season.tabs = function () { if(!window.__circuitAwards?.circuit(C()))return tabs.apply(this,arguments).concat([['utournaments','Tournaments']]);leagueView='utournaments';return [['utournaments','Tournaments']]; };
   season.render = function () { if(leagueView!=='utournaments'&&!window.__circuitAwards?.circuit(C()))return renderSeason.apply(this,arguments);leagueView='utournaments';return browser(); };
+=======
+  season.tabs = function () { return tabs.apply(this, arguments).concat([['utournaments', 'Tournaments']]); };
+  season.render = function () { return leagueView === 'utournaments' ? browser() : renderSeason.apply(this, arguments); };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if (typeof leagueBodyHtml === 'function') {
     const original = leagueBodyHtml;
     leagueBodyHtml = function () { return leagueView === 'utournaments' ? browser() : original.apply(this, arguments); }; // eslint-disable-line no-global-assign
@@ -386,7 +409,11 @@
     }
     if(target.closest('[data-lan-update]')){
       event.preventDefault();event.stopImmediatePropagation();
+<<<<<<< HEAD
       if(window.confirm(C().koForm26?'Back up first. Apply 04.8 changes to players still at their original clubs? Development is retained within 1–200. Same-day undo is available.':'Back up first. Apply the previous LAN baseline before upgrading to 04.8?'))submitWatch({a:'lan-ratings'});
+=======
+      if(window.confirm(C().koForm26?'Back up first. Apply 04.3 changes to players still at their original clubs? Development is retained within 20–99. Same-day undo is available.':'Back up first. Apply the previous LAN baseline before upgrading to 04.3?'))submitWatch({a:'lan-ratings'});
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       return;
     }
     const watch = target.closest('[data-action="ux-watch-live"]');

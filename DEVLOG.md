@@ -1,9 +1,12 @@
+<<<<<<< HEAD
 # 2 January 2027
 
 ## 04.7 | Player Career calendar hotfix
 
 Fixed a crash while loading Player Career after the first fixtures appeared in a replacement event. The transfer screen now reads season dates from the retained calendar and handles older saves with no mid-season round.
 
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 # 26 December 2026
 ## 01 | Arena and player form
 Introduced graphite menus and red navigation. Reviewed all 72 Kick-Off LAN starters and rated Vatira 99.
@@ -64,6 +67,7 @@ Protected unfinished series during advance and improved overlay reconnection bet
 
 ## 04.6 DevTest L5 | Season calendar
 Restored the month grid on the Season tab. Week rows fit the available space, including six-week months. Month arrows and Today stay visible.
+<<<<<<< HEAD
 
 ## 04.6 DevTest L6 | Advance and Simulate Ahead
 Faster player and team lookups, ranked matchmaking and calendar batches. Parallel mode scales to two background workers when available. Full ranked volume stays on. Simulation estimates wait for seven days of progress.
@@ -243,3 +247,5 @@ the club. Earned growth carries forward. User-created players retain their ratin
 ## Upcoming
 
 - Organisation replacements and rare disbanding once the game can bring in a replacement. Includes the proposed 200-organisation shortlist and new-brand recruitment.
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

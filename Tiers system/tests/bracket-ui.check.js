@@ -39,7 +39,11 @@ const c={missing:require('../src/engine/question-mark.json'),userTeamId:0,teams,
  const v=q('.view');
  const box=await v.boundingBox();
  await p.mouse.move(box.x+750,box.y+245);await p.mouse.down();await p.mouse.move(box.x+240,box.y+32,{steps:10});await p.mouse.up();
+<<<<<<< HEAD
  assert(await v.evaluate(x=>x.scrollWidth>x.clientWidth&&x.scrollLeft>=Math.min(300,x.scrollWidth-x.clientWidth)-1&&x.scrollTop>100));assert.equal(await q('dialog[open]').count(),0);
+=======
+ assert(await v.evaluate(x=>x.scrollLeft>300&&x.scrollTop>100));assert.equal(await q('dialog[open]').count(),0);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  await q('[data-act=lower]').click();await q('[data-act=expand]').click();await q('[data-act=out]').click();
  let t=teams[fixtures[275].homeId];
  await input.fill(t.name);await input.press('Enter');

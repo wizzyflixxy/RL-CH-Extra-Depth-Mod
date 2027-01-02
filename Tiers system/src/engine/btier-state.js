@@ -438,7 +438,11 @@ function wrapEngine(engine, opts = {}) {
   // unified 64-team pool for new careers; off until the later phases of UNIFIED64_PLAN.md exist
   if (opts.u64) safe('orgless + board', () => require('./u64-club').install(engine, { log })); // inside the pool's day-by-day advance
   if (opts.u64) safe('unified pool', () => require('./u64-pool').install(engine, { withExtraA, pinRatings, tierBBudget, tierBWorth, gamePreview: game.clubPreview }, { log, reserve }));
+<<<<<<< HEAD
   // Organisation exits and replacements are deferred together.
+=======
+  if (opts.u64) safe('organisation market', () => require('./u64-market').install(engine, { log })); // outside the pool: it moves clubs after the season change is complete
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   safe('academy', () => academy.wrap(engine, log));
   safe('retired players', () => parkRetired(engine)); // outside the wrappers above; a Normal Player Career steps past it (below)
   engine.__btier = true;
@@ -459,7 +463,11 @@ function wrapEngine(engine, opts = {}) {
     if (typeof own !== 'function' || mod === own || k === 'clubPreview' || k === 'messageNeedsYou') continue;
     engine[k] = function playerCareerPlain(a, kind) {
       const inboxOnly = k === 'placeBet' && typeof kind === 'string' && kind.indexOf('uxc:{"a":"inboxonly"') === 0;
+<<<<<<< HEAD
       const extended = k === 'generateLeague' && !!a && (a.extended || engine.playerExtended || (opts.u64 && (a.extended===false || engine.playerExtended===false || a.real?.__kickoffSplit)));
+=======
+      const extended = k === 'generateLeague' && !!a && (a.extended || engine.playerExtended);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       if (plain(a) && !inboxOnly && !extended && !hasWorldTournaments(a)) {
         if (k === 'placeBet' && typeof kind === 'string' && kind.indexOf('uxs:') === 0 && !gameScrims) return { ok: false, error: 'Scrims are unavailable.' };
         const scrim = gameScrims && scrimFunctions.has(k) && (a.uxScrims || k === 'placeBet' && typeof kind === 'string' && kind.indexOf('uxs:') === 0);
@@ -502,7 +510,10 @@ function wrapEngine(engine, opts = {}) {
   require('./global-ratings').install(engine);
   require('./world-rosters').install(engine);
   require('./ux-contract-renewals').install(engine);
+<<<<<<< HEAD
   safe('living world', () => require('./living-world').install(engine, log));
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   return engine;
 }
 

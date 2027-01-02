@@ -1,0 +1,76 @@
+MATCHDAY | Roster predictions
+Each drawn team shows its current starting OVR. Click a custom series for
+the players, a single-game win estimate and the best-of series estimate.
+The percentage on the bracket is for the series from 0-0. If only a
+single-game estimate is available it is marked "game".
+The selected active lineup takes priority. Vacancies go to the highest
+rated available players on the roster. A dash means not enough data.
+The model uses P(A) = 1 / (1 + 10^((OVR_B - OVR_A)/20)) per game, then
+the probability of taking a majority of the best-of at that game rate.
+Percentages display in the range 0.1 to 99.9. These are estimates based on
+current rosters, including for past results. No game outcomes are modified.
+
+WORLD EDITOR UPDATE | Region tabs now read EU Top 32 and EU 33+ across all seven regions.
+
+KICKOFF 2027  /  MATCHDAY
+Community mod for RL Career Hub
+
+NEW IN THIS ZIP
+01  Charcoal tournament screens with flat panels and square controls.
+02  Numbered stage header with tournament name, team count and stage title.
+03  Amber match actions and active tab underline.
+04  Higher contrast bracket connectors, score columns and winning scores.
+05  Green outline for a selected series, with no glow.
+06  Restyled season, region and tournament selectors and watch controls.
+07  Manual or Automatic status in the watch panel.
+08  Count of eligible custom matches due across tournaments in manual mode.
+09  Unplayed tab and scheduled series count for each drawn stage.
+10  Unplayed series ordered by date with teams, stage, round, date and BO.
+11  My team, Queued, Due now and Upcoming labels.
+12  Click an unplayed row to open the existing match options.
+13  Empty message when the stage has no scheduled unplayed series.
+14  Jump to pool selector on EU and NA split opens.
+15  Jump to round selector across bracket paths and groups.
+16  Completed series count for the stage.
+17  Warning in match details when custom watch mode is explicitly off.
+18  Confirmation before bulk simulation, with the estimated number of
+    affected series and a warning that it spans all custom tournaments.
+19  Search renders up to 40 suggestions at once and shows the total.
+20  Arrow key navigation stays inside the displayed search results.
+21  Switching bracket paths clears the previous search text and highlight.
+22  Updated offline preview with an unfinished Swiss and GSL series.
+23  Added tests for navigation, pending and queued matches, and cancelling
+    bulk simulation. No edits to the roster data, event rules or game engine.
+
+INCLUDED FROM THE EARLIER MOD
+- Full EU and NA data sets of 922 and 514 open entrants, plus seven EU
+  and five NA invited clubs. Top 32 in the main region, remaining clubs in B.
+- SAM and MENA imports, SSA Christmas Clash import and protected invitational
+  clubs. Pioneers keep Sweaty 74, tehqoz 71 and gunz 70. There are 36 SSA
+  challengers. Manager-tagged entries are absent from the bundled imports.
+- Club Championship calendar, Redirect Monthly and Frost Monthly.
+- EU and NA Kick Off and League Opens. Day 1 BO3 to top 256. Day 2 keeps
+  128 upper and 128 lower clubs. Lower round 5 is BO3. BO5 begins at 192.
+  The Swiss draw receives 16 unbeaten and 16 one-loss clubs.
+- Split Swiss, GSL and hybrid playoffs. Pool names are generated from
+  career draws. They can differ from historical start.gg assignments.
+- Upper and lower views, scroll and left-drag, zoom, expand, current round,
+  My team, previous/next team series, partial search, live suggestions,
+  automatic navigation for unique hits and No results found.
+- Swiss opponent logos and score badges, green wins and red losses.
+  W-L and differential, detailed collapsible results and series details.
+- GSL group tabs, UBQF, UBSF, LBQF, LBSF and four qualification slots
+  per eight-team group. Standings and detailed results.
+- Custom watch mode, matchday pauses, one queued match, Watch live for
+  eligible other-club 3v3 fixtures with community bots. Use normal controls
+  for your own team. Previously completed matches cannot be watched.
+- Parallel AI ranked processing and single-thread fallback. Light-ranked
+  option. Browser renders visible bracket cards plus a small margin.
+- Logo downloader, cache, personal image overrides, standard missing-logo
+  fallback, Detect Esports, Next2Nu and Team Vision artwork. Pirate Token
+  uses the default missing-logo graphic. Full-size art depends on availability.
+
+COMING SOON  /  Not included
+Arabic Monthly
+APAC roster update
+OCE roster update

@@ -24,12 +24,16 @@ const step = (st, rand) => { const r = engine.advance(st, rand, 'day'); if (r.st
   const { st, rand } = start(eu[19].name, 123);
   for (let i = 0; i < 800; i++) { if (step(st, rand).stopped === 'season-end' || st.sacked) break; }
   assert(!st.sacked, 'not sacked in season 1'); assert.strictEqual(st.uxManager.honey, 2, 'protected for two seasons');
+<<<<<<< HEAD
   // A seed no longer guarantees a dismissal. Exercise that branch explicitly.
   const fired = start(eu[19].name,123);
   step(fired.st,fired.rand);
   fired.st.sacked=true; fired.st.boardPressure=10;
   step(fired.st,fired.rand);
   assert(!fired.st.sacked && fired.st.inbox.some(m=>/one more chance/.test(m.title)), 'warning instead of dismissal');
+=======
+  assert(st.inbox.some((m) => /one more chance/.test(m.title)), 'warning instead of dismissal');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   engine.startNextSeason(st, rand); assert(!st.sacked, 'not sacked at the rollover either');
   const late = JSON.parse(JSON.stringify(st)); delete late.uxManager; late.season = 4; engine.uxManager.tick(late);
   assert.strictEqual(late.uxManager.honey, undefined, 'no protection for a career that is already running');
@@ -42,6 +46,7 @@ const step = (st, rand) => { const r = engine.advance(st, rand, 'day'); if (r.st
     step(st, rand); assert(st.uxManager.worst, 'the lowest club is among the worst');
     let open = null; for (let i = 0; i < 200 && !open; i++) { step(st, rand); open = st.events.find((e) => e.kind === 'open' && e.stage === 'done'); }
     step(st, rand);
+<<<<<<< HEAD
     const x = open.standings.find((q) => q.teamId === st.userTeamId);
     assert(x && x.swiss, 'test club exited in Swiss');
     // Exercise both boundary cases with a controlled placement. The seeded
@@ -49,6 +54,9 @@ const step = (st, rand) => { const r = engine.advance(st, rand, 'day'); if (r.st
     const other=open.standings.find(q=>q.placement===place);
     if(other)other.placement=x.placement;
     x.placement=place;
+=======
+    const x = open.standings.find((q) => q.teamId === st.userTeamId); assert(x && x.swiss && x.placement === place, 'out of the Swiss at ' + place + ', got ' + (x && x.placement));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const bd = engine.boardDetail(st), row = bd.domestic.splits.flatMap((s) => s.rows).find((r) => r.name === open.name);
     assert.strictEqual(bd.domestic.target, 22); assert.strictEqual(row.place, place, 'real place shown'); assert.strictEqual(row.met, met, 'met = place <= 22');
     assert.strictEqual(x.placement, place, 'the real place is back after the call');

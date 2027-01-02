@@ -1,0 +1,6 @@
+04.6 DevTest L1 incremental update for Studio Scoreboard or DevTest Devlog
+For this smaller ZIP, use these steps instead of the full release extraction instructions.
+Close Career Hub and Rocket League. Back up your save and copy your existing mod folder.
+Extract this ZIP into the copy containing Play-Circuit-46.cmd. Merge folders and replace duplicates.
+Launch Play-Circuit-46.cmd there and check for DevTest L1 and LOGOS 80/80.
+Keep your save and shared logo cache. No world reimport needed.

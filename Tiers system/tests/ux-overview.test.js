@@ -27,7 +27,11 @@ assert(/Majors won 0\/2, Opens won 0\/5/.test(r.facilities.detail) && r.faciliti
 assert(/Arena level 2/.test(r.circuit.detail) && /of 20 needed/.test(r.jobs.detail) && /Major Top 8/.test(r.academy.detail));
 assert(r.invitationals.state === 'ready' || /followers \(now/.test(r.invitationals.detail), r.invitationals.detail);
 assert.deepStrictEqual([r.market.switchOn, r.deals.switchOn, r.betting.switchOn, r.y.switchOn], [true, true, true, undefined]);
+<<<<<<< HEAD
 assert(status(s).modes.some(([n, v]) => n === 'Career' && v === 'Manager, Regional clubs'));
+=======
+assert(status(s).modes.some(([n, v]) => n === 'Career' && v === 'Manager, 64 clubs per region'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 
 // ---------- switches ----------
 set(s, 'market', false);
@@ -107,6 +111,9 @@ assert.strictEqual(window.__overview.door('<div class="pre"></div>'), '<div clas
 assert(!window.__overview.body({ modes: [], groups: [] }, { fast: false, animations: true }).includes('mo-chips'), 'no career, no career chips');
 assert.deepStrictEqual(logs.filter((m) => /failed|ux-overview:/.test(m) && !/not json/.test(m)).slice(0, 3), []); // the one bad request above is logged on purpose
 console.log('ux-overview: ok');
+<<<<<<< HEAD
 
 assert(window.__overview.body({modes:[],groups:[]},{fast:false,animations:true}).includes('Menu sound'));
 assert(!door.includes('Devlog'));
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

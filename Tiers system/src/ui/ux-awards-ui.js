@@ -262,6 +262,7 @@
     const tabs = '<div class="ptabs">' + (window.__cabinet ? [['cabinet', 'Trophy cabinet']] : []).concat([['mvp', 'Tournament MVPs'], ['poty', 'Player of the Year']]).map(([k, n]) => '<button type="button" class="ptab' + ((awTab === 'cabinet' && !window.__cabinet ? 'mvp' : awTab) === k ? ' active' : '') + '" data-action="ux-awards-tab" data-tab="' + k + '">' + esc(tl(n)) + '</button>').join('') + '</div>';
     let body;
     const view = awTab === 'cabinet' && !window.__cabinet ? 'mvp' : awTab;
+<<<<<<< HEAD
     const A=window.__circuitAwards;
     if(A?.circuit(c)){
       const team=c.teams.find(t=>t.id===c.userTeamId),records=A.honours(c),won=records.filter(h=>h.champion===c.userTeamId);
@@ -292,6 +293,8 @@
       }
       return '<div class="history-page r9-room">'+tabs+'<div class="history-body" tabindex="0"><h2>'+esc(label)+'</h2>'+content+'</div></div>';
     }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (view === 'cabinet') body = '<div class="tc-mount"></div>'; // filled by ux-cabinet-ui.js
     else if (view === 'poty') {
       const rows = (u.poty || []).slice().reverse().map((x) => '<tr' + (mine(x) ? ' class="me"' : '') + '><td class="l">' + esc(tl('Season {n}', { n: x.season })) + '</td><td class="l"><b>' + esc(x.name) + '</b></td><td class="l">' + esc(x.teamName) + '</td><td>' + x.score + '</td></tr>').join('');

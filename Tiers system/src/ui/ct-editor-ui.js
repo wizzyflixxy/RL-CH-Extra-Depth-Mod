@@ -152,8 +152,12 @@
     });
     if (!t.repeat) t.defending = 0;
   }
+<<<<<<< HEAD
   let renderCache=null;
   const checked = () => renderCache ? (renderCache.validation ??= F.cleanTournaments(list())) : F.cleanTournaments(list());
+=======
+  const checked = () => F.cleanTournaments(list());
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   // things that stop the tournament from being played
   const errorsOf = (t, c = checked()) => { const i = list().indexOf(t), own = c.tournaments[i]; return own ? c.errors.filter((m) => m.startsWith((own.name || own.id) + ': ')).map((m) => m.slice((own.name || own.id).length + 2)) : []; };
   // things worth knowing that are allowed
@@ -724,9 +728,13 @@
   const tabText = () => { const n = list().length + disabledBase().length; return 'Tournaments' + (n ? ' <span class="wed-count">' + n + '</span>' : ''); };
   const edHtml = worldEdHtml, left = wLeftHtml, right = wRightHtml;
   worldEdHtml = function () { // eslint-disable-line no-global-assign
+<<<<<<< HEAD
     renderCache={};
     try {return edHtml.apply(this, arguments).replace('class="pre wed"', wTab === 'tournaments' ? 'class="pre wed tn-page"' : 'class="pre wed"').replace('</div><div id="w-status"', '<button class="wed-tab' + (wTab === 'tournaments' ? ' on' : '') + '" data-tn="tab">' + tabText() + '</button></div><div id="w-status"');
     } finally {renderCache=null;}
+=======
+    return edHtml.apply(this, arguments).replace('class="pre wed"', wTab === 'tournaments' ? 'class="pre wed tn-page"' : 'class="pre wed"').replace('</div><div id="w-status"', '<button class="wed-tab' + (wTab === 'tournaments' ? ' on' : '') + '" data-tn="tab">' + tabText() + '</button></div><div id="w-status"');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   };
   wLeftHtml = function () { return wTab === 'tournaments' ? leftHtml() : left.apply(this, arguments); }; // eslint-disable-line no-global-assign
   wRightHtml = function () { return wTab === 'tournaments' ? rightHtml() : right.apply(this, arguments); }; // eslint-disable-line no-global-assign

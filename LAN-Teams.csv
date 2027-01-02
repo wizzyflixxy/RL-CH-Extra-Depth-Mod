@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿Region,Club,Pool,Evidence,Result or band,Previous top 3,New top 3,Change,Players,Method,Roster in descending OVR
 EU,Gentle Mates,Active,Kick-Off LAN,1,98,199,101,3,LAN benchmark,Vatira 200 / zen 199 / Atow. 198
 EU,Team Vitality,Active,Kick-Off LAN,4,93,194,101,3,LAN benchmark,Oski 195 / nass 194 / diaz 193
@@ -23,3 +24,30 @@ MENA,Twisted Minds,Active,Kick-Off LAN,2,94.3,194,99.7,3,LAN benchmark,Nwpo 198 
 MENA,Team Vision,Active,Kick-Off LAN,9-12,84,175,91,4,LAN benchmark,Nush 178 / Trook 176 / ops 171 / Oss 165
 APAC,Wolves Esports,Active,Kick-Off LAN,17-24,74.7,157,82.3,3,LAN benchmark,Sphinx 163 / Catalysm 158 / Kevin 150
 SSA,Pioneers,Active,Kick-Off LAN,17-24,74,151,77,3,LAN benchmark,tehqoz 157 / gunz 151 / Sweaty 145
+=======
+﻿Region,Club,Pool,Evidence,Result or band,Old top 3,New top 3,Change,Players,Individual results matched
+EU,Gentle Mates,Active,Kick-Off LAN,1,97.3,98.0,0.7,3,3
+MENA,Twisted Minds,Active,Kick-Off LAN,2,91.7,94.3,2.6,3,3
+NA,Gen.G Mobil1 Racing,Active,Kick-Off LAN,3,90.7,93.3,2.6,3,3
+EU,Team Vitality,Active,Kick-Off LAN,4,93.7,93.0,-0.7,3,3
+SAM,FURIA,Active,Kick-Off LAN,5-6,88.0,89.0,1.0,3,3
+MENA,Team Falcons,Active,Kick-Off LAN,5-6,96.7,94.0,-2.7,4,3
+EU,Ninjas in Pyjamas,Active,Kick-Off LAN,7-8,87.0,87.0,0.0,3,2
+EU,Team Heretics,Active,Kick-Off LAN,7-8,85.0,85.7,0.7,3,0
+NA,FUT Esports,Active,Kick-Off LAN,9-12,90.3,86.3,-4.0,4,3
+NA,Shopify Rebellion,Active,Kick-Off LAN,9-12,94.0,88.7,-5.3,3,3
+NA,NRG,Active,Kick-Off LAN,9-12,87.0,84.7,-2.3,3,3
+MENA,Team Vision,Active,Kick-Off LAN,9-12,85.3,84.0,-1.3,4,0
+EU,All Gamers Global,Active,Kick-Off LAN,13-16,88.7,83.3,-5.4,3,2
+EU,Geekay Esports,Active,Kick-Off LAN,13-16,89.0,83.3,-5.7,4,2
+NA,M80,Active,Kick-Off LAN,13-16,88.0,82.3,-5.7,4,1
+SAM,PCS Stride,Active,Kick-Off LAN,13-16,85.0,80.7,-4.3,3,2
+EU,Man City Esports,Active,Kick-Off LAN,17-24,85.3,76.7,-8.6,3,1
+EU,Karmine Corp,Active,Kick-Off LAN,17-24,84.0,76.3,-7.7,3,1
+NA,Spacestation Gaming,Active,Kick-Off LAN,17-24,87.7,78.7,-9.0,3,2
+SAM,FaZe Clan,Active,Kick-Off LAN,17-24,84.3,76.3,-8.0,3,3
+OCE,PWR,Active,Kick-Off LAN,17-24,83.7,76.0,-7.7,3,1
+OCE,Wildcard,Active,Kick-Off LAN,17-24,84.3,76.0,-8.3,3,1
+APAC,Wolves Esports,Active,Kick-Off LAN,17-24,81.3,74.7,-6.6,3,3
+SSA,Pioneers,Active,Kick-Off LAN,17-24,80.0,74.0,-6.0,3,3
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

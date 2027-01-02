@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 C:\Users\Dani\Documents\TEST XII
 Build 04.7 | 81 / 81
+=======
+C:\Users\Dani\Documents\TEST XI\RLCH Circuit 04.6
+DevTest L5 | 80 / 80
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 BIG
 Rotation Station
 WLT Gaming
@@ -79,5 +84,9 @@ Ninjas in Pyjamas
 Spacestation Gaming
 FUT Esports
 FaZe Clan
+<<<<<<< HEAD
 Pioneers
 Wildcard
+=======
+Pioneers
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

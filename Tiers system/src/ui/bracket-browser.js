@@ -565,7 +565,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(242px,24vw,326px);mi
 .tag{height:36px;font-size:10px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;color:#c5d3df;letter-spacing:.5px;background:#101a27}
 .tag span,.clip{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tag i{white-space:nowrap;color:#97a9bb;font-style:normal}
 .card .row{height:53px;padding:0 13px;gap:10px;border-top:1px solid #ffffff0f}.row .clip{flex:1}.row strong{font-size:22px}
+<<<<<<< HEAD
 .emblem{flex:none;overflow:hidden;grid-template:100% / 100%;width:28px;height:28px;display:grid;place-items:center;background:#ffffff0b;font-size:11px;border-radius:4px}
+=======
+.emblem{width:28px;height:28px;display:grid;place-items:center;background:#ffffff0b;font-size:11px;border-radius:4px}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 .emblem img,.emblem>*{max-width:100%;max-height:100%;object-fit:contain}
 .focus{transform:scale(1.14);opacity:1;border:2px solid var(--tone);box-shadow:0 14px 36px #0009,0 0 30px #43dfbd16;z-index:2}
 .focus .tag{background:#070f18}.own{background:linear-gradient(100deg,#314459,#203249);box-shadow:inset 4px 0 var(--tone)}.focus .winner strong{color:#63f1c7}
@@ -596,7 +600,10 @@ window.__circuitRun=function(e,preferred){
  const name=id=>clubs.get(id)?.name||'Club '+id,html=id=>escape(name(id));
  const ids=[...byTeam.keys()].sort((a,b)=>name(a).localeCompare(name(b)));
  const host=document.createElement('div'),root=host.attachShadow({mode:'open'});
+<<<<<<< HEAD
  window.__crBadgeRoot?.(root);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  root.innerHTML='<style>'+runStyle+'</style><dialog aria-label="Tournament run"><header><span class="brand">Circuit &nbsp; / &nbsp; Club run</span><strong>'+escape(eventLabel(e.name))+'</strong><input type="search" placeholder="Find a club" aria-label="Filter clubs"><select aria-label="Choose club"></select><button data-do="close" aria-label="Close replay">✕</button></header><div class="meta"></div><main><div class="view"><div class="world"></div><div class="label"></div></div><aside></aside></main><footer><div class="tools"><button data-do="back" aria-label="Previous series">‹</button><button class="play" data-do="play">Pause</button><button data-do="next" aria-label="Next series">›</button></div><div class="track"></div><span class="count"></span><select aria-label="Playback speed" class="speed"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></footer></dialog>';
  const q=s=>root.querySelector(s),dialog=q('dialog'),picker=q('header select'),filter=q('input'),view=q('.view'),world=q('.world');
  const feeds=routes(c,e),order=(e.standings||[]).map(r=>r.teamId);
@@ -604,7 +611,11 @@ window.__circuitRun=function(e,preferred){
  let id,ms,pos=0,playing=!reduced,timer,old=null,anim;
  const icon=x=>{
   let img='';
+<<<<<<< HEAD
   try{const t=clubs.get(x)||clubs.get(Number(x));if(t)img=window.__crTeamMark?.(t)||crest(t,'small')||'';}catch{}
+=======
+  try{if(typeof crest==='function'&&clubs.has(x))img=crest(clubs.get(x),'small')||'';}catch{}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   return '<span class="emblem">'+(img||escape(name(x).slice(0,2).toUpperCase()))+'</span>';
  };
  function choose(x){
@@ -766,7 +777,10 @@ class Explorer extends HTMLElement{
   if(memory.size>40)memory.delete(memory.keys().next().value);
   memory.set(key,this.mem);
   const root=this.attachShadow({mode:'open'});
+<<<<<<< HEAD
   window.__crBadgeRoot?.(root);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   this.q=sel=>root.querySelector(sel);
   if(!this.data.lanes.length){root.innerHTML='<p>Waiting for the draw.</p>';return;}
   root.innerHTML='<style>'+css+'</style><section class="frame"><header><div class="brand"><span class="number">'+String(+this.dataset.stage+1).padStart(2,'0')+'</span><div><small>'+escape(this.data.teams.size)+' teams · '+escape(e.name)+'</small>'+escape(this.dataset.title)+'</div></div><div class="find"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#90b5de" stroke-width="2.4"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" autocomplete="off" placeholder="Search teams…" aria-label="Search teams" spellcheck="false"><div class="results" aria-live="polite"></div></div>'+button('expand','Expand')+'</header><nav>'+
@@ -951,8 +965,13 @@ class Explorer extends HTMLElement{
    return {winner:g.winner??(f?.played?(f.homeWins>f.awayWins?f.homeId:f.awayId):null),score:g.s.score||(f?.played||f?.games?.length||f?.upperAdvantage?[f.homeWins,f.awayWins]:g.s.upperAdvantage?[1,0]:[])};
  }
  logo(id){
+<<<<<<< HEAD
    const t=id==null?null:this.clubs.get(id)||this.clubs.get(Number(id));
    return '<span class="ko-emblem" aria-hidden="true">'+(t?(window.__crTeamMark?.(t)||crest(t,'small')):'')+'</span>';
+=======
+   const t=this.clubs.get(id);
+   return '<span class="ko-emblem" aria-hidden="true">'+(t?crest(t,'small'):'')+'</span>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  }
  zoomLabel(z){
    const reset=this.q('[data-act=reset]');

@@ -251,11 +251,15 @@ function worldDaily(state,detail=true) {
   for (const p of state.players) {
     if (p.retired || excluded.has(p.id) || p.teamId === state.userTeamId) continue;
     const team = teams.get(p.teamId);
+<<<<<<< HEAD
     // Kickoff imports can include real free agents without a home region.
     // Keep an independent daily seed. Do not assign a nationality or competition region.
     const orphan = p.teamId===-1 && !p.home && p.real && p.freeAgent && state.u64 &&
       state.rosterYear===2027 && state.teams.length>=1000;
     const region = team ? team.region : orphan ? 'unassigned' : p.teamId === -1 ? p.home : null;
+=======
+    const region = team ? team.region : p.teamId === -1 ? p.home : null;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (!Number.isSafeInteger(p.id) || !Number.isFinite(p.rating) || typeof region !== 'string' || !region) {
       missing.push(p.name || String(p.id)); continue;
     }
@@ -320,7 +324,10 @@ function makeBackgroundMatch(state,format,size){
   };
 }
 function simulateRegion(state,region,players,rand=dailyRandom(state.currentDate,'world:'+region),detail=true){
+<<<<<<< HEAD
   if(!detail&&development&&state.uxRanked?.version===VERSION&&players.length>=100&&arguments[3]===undefined)return require('./ranked-fast')(state,region,players,rand,FORMATS,startingRating,ELO_K,MATCH_BONUS,lightRanked);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const stats=[], errors=[];
     const targets = new Map(players.map((player) => [player.id, 5 + Math.floor(rand() * (lightRanked ? 6 : 96))]));
     for (const format of FORMATS) {

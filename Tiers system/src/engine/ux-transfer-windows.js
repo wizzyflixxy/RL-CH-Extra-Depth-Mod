@@ -62,6 +62,7 @@ function signedThisWindow(state, player, nativeKind) {
   return days >= 0 && days < (nativeKind === 'off-season' || nativeKind === 'pre-season' ? 200 : 120);
 }
 
+<<<<<<< HEAD
 // Replaced events still define the season boundaries used by the native transfer rules.
 function withSeasonCalendar(state) {
   const base = state.baseTournaments;
@@ -71,6 +72,8 @@ function withSeasonCalendar(state) {
   return { ...state, events };
 }
 
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 function wrapWorld(rules, enabled) {
   const check = rules.checkWorld, apply = rules.applyWorld;
   rules.checkWorld = function checkTransferWindows(world) {
@@ -116,4 +119,8 @@ function wrapEngine(engine, enabled) {
   }
 }
 
+<<<<<<< HEAD
 module.exports = { validate, status, signedThisWindow, withSeasonCalendar, wrapWorld, wrapEngine };
+=======
+module.exports = { validate, status, signedThisWindow, wrapWorld, wrapEngine };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

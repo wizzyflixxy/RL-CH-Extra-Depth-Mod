@@ -28,6 +28,7 @@
   // ---------- the events ----------
   const day = (d, n) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const all = () => { const c = C(); return ((c && c.customTournaments && c.customTournaments.events) || []).filter((e) => !e.skipped); };
+<<<<<<< HEAD
   const find = id => C()?.customTournaments?.events?.find(e=>!e.skipped&&e.id===id)||null;
   // Dates only. Re-evaluate the current club, event status and fixtures on every render.
   const ranges = new Map();
@@ -40,6 +41,9 @@
     ranges.set(key,dates);
     return dates;
   }
+=======
+  const find = (id) => all().find((e) => e.id === id) || null;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   // this season's: from a month before its first official event (the very first season: from the career's start) to the next one
   function thisSeason() {
     const c = C(), starts = (c.events || []).map((e) => e.startDate).filter(Boolean).sort();
@@ -57,7 +61,11 @@
   // ---------- drawing ----------
   const T = (s, v) => esc(tl(s, v));
   const name = (id) => { const t = teamById(id); return t ? t.name : '?'; };
+<<<<<<< HEAD
   const badge = (id) => { const t = id != null ? teamById(id) : null; if(!t)return '';const mark=window.__crTeamMark?.(t);return mark?'<span class="crest small">'+mark+'</span>':crest(t,'small'); };
+=======
+  const badge = (id) => { const t = id != null ? teamById(id) : null; return t ? crest(t, 'small') : ''; };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const money = (n) => (n ? fmtMoney(n) : '&mdash;');
 
   function tables(e, s, i) {
@@ -287,10 +295,14 @@
   // a day shows one event: yours takes a free day, and an official one only when your club plays your tournament
   eventDayMap = wrap(eventDayMap, (o) => function () { // eslint-disable-line no-global-assign
     const m = o.apply(this, arguments);
+<<<<<<< HEAD
     for(const e of stands()){
       const mine=inIt(e);
       for(const d of datesFor(e))if(!m[d]||mine)m[d]=e;
     }
+=======
+    for (const e of stands()) for (let d = e.startDate, i = 0; i < 400 && d <= e.endDate; i++, d = day(d, 1)) if (!m[d] || inIt(e)) m[d] = e;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     return m;
   });
   shortEventName = wrap(shortEventName, (o) => function (e) { // eslint-disable-line no-global-assign

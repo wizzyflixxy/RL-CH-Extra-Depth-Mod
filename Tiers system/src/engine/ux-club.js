@@ -402,14 +402,24 @@ function create(engine, ev, opts = {}) {
       const c = chemOf(state, t), r = mkRand(hash('chemn:' + t.id + ':' + state.currentDate));
       const base = c.mod + (r() * 2 - 1) * c.noise;
       const d = Math.round((base + (t.id === state.userTeamId ? lateEdge(state, base) : 0)) * 10) / 10; if (!d) continue; // late game: Analytics Lab, capped together with chemistry
+<<<<<<< HEAD
       for (const id of core(state, t)) { const p = player(state, id); if (p) { const old=p.rating, exact=p.ratingExact; p.rating += d; if (exact != null) p.ratingExact += d; applied.push([p, d, p.rating, old, exact]); } }
+=======
+      for (const id of core(state, t)) { const p = player(state, id); if (p) { p.rating += d; if (p.ratingExact != null) p.ratingExact += d; applied.push([p, d, p.rating]); } }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     }
     const fix = (v, d) => Math.round((v - d) * 1e6) / 1e6; // no float dust: ratings are whole numbers again
     // The game derives rating = floor(ratingExact) during its day processing, so a rating it recomputed is rebuilt from ratingExact, not "minus d".
     return () => {
+<<<<<<< HEAD
       for (const [p, d, r1, old, exact] of applied) {
         if (p.ratingExact != null) p.ratingExact = exact!=null&&p.ratingExact===exact+d ? exact : fix(p.ratingExact, d);
         if (p.rating === r1) p.rating = old; else if(p.ratingExact == null) p.rating = fix(p.rating, d); else p.rating = Math.floor(p.ratingExact + 1e-9);
+=======
+      for (const [p, d, r1] of applied) {
+        if (p.ratingExact != null) p.ratingExact = fix(p.ratingExact, d);
+        if (p.rating === r1 || p.ratingExact == null) p.rating = fix(p.rating, d); else p.rating = Math.floor(p.ratingExact + 1e-9);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       }
     };
   }

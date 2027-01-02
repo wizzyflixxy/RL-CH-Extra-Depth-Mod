@@ -15,6 +15,7 @@ function match(s,f,spec){
   return {name:t.name,abbr:t.abbrev,seed:e?.regionalSeeds?.[id]||initial[t.name],players:[...(team?.playerIds||[]),...(team?.lineup||[]),...(f.sq?.[id===f.homeId?'home':'away']||[])].map(id=>names.get(id)).filter(Boolean)};
  });
  const title=spec.header.join(' | ');
+<<<<<<< HEAD
  const st=e?.stages?.[f.ctStage];
  const slot=st?.slots?.find(m=>m.fixtureId===f.id);
  const comparison=slot?.preMatch?.map(row=>[row[0],row[2]]);
@@ -34,6 +35,12 @@ function layout(f,report=()=>{}){
  let overtime=null,completed=false,previous=f.previous,game=f.wins[0]+f.wins[1]+1;
  let recap=null,liveLeaders=[];
  const totals=new Map(Object.entries(f.seriesStats||{}).map(([name,value])=>[name,value.slice()]));
+=======
+ return {id:f.id,fixture:[f.id,f.homeId,f.awayId,String(f.date||'')],leftHome:home===f.homeId,title,rlcs:/^CLUB (KICK-OFF|LEAGUE|FINALE)\b/i.test(title),clubs,bo:spec.bestOf,wins:[spec.left.wins||0,spec.right.wins||0]};
+}
+function layout(f,report=()=>{}){
+ let overtime=null,completed=false,previous=f.previous,game=f.wins[0]+f.wins[1]+1;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  const time=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0');
  const tick=create(f),alerts=new Map(),boost=new Map();
  let t=0,start=0,to=0,from=0,state,locked=false,goal=false;
@@ -49,9 +56,15 @@ function layout(f,report=()=>{}){
   if(completed){
    const fresh=ev==='UpdateState'&&d.Game?.Teams?.length===2&&d.Game.Teams.every(x=>x.Score===0)&&!d.Game.bReplay&&!d.Game.bMatchEnded&&!d.Game.bHasWinner&&(d.Game.bCountdown===true||d.Game.TimeSeconds>0);
    if(!fresh&&ev!=='MatchDestroyed')return;
+<<<<<<< HEAD
    if(fresh){recap=null;tick('CountdownBegin',{},now);first=now;completed=false;game++;overtime=null;alerts.clear();boost.clear();state=null;focus=null;to=from=0}
   }
   if(ev==='MatchDestroyed'){recap=null;locked=false;alerts.clear();boost.clear();first=null;focus=null;sides[0]=[];sides[1]=[];goal=false}
+=======
+   if(fresh){tick('CountdownBegin',{},now);first=now;completed=false;game++;overtime=null;alerts.clear();boost.clear();state=null;focus=null;to=from=0}
+  }
+  if(ev==='MatchDestroyed'){locked=false;alerts.clear();boost.clear();first=null;focus=null;sides[0]=[];sides[1]=[];goal=false}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(ev==='UpdateState'){
    const ps=d.Players||[],teams=d.Game?.Teams||[];
    if(!Array.isArray(ps)||!Array.isArray(teams)||teams.length!==2||teams.some(x=>!x)||ps.some(x=>!x))return;
@@ -67,6 +80,7 @@ function layout(f,report=()=>{}){
   if(!state)return;
   if(state.ot&&Number.isFinite(state.clock)&&!state.replay)overtime=Math.max(overtime??0,Math.floor(Math.abs(state.clock)));
   if(ev==='UpdateState'&&(d.Game?.bMatchEnded===true||d.Game?.bHasWinner===true)){update('MatchEnded',{WinnerTeamNum:d.Game.WinnerTeamNum},now);return}
+<<<<<<< HEAD
   if(ev==='UpdateState'&&!state.replay){
    liveLeaders=state.players.filter(p=>p.Name&&Number.isFinite(p.Score)).map(p=>{
     const past=totals.get(p.Name)||[0,0,0];
@@ -80,6 +94,10 @@ function layout(f,report=()=>{}){
     const won=Number(state.wins[1]>state.wins[0]);
     recap={at:now,champion:state.clubs[won].name,score:[state.wins[won],state.wins[1-won]].join('–'),leaders:liveLeaders.slice(0,3)};
    }
+=======
+  if(ev==='MatchEnded'){
+   completed=true;alerts.clear();boost.clear();
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    const goals=state.goals.slice();
    let winner=[0,1].includes(d.WinnerTeamNum)?d.WinnerTeamNum:null;
    if(winner===null&&goals.every(Number.isInteger)&&goals[0]!==goals[1])winner=Number(goals[1]>goals[0]);
@@ -110,6 +128,7 @@ function layout(f,report=()=>{}){
   if(next!==to){from=step(now);start=now;to=next}
  }
  function frame(now=Date.now()){
+<<<<<<< HEAD
   if(completed&&recap){
    const elapsed=now-recap.at;
    if(elapsed>=5600)return [];
@@ -122,6 +141,8 @@ function layout(f,report=()=>{}){
     clean((i?'':'MVP  ·  ')+p.name+'     '+p.points+' PTS   /   '+p.goals+' GOALS   /   '+p.saves+' SAVES')]);
    return rows;
   }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(completed||state?.finished||!locked||!state?.live||now-t>1400)return [];
   const s=state,k=step(now),out=[];
   const box=(x,y,w,h,c=black,a=255)=>{if(w>0&&h>0&&a>0)out.push([x,y,w,h,c,a,''])};
@@ -264,6 +285,7 @@ function layout(f,report=()=>{}){
   }
   if(sponsor>.95&&f.rlcs)skin(2,162,294,72,'BRAND'+(Math.floor((now-first)/9000)%3),true);
   if(sponsor>.95)photo(4,162,290,72,'sponsor'+(1+Math.floor(now/9000)%2));
+<<<<<<< HEAD
   if(!s.replay&&f.comparison&&game===1&&now-first<6500){
    const slide=1-ease((now-first)/410),y=198+40*slide;
    const [blue,orange]=s.swapped?f.comparison.slice().reverse():f.comparison;
@@ -276,6 +298,8 @@ function layout(f,report=()=>{}){
    box(741,165,438,27,black,214);
    text(753,169,414,18,'SERIES MVP RACE · '+leader.name+' · '+leader.points+' PTS',255);
   }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const a=s.scorer;
   if(s.replay){
    const col=colors[a?.team]??black;

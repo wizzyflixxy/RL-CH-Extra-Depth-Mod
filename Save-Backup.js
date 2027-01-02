@@ -8,6 +8,7 @@ function run(root,args){
  if(args[0]==='--off'){fs.rmSync(config,{force:true});return;}
  const file=path.resolve(args[0]||JSON.parse(fs.readFileSync(config,'utf8')).file);
  if(!fs.lstatSync(file).isFile()||file.startsWith(dir+path.sep))throw Error('Choose a regular save file outside Save-backups.');
+<<<<<<< HEAD
  const {verify,recover}=require('./Recover-Save');
  try{verify(fs.readFileSync(file))}
  catch(err){
@@ -15,6 +16,8 @@ function run(root,args){
    console.warn('Career save failed validation. Recovering a separate copy.');
    return recover(root,file);
  }
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  const before=hash(file),name=path.basename(file),folder=path.join(dir,crypto.createHash('sha256').update(file).digest('hex').slice(0,12));
  fs.mkdirSync(folder,{recursive:true});
  const versions=fs.readdirSync(folder).filter(n=>/^\d{13}-[a-f0-9]{64}$/.test(n)).sort();

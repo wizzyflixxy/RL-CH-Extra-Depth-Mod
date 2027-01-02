@@ -4,7 +4,11 @@
   "invalid": 0,
   "errors": [],
   "sources": [
+<<<<<<< HEAD
     "C:\\Users\\Dani\\Documents\\TEST XII"
+=======
+    "C:\\Users\\Dani\\Documents\\TEST XI\\RLCH Circuit 04.6"
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   ],
   "stored": 572
 }

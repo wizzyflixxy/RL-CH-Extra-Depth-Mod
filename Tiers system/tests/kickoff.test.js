@@ -94,8 +94,13 @@ for(const [i,t] of all.entries()){
  assert.deepEqual(t.colors, [ssa[i].primaryColor,ssa[i].secondaryColor].map(a=>'#'+Buffer.from(a).toString('hex')));
  for(const [j,p] of t.players.entries()){
    const actual=state.players.find(x=>x.teamId===t.name&&x.name===p.name);
+<<<<<<< HEAD
    assert.equal(actual.rating,require('../src/engine/global43.json')[t.name][p.name][1]);
    assert.equal(actual.potential,Math.max(actual.rating,ssa[i].players[j].potential));
+=======
+   assert.equal(actual.rating,ssa[i].players[j].overall);
+   assert.equal(actual.potential,ssa[i].players[j].potential);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  }
 }
 const open=ct.valid.find(t=>t.id==='t12'),league=ct.valid.find(t=>t.id==='t19');
@@ -112,11 +117,19 @@ for(const slot of stage.slots){
 assert.equal(all.filter(t=>(losses.get(t.name)||0)<2).length,32);
 console.log('SSA 37 teams, 117 imported players, first stage 36 -> 32, 7 qualifiers and Pioneers passed');
 
+<<<<<<< HEAD
 assert.deepEqual(first[0].players.map(p=>p.baseStrength),[145,157,151]);
 assert.equal(all.length,36);
 assert(all.every(t=>t.strength<first[0].strength && t.players.every(p=>p.baseStrength>=1 && p.baseStrength<145)));
 assert(all.every(t=>t.strength===Math.round(t.players.slice().sort((a,b)=>b.baseStrength-a.baseStrength).slice(0,3).reduce((a,p)=>a+p.baseStrength,0)/3)));
 console.log('Pioneers 145/157/151 and 36 challengers verified');
+=======
+assert.deepEqual(first[0].players.map(p=>p.baseStrength),[76,84,80]);
+assert.equal(all.length,36);
+assert(all.every(t=>t.strength<70 && t.players.every(p=>p.baseStrength>=40 && p.baseStrength<=69)));
+assert(all.every(t=>t.strength===Math.round(t.players.slice(0,3).reduce((a,p)=>a+p.baseStrength,0)/3)));
+console.log('Pioneers 76/84/80 and 36 challengers verified');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const db=require('../src/engine/kickoff-data');
 const protectedTags=[
 'Vatira,Atow.,zen','diaz,nass,Oski','M0nkey M00n,bibbaba,reyyn','stizzy,crr,prozy','Archie,Joyo,oaly.','accro,TempoH,rise.','AtomiK,ajg,Dorito','Firstkiller,Atomic,Daniel','reveal,zach,solar','Lj,jstn.,CHEESE.,gear','Chronic,BeastMode,Tawk','Wahvey,2Piece,frosty','crn,Lostt.,Bemmz','swiftt.,yANXNZ,kv1','Rw9,Kiileerrz,dralii,d7oom-24','Nwpo,trk511,Ghaazi','Fiberr,gus,Fever','caleb,Hntr,bananahead','Kevin,Catalysm,Sphinx','Sweaty,tehqoz,gunz'];

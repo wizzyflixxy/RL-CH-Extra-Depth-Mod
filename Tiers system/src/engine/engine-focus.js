@@ -36,7 +36,11 @@ function create(api,save,enabled=true){
  return {start,finish};
 }
 const file=path.join(root,'Engine-Focus.txt');
+<<<<<<< HEAD
 const enabled=fs.existsSync(path.join(root,'Focus-On.txt'))&&!fs.existsSync(path.join(root,'Profile-On.txt'));
+=======
+const enabled=!fs.existsSync(path.join(root,'Focus-Off.txt'))&&!fs.existsSync(path.join(root,'Profile-On.txt'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 let busy=false,next;
 function write(text){
  if(busy){next=text;return}

@@ -43,11 +43,14 @@ function install(engine, opts = {}) {
     return fixture;
   }
 
+<<<<<<< HEAD
   function dueSelectedCustom(state) {
     const fixture = selectedFixture(state);
     return fixture?.ctId != null && fixture.date <= state.currentDate ? fixture : null;
   }
 
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   function clearIfPlayed(state, fixture) {
     if(fixture?.played&&state?.depthWatch?.queue?.length){
       const q=state.depthWatch.queue,i=q.indexOf(fixture.id);
@@ -69,8 +72,11 @@ function install(engine, opts = {}) {
     if (!state || !request || typeof request !== 'object' || Array.isArray(request)) {
       return { ok: false, error: 'Invalid watch-match request.' };
     }
+<<<<<<< HEAD
     if(request.a==='living-world')return engine.livingWorld.action(state,request);
     if(request.a==='focus48')return require('./competitive').train(state,request);
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if(request.a==='calendar-run')return require('./calendar-run')(engine,state,request);
     if(request.a==='desk')return require('./depth-core').watch(state,request,canWatch);
     if(request.a==='effects'){state.depthEffects=!state.depthEffects;return {ok:true};}
@@ -149,8 +155,13 @@ function install(engine, opts = {}) {
   }
 
   engine.advance = function advanceToWatchMatch(state) {
+<<<<<<< HEAD
     const current=dueSelectedCustom(state);
     if(current&&state.pendingMatch==null)
+=======
+    const current=selectedFixture(state);
+    if(current?.ctId!=null&&current.date<=state.currentDate&&state.pendingMatch==null)
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       return {stopped:'matchday',fixtureId:current.id};
     const result = withQueuedFixtureAsUser(state, original.advance, this, arguments);
     clearIfPlayed(state, fixtureById(state, state && state.uxWatchFixtureId));
@@ -186,7 +197,11 @@ function install(engine, opts = {}) {
     };
   }
 
+<<<<<<< HEAD
   engine.uxSpectator = { canWatch, pendingCustom, dueSelectedCustom };
+=======
+  engine.uxSpectator = { canWatch, pendingCustom };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   log('watch match installed');
   return engine.uxSpectator;
 }

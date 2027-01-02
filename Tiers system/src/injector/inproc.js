@@ -11,7 +11,11 @@ const Module = require('module');
 
 const SRC = path.join(__dirname, '..');
 const LOGOS = path.join(SRC, 'teams_logos');
+<<<<<<< HEAD
 const UI = ['ui/ovr200.js', 'ui/tier-ui.js', 'engine/academy.js', 'ui/academy-ui.js', 'ui/matches-ui.js', 'ui/player-story-ui.js', 'ui/logos-ui.js', 'ui/ux-ui.js', 'ui/ux-season-ui.js', 'ui/ux-office-ui.js', 'ui/ux-social-ui.js', 'engine/ux-persona.js', 'ui/ux-bets-ui.js', 'engine/ux-bets-rules.js', 'ui/world-ui.js', 'ui/ux-club-ui.js', 'ui/ux-staff-ui.js', 'ui/late-texts.js', 'ui/late-ui.js', 'ui/late-host-ui.js', 'ui/late-legacy-ui.js', 'ui/late-manager-ui.js', 'ui/ux-awards-ui.js', 'ui/double-groups-ui.js', 'ui/u64-ui.js', 'ui/ux-update-ui.js', 'ui/ux-scrims-ui.js', 'ui/ux-thread-ui.js', 'ui/ux-fastsim-ui.js', 'ui/player-vanilla-ui.js', 'ui/player-extras-ui.js', 'engine/player-talk.js', 'ui/player-talk-ui.js', 'engine/player-lines.js', 'ui/champ-art-ui.js', 'ui/season-recap-ui.js', 'ui/ux-gala-ui.js', 'ui/ux-standings-ui.js', 'ui/ux-bracket-path-ui.js', 'engine/ux-trophies.js', 'ui/ux-cabinet-ui.js', 'engine/ct-format.js', 'ui/ct-editor-ui.js', 'ui/ct-career-ui.js', 'ui/ux-broadcast-ui.js', 'engine/ux-almanac.js', 'ui/ux-almanac-ui.js', 'ui/ux-deals-ui.js', 'ui/ux-overview-ui.js', 'ui/ux-music-ui.js', 'ui/player-agency-ui.js', 'engine/ux-ranked.js', 'ui/ux-ranked-ui.js', 'ui/ux-calendar-year-ui.js']
+=======
+const UI = ['ui/tier-ui.js', 'engine/academy.js', 'ui/academy-ui.js', 'ui/matches-ui.js', 'ui/player-story-ui.js', 'ui/logos-ui.js', 'ui/ux-ui.js', 'ui/ux-season-ui.js', 'ui/ux-office-ui.js', 'ui/ux-social-ui.js', 'engine/ux-persona.js', 'ui/ux-bets-ui.js', 'engine/ux-bets-rules.js', 'ui/world-ui.js', 'ui/ux-club-ui.js', 'ui/ux-staff-ui.js', 'ui/late-texts.js', 'ui/late-ui.js', 'ui/late-host-ui.js', 'ui/late-legacy-ui.js', 'ui/late-manager-ui.js', 'ui/ux-awards-ui.js', 'ui/double-groups-ui.js', 'ui/u64-ui.js', 'ui/ux-update-ui.js', 'ui/ux-scrims-ui.js', 'ui/ux-thread-ui.js', 'ui/ux-fastsim-ui.js', 'ui/player-vanilla-ui.js', 'ui/player-extras-ui.js', 'engine/player-talk.js', 'ui/player-talk-ui.js', 'engine/player-lines.js', 'ui/champ-art-ui.js', 'ui/season-recap-ui.js', 'ui/ux-gala-ui.js', 'ui/ux-standings-ui.js', 'ui/ux-bracket-path-ui.js', 'engine/ux-trophies.js', 'ui/ux-cabinet-ui.js', 'engine/ct-format.js', 'ui/ct-editor-ui.js', 'ui/ct-career-ui.js', 'ui/ux-broadcast-ui.js', 'engine/ux-almanac.js', 'ui/ux-almanac-ui.js', 'ui/ux-deals-ui.js', 'ui/ux-overview-ui.js', 'ui/ux-music-ui.js', 'ui/player-agency-ui.js', 'engine/ux-ranked.js', 'ui/ux-ranked-ui.js', 'ui/ux-calendar-year-ui.js']
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   .map((f) => path.join(SRC, f));
 
 // The page scripts run as one script. One that fails (a newer game renamed something, say) must not take every script after it down too.
@@ -43,12 +47,19 @@ function tryAttach(opts = {}) {
     catch (e) { broken++; log('custom tags hook failed: ' + e.stack); }
     try { require(path.join(SRC, 'engine', 'ux-spectate.js')).install(engine, { log }); }
     catch (e) { broken++; log('watch match hook failed: ' + e.stack); }
+<<<<<<< HEAD
     try { require('../engine/watch-strength').attach(engine,lk,require('electron').app,path.resolve(SRC,'../..'),log); }
     catch(e){log('Watched strength unavailable: '+e.message);}
     log('hooked engine (generateLeague, advance, startNextSeason); events module ' + (ek ? 'found' : 'MISSING'));
     try { // World editor: Tier B teams and players editable like Tier A (btier-world.js wraps the game's world module in memory)
       const wk = keys.find((k) => /engine[\\/]world\.js$/.test(k));
       if (wk) { try{require(path.join(SRC,'injector','ovr200.js')).world(wk)}catch(e){log('World OVR: '+e.message)} require(path.join(SRC, 'engine', 'btier-world.js')).wrapWorld(Module._cache[wk].exports, { log }); require(path.join(SRC, 'engine', 'ct-format.js')).wrapWorld(Module._cache[wk].exports, { log }); transferRules.wrapWorld(Module._cache[wk].exports, transferAvailable); log('world editor: Tier B, tournaments and transfer windows hooked'); } else log('world editor: engine/world.js not loaded, Tier B not editable');
+=======
+    log('hooked engine (generateLeague, advance, startNextSeason); events module ' + (ek ? 'found' : 'MISSING'));
+    try { // World editor: Tier B teams and players editable like Tier A (btier-world.js wraps the game's world module in memory)
+      const wk = keys.find((k) => /engine[\\/]world\.js$/.test(k));
+      if (wk) { require(path.join(SRC, 'engine', 'btier-world.js')).wrapWorld(Module._cache[wk].exports, { log }); require(path.join(SRC, 'engine', 'ct-format.js')).wrapWorld(Module._cache[wk].exports, { log }); transferRules.wrapWorld(Module._cache[wk].exports, transferAvailable); log('world editor: Tier B, tournaments and transfer windows hooked'); } else log('world editor: engine/world.js not loaded, Tier B not editable');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     } catch (e) { log('world editor hook failed: ' + e.stack); }
     try { // self-check inside the real runtime on a throw-away league (never saved, never touches the loaded career)
       const real = JSON.parse(fs.readFileSync(path.join(path.dirname(lk), '..', 'data', 'rlcs-2027.json'), 'utf8'));
@@ -72,7 +83,11 @@ function tryAttach(opts = {}) {
     } catch (e) { log('player extras: channels not opened: ' + e.stack); }
     try { // renderer side: injected into the game window each time its page finishes loading (also after the beta gate)
       const { app, BrowserWindow } = require('electron');
+<<<<<<< HEAD
       const [ovrUi, tierUi, acadSrc, acadUi, matchesUi, storyUi, logosUi, uxUi, uxSeasonUi, uxOfficeUi, uxSocialUi, personaSrc, uxBetsUi, betRulesSrc, worldUi, clubUi, staffUi, lateTexts, lateUi, lateHostUi, lateLegacyUi, lateManagerUi, awardsUi, dgUi, u64Ui, updateUi, scrimsUi, threadUi, fastSimUi, playerUi, extrasUi, talkSrc, talkUi, linesSrc, champUi, recapUi, galaUi, liveUi, pathUi, trophySrc, cabinetUi, ctFormatSrc, ctEditorUi, ctCareerUi, broadcastUi, almSrc, almUi, dealsUi, overviewUi, musicUi, agencyUi, rankedSrc, rankedUi, calendarYearUi] = UI.map((f) => {
+=======
+      const [tierUi, acadSrc, acadUi, matchesUi, storyUi, logosUi, uxUi, uxSeasonUi, uxOfficeUi, uxSocialUi, personaSrc, uxBetsUi, betRulesSrc, worldUi, clubUi, staffUi, lateTexts, lateUi, lateHostUi, lateLegacyUi, lateManagerUi, awardsUi, dgUi, u64Ui, updateUi, scrimsUi, threadUi, fastSimUi, playerUi, extrasUi, talkSrc, talkUi, linesSrc, champUi, recapUi, galaUi, liveUi, pathUi, trophySrc, cabinetUi, ctFormatSrc, ctEditorUi, ctCareerUi, broadcastUi, almSrc, almUi, dealsUi, overviewUi, musicUi, agencyUi, rankedSrc, rankedUi, calendarYearUi] = UI.map((f) => {
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
         const code = fs.readFileSync(f, 'utf8'); // files shared with the engine are wrapped as modules below
         return path.basename(path.dirname(f)) === 'ui' ? guard(path.basename(f), code) : code;
       });
@@ -114,8 +129,13 @@ function tryAttach(opts = {}) {
         if(!Object.values(kickoffLogos).some(t=>t.packed))
           Object.assign(kickoffLogos,require(path.join(SRC,'engine','kickoff-logos.js')).collect([]));
         const packed=Object.entries(kickoffLogos).filter(([,v])=>v.packed).map(([name])=>name);
+<<<<<<< HEAD
         log('Build 04.7 loaded '+packed.length+' club replacements');
         fs.writeFileSync(path.resolve(SRC,'../../Active-Crests.txt'),[path.resolve(SRC,'../..'),'Build 04.7 | '+packed.length+' / 81',...packed].join('\r\n'));
+=======
+        log('DevTest L5 loaded '+packed.length+' club replacements');
+        fs.writeFileSync(path.resolve(SRC,'../../Active-Crests.txt'),[path.resolve(SRC,'../..'),'DevTest L5 | '+packed.length+' / 80',...packed].join('\r\n'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       } catch(e) { log('Club artwork check failed: '+e.message); }
       let ctCalendar = {};
       try { // World editor: official event dates for the tournament calendar
@@ -161,21 +181,30 @@ function tryAttach(opts = {}) {
       const updater = require(path.join(SRC, 'engine', 'ux-update.js'));
       const music = require(path.join(SRC, 'engine', 'ux-music.js'));
       const awardsUI=guard('award-panel.js','(function(){const module={exports:{}};'+fs.readFileSync(path.join(SRC,'engine/circuit-awards.js'),'utf8')+';window.__circuitAwards=module.exports;})();'+fs.readFileSync(path.join(SRC,'ui/award-panel.js'),'utf8'));
+<<<<<<< HEAD
       const portraits=guard('circuit-portraits.js','window.__circuitPortraits='+JSON.stringify(require(path.join(SRC,'engine','portraits.json')))+';'+fs.readFileSync(path.join(SRC,'ui','circuit-portraits.js'),'utf8'));
       const editor8=guard('editor8.js','window.__crProfiles='+JSON.stringify(require(path.join(SRC,'engine','player-profiles.json')))+';'+fs.readFileSync(path.join(SRC,'ui','editor8.js'),'utf8'));
       const tournamentUi = guard('menu9.js',fs.readFileSync(path.join(SRC,'ui/menu9.js'),'utf8'))+';'+portraits+';'+editor8+';'+awardsUI+';'+guard('bracket-browser.js',fs.readFileSync(path.join(SRC,'ui','bracket-browser.js'),'utf8'))+';'+guard('ux-tournaments-ui.js', fs.readFileSync(path.join(SRC, 'ui', 'ux-tournaments-ui.js'), 'utf8'));
+=======
+      const tournamentUi = awardsUI+';'+guard('bracket-browser.js',fs.readFileSync(path.join(SRC,'ui','bracket-browser.js'),'utf8'))+';'+guard('ux-tournaments-ui.js', fs.readFileSync(path.join(SRC, 'ui', 'ux-tournaments-ui.js'), 'utf8'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       const transferSource = fs.readFileSync(path.join(SRC, 'engine', 'ux-transfer-windows.js'), 'utf8');
       const transferUi = guard('ux-transfer-windows-ui.js', fs.readFileSync(path.join(SRC, 'ui', 'ux-transfer-windows-ui.js'), 'utf8'));
       const contractRenewalsUi = guard('ux-contract-renewals-ui.js', fs.readFileSync(path.join(SRC, 'ui', 'ux-contract-renewals-ui.js'), 'utf8'));
       const arenaPath = path.join(SRC,'ui','arena.css');
       const arenaCSS = fs.existsSync(arenaPath) ? fs.readFileSync(arenaPath,'utf8') : '';
       const arenaUI = guard('arena.css','(function(){if(document.getElementById("rlch-arena"))return;const sheet=document.createElement("style");sheet.id="rlch-arena";sheet.textContent='+JSON.stringify(arenaCSS)+';document.head.appendChild(sheet)})();');
+<<<<<<< HEAD
       const depthUI=guard('depth-log.js',fs.readFileSync(path.join(SRC,'ui/depth-log.js'),'utf8'));
       const deskUI=guard('depth-desk.js','window.__circuitCache='+JSON.stringify(logoStatus)+';'+'(function(){const module={exports:{}};'+fs.readFileSync(path.join(SRC,'engine/depth-core.js'),'utf8')+';window.__depth=module.exports;module.exports={};'+fs.readFileSync(path.join(SRC,'engine/competitive.js'),'utf8')+';window.__cr47=module.exports;})();'+fs.readFileSync(path.join(SRC,'ui/depth-desk.js'),'utf8'));
       const worldUI = guard('living-world-ui.js','(function(){const module={exports:{}};' +
         'const require=name=>name==="./competitive"?window.__cr47:window.__depth;' +
         fs.readFileSync(path.join(SRC,'engine','living-world.js'),'utf8') +
         ';window.__livingWorld=module.exports;})();' + fs.readFileSync(path.join(SRC,'ui','living-world-ui.js'),'utf8'));
+=======
+      const depthUI=guard('depth-log.js','window.__depthLog='+JSON.stringify(fs.readFileSync(path.resolve(SRC,'../../DEVLOG.md'),'utf8'))+';'+fs.readFileSync(path.join(SRC,'ui/depth-log.js'),'utf8'));
+      const deskUI=guard('depth-desk.js','window.__circuitCache='+JSON.stringify(logoStatus)+';'+'(function(){const module={exports:{}};'+fs.readFileSync(path.join(SRC,'engine/depth-core.js'),'utf8')+';window.__depth=module.exports;})();'+fs.readFileSync(path.join(SRC,'ui/depth-desk.js'),'utf8'));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       let cast,castUI='';
       const modRoot=path.resolve(SRC,'../..');
       const legacyBoard=process.env.RLCH_LEGACY_HUD==='1';
@@ -204,16 +233,24 @@ function tryAttach(opts = {}) {
         require('../engine/roster-lookups').install(engine);
         traceUI=(fs.existsSync(path.resolve(SRC,'../../Standard-Pace.txt'))?'':guard('calendar-pace.js',fs.readFileSync(path.join(SRC,'ui/calendar-pace.js'),'utf8'))+';')+guard('calendar-trace.js',fs.readFileSync(path.join(SRC,'ui/calendar-trace.js'),'utf8'));
       }catch(err){log('Timing unavailable '+err.message)}
+<<<<<<< HEAD
       const run = snapshot + 'window.__crBoot=true;' + ovrUi + ';' + ui + ';' + tournamentUi + ';(function(){const module={exports:{}};' + transferSource + ';window.__uxTransferRules=module.exports;})();window.__uxTransferAvailable=' + JSON.stringify(transferAvailable) + ';' + transferUi + ';' + calendarYearUi + ';' + contractRenewalsUi + ';' + arenaUI + ';' + depthUI + ';' + deskUI + ';' + worldUI + ';' + castUI + ';' + traceUI + ';window.__crBoot=false;try{if(typeof render==="function")render()}catch{};(window.__modErrors||[]).join("; ")';
       // Parse the final concatenated script too. Standalone modules can be valid
       // while their combined declarations conflict in the renderer.
       new (require('vm').Script)(run,{filename:'Circuit-menu.js'});
+=======
+      const run = snapshot + 'window.__crBoot=true;' + ui + ';' + tournamentUi + ';(function(){const module={exports:{}};' + transferSource + ';window.__uxTransferRules=module.exports;})();window.__uxTransferAvailable=' + JSON.stringify(transferAvailable) + ';' + transferUi + ';' + calendarYearUi + ';' + contractRenewalsUi + ';' + arenaUI + ';' + depthUI + ';' + deskUI + ';' + castUI + ';' + traceUI + ';window.__crBoot=false;try{if(typeof render==="function")render()}catch{};(window.__modErrors||[]).join("; ")';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       const inject = (wc) => { try { if (/renderer.index.html/.test(wc.getURL())) { trace?.bridge(wc); cast?.bridge(wc); updater.bridge(wc, log); music.bridge(wc, log); wc.executeJavaScript(run).then((failed) => { if (failed) log('ui parts failed: ' + failed); }).catch((e) => log('ui inject failed: ' + e.message)); } } catch (e) { log('ui inject error: ' + e.message); } };
       const watch = (w) => { inject(w.webContents); w.webContents.on('did-finish-load', () => inject(w.webContents)); };
       BrowserWindow.getAllWindows().forEach(watch);
       app.on('browser-window-created', (e, w) => w.webContents.on('did-finish-load', () => inject(w.webContents)));
       log('ui hook installed');
+<<<<<<< HEAD
     } catch (e) { log('ui hook failed: ' + e.stack); return 'error: Circuit UI startup failed: '+e.message; }
+=======
+    } catch (e) { log('ui hook failed: ' + e.stack); }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     try { require(path.join(SRC,'engine','day-timing.js')).install(engine); } catch(e) { log('timing unavailable: '+e.message); }
     // later, not now: closing inside this call drops its answer, and the launcher would report a failed attach
     if (opts.closeInspector) setTimeout(() => { try { require('inspector').close(); } catch (e) { /* not open */ } }, 1500);

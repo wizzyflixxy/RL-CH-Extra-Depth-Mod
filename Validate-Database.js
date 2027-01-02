@@ -29,9 +29,15 @@ for(const [region,clubs] of Object.entries(db)){
 }
 check(Object.keys(lan).length===24,'Expected 24 LAN teams');
 for(const [t,row] of Object.entries(lan)){
+<<<<<<< HEAD
  const r=Object.values(row);check(r.length===3&&r.every(x=>Number.isInteger(x)&&x>=1&&x<=200),'LAN ratings '+t);
 }
 check(Object.values(lan).some(x=>x.Vatira===200),'Vatira benchmark');
+=======
+ const r=Object.values(row);check(r.length===3&&r.every(x=>Number.isInteger(x)&&x>=20&&x<=99),'LAN ratings '+t);
+}
+check(Object.values(lan).some(x=>x.Vatira===99),'Vatira benchmark');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const world=JSON.parse(fs.readFileSync(path.join(__dirname,'Kickoff-2027-Full.rlworld'),'utf8'));
 check(world.tournaments.length===42&&new Set(world.tournaments.map(x=>x.id)).size===42,'Event IDs or count');
 const base=path.join(__dirname,'docs','Roster-Baseline.json');
@@ -44,9 +50,15 @@ if(fs.existsSync(base)){
 if(process.argv.includes('--initial-baseline')&&!errors.length&&!fs.existsSync(base))fs.writeFileSync(base,JSON.stringify(snapshot),{flag:'wx'});
 const global43=require(engine+'global43.json');
 const values=Object.values(global43).flatMap(Object.values);
+<<<<<<< HEAD
 check(Object.keys(global43).length===1770&&values.length===5797,'04.8 roster coverage');
 check(values.every(([a,b])=>Number.isInteger(b)&&b>=1&&b<=200),'04.8 global range');
 check(global43['Gentle Mates'].Vatira[1]===200,'04.8 Vatira');
+=======
+check(Object.keys(global43).length===1770&&values.length===5797,'04.3 roster coverage');
+check(values.every(([a,b])=>Number.isInteger(b)&&b>=20&&b<=99),'04.3 global range');
+check(global43['Gentle Mates'].Vatira[1]===99,'04.3 Vatira');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 for(const [aliases,list] of Object.entries(lan)){
  const club=aliases.split('|')[0];
  for(const [n,v] of Object.entries(list))check(global43[club]?.[n]?.[1]===v,'LAN mismatch '+club+' '+n);

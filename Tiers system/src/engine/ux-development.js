@@ -7,6 +7,7 @@ const DAILY_GAIN = 0.025;
 const RATES = { ranked: 0.0006, scrim: 0.004, tournament: 0.006 };
 const LOAD = { ranked: 0.35, scrim: 2, tournament: 3 };
 const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
+<<<<<<< HEAD
 // Fatigue reads the same few dates for thousands of players every day.
 const dateValues=new Map();
 function dateNumber(date){
@@ -17,6 +18,9 @@ function dateNumber(date){
  if(typeof date==='string')dateValues.set(date,v);
  return v;
 }
+=======
+const dateNumber = (date) => Date.parse(date + 'T12:00:00Z');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const adjusted = new WeakSet();
 
 function fatigue(player, date) {
@@ -35,12 +39,20 @@ function work(player, date, kind, games = 1) {
   }
   const current = Number.isFinite(player.ratingExact) ? player.ratingExact : player.rating;
   const potential = Number.isFinite(player.potential) ? player.potential : 99;
+<<<<<<< HEAD
   const fade = current <= potential ? 1 : Math.pow(0.5, (current - potential) / 3);
+=======
+  const fade = Math.pow(0.5, Math.max(0, current - potential) / 3);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const age = Number.isFinite(player.age) && player.age >= 26 ? 0.5 : 1;
   const rate = RATES[kind] * fade * age;
   let gain = 0;
   for (let i = 0; i < games; i++) gain += rate / (1 + (data.games + i) / 40);
+<<<<<<< HEAD
   gain = Math.min(gain, Math.max(0, DAILY_GAIN - data.gain), Math.max(0, 200 - current));
+=======
+  gain = Math.min(gain, Math.max(0, DAILY_GAIN - data.gain), Math.max(0, 99 - current));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   data.games += games;
   data.gain += gain;
   data.fatigue = clamp(data.fatigue + LOAD[kind] * games, 0, 100);
@@ -90,7 +102,11 @@ function installBase(engine, simulationModel) {
 
 function applyFatigue(state,players=state.players,fixture) {
   const applied = [];
+<<<<<<< HEAD
   const event=state.depthEffects&&fixture?.ctId&&!require("./circuit-awards").circuit(state)&&state.customTournaments?.events.find(e=>e.id===fixture.ctId&&e.format==='3v3');
+=======
+  const event=state.depthEffects&&fixture?.ctId&&state.customTournaments?.events.find(e=>e.id===fixture.ctId&&e.format==='3v3');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   for (const p of players || []) {
     let penalty = Math.floor(fatigue(p, state.currentDate) / 20);
     if(event&&[fixture.homeId,fixture.awayId].includes(p.teamId)){
@@ -99,7 +115,11 @@ function applyFatigue(state,players=state.players,fixture) {
       const form=(team?.form||'').split('W').length-1;
       const venue=require('./depth-core').lan(event)?(stats?.[9]>=20?1:stats?.[9]?0:-1):0;
       const boost=venue+(continuity&&form>=3?1:0);
+<<<<<<< HEAD
       if(Number.isFinite(p.rating))penalty-=Math.max(0-p.rating+20,Math.min((p.rating>99?200:99)-p.rating,boost));
+=======
+      if(Number.isFinite(p.rating))penalty-=Math.max(0-p.rating+20,Math.min(99-p.rating,boost));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     }
     if (!penalty || !Number.isFinite(p.rating)) continue;
     p.rating -= penalty;

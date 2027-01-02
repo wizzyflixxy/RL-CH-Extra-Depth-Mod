@@ -31,7 +31,11 @@ function engine(t,ms,ranked,days,state){
  if(scope&&!scope.wall){
   scope.wall=Date.now();scope.cpu=process.cpuUsage();
   if(profile)sampler.begin(scope,days);
+<<<<<<< HEAD
   if(enabled&&scope.advance&&!globalThis.__crLiveId)scope.lookup=lookup.begin(state,true);
+=======
+  if(enabled&&scope.advance)scope.lookup=lookup.begin(state,true);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  }
 }
 function monitor(fn,kind,log=record){
@@ -57,7 +61,11 @@ function monitor(fn,kind,log=record){
     }catch{}
   }
   let result;
+<<<<<<< HEAD
   try{try{result=require('./compact-save')(fn,this,arguments)}
+=======
+  try{try{result=fn.apply(this,arguments)}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
        finally{ctx.stats=lookup.end(ctx.lookup);ctx.lookup=null}}
   catch(err){finish();throw err}
   finally{ctx.syncEnd=Date.now();scope=outer}

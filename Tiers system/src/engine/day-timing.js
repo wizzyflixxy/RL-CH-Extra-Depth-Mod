@@ -30,7 +30,11 @@ function install(engine){
     try{sample=focus.start()}catch{}
     const wall=Date.now(),t=now();
     let search;
+<<<<<<< HEAD
     try{if(optimize&&!globalThis.__crLiveId)search=matches.begin(arguments[0])}catch{}
+=======
+    try{if(optimize)search=matches.begin(arguments[0])}catch{}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     try{return advance.apply(this,arguments);}
     finally{
       try{search?.close()}catch{}

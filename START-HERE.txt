@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 CIRCUIT Build 04.7   /   RL CAREER HUB 0.2.0-beta.38
 Windows offline career mod   |   Cumulative release through Build 04.7
 
@@ -116,11 +117,17 @@ Check Watched-Bots.json after launch. No bot packs are distributed.
 No recruitment, roster, OVR data or career save format changes in 04.7.
 
 Earlier build instructions and database notes
+=======
+CIRCUIT BUILD 04.6 DevTest   /   RL CAREER HUB 0.2.0-beta.38
+Windows offline career mod   |   Cumulative release through DevTest L5
+
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 1. Close Rocket League and Career Hub. Back up your save and keep your old
    mod folder until you have checked the new copy.
 2. Extract the entire ZIP into a fresh folder. No other Circuit patches needed.
 3. Double-click Play-Circuit-46.cmd in THIS folder. An old desktop shortcut
    may still launch the old build. Keep your existing career and logo cache.
+<<<<<<< HEAD
 4. Check for Build 04.7 DevTest / LOGOS 81/81 on the menu. For a new world only, the
    included file is Kickoff-2027-Full.rlworld. No reimport for an existing save.
 
@@ -223,6 +230,11 @@ Keep the previous folder and its Save-backups until you confirm the recovered sa
 If you used L6 backups, copy its Save-backups folder into this folder first.
 The original file is never overwritten. An existing readable backup is required.
 
+=======
+4. Check for 04.6 DevTest L5 / LOGOS 80/80 on the menu. For a new world only, the
+   included file is Kickoff-2027-Full.rlworld. No reimport for an existing save.
+
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 REQUIREMENTS
 Use your existing RL Career Hub beta.38, Rocket League, community bots,
 BakkesMod with its career plugin, and Node.js 24. The launcher checks
@@ -240,7 +252,11 @@ If art is missing, drag your previous mod folder onto Check-Logos.cmd.
 Check Logo-Report.txt and restart. Keep custom originals backed up.
 
 GUIDE
+<<<<<<< HEAD
 See docs/Technical-history.md for older technical notes. See Monthly-Draw.txt,
+=======
+Open DEVLOG.md for the in-game timeline or docs/Technical-history.md for detailed notes. See Monthly-Draw.txt,
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 Regional-33Plus.txt and Club-Run-Readme.txt for rules and controls.
 The files in docs/Patch-history are historical only. Ignore their install steps.
 To revert, close both games and restore the old folder and backup save.
@@ -248,14 +264,22 @@ To revert, close both games and restore the old folder and backup save.
 DISCORD PREVIEW
 Open Circuit-Motion-Preview.html in a desktop browser. Press F11 to go full screen and S to start the simulated showcase. Use left and right arrows to switch scenes, Esc to return. No career is opened.
 
+<<<<<<< HEAD
 Build 04.6.8 DevTest
+=======
+BUILD 04.6 DevTest
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 The Showcase folder contains square comparison sheets for the 80 changed
 club crests and the latest 30 dark-background changes. Both use the active
 Kickoff 2027 Full roster. APAC and OCE have no crest overrides.
 See All-Clubs.csv and All-Players.csv for the roster exports.
 The ZIP contains the mod, source and setup tools. Games, plugins, personal
 saves and your local logo cache are separate.
+<<<<<<< HEAD
 
+=======
+Open Showcase/Devlog.html for an interactive preview of the in-game release history.
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 
 L4 calendar
 On Home or in the full career calendar, select Sim to… then a future date or a season preset.
@@ -264,6 +288,7 @@ Start simulation advances your save and simulates your own matches.
 Stop takes effect between batches. Keep a backup. Finish a queued match before starting.
 Calendar simulation uses the normal daily engine and can take time.
 See Scoreboard-Labels.csv for the round names. Byes may leave some rounds empty.
+<<<<<<< HEAD
 
 Previous L6 update
 Advance once in an existing Kickoff 2027 Full career to apply eligible player updates.
@@ -282,3 +307,5 @@ L7 TEST REPORT
 See RLCH-Circuit-04.6-DevTest-L7-Verification.txt for benchmark limits and
 RLCH-Circuit-04.6-DevTest-L7-Tournament-Audit.csv for all five seasons.
 L8 rechecked matched profiles on 31 December 2026. Source revision dates appear in the player audit.
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

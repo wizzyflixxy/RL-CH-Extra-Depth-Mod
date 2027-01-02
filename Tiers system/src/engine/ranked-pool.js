@@ -68,11 +68,15 @@ function run(s,regions,simulate,enabled,detail=true){
   // One main simulation lane plus at most two workers, reserving a logical CPU.
   const large=sorted.filter(r=>r[1].length>=120).length;
   const lanes=sorted.length ? Math.ceil(sorted.reduce((sum,r)=>sum+r[1].length,0)/sorted[0][1].length) : 0;
+<<<<<<< HEAD
   // A second independent worker can cover the smaller regions while the
   // two largest run. Avoid a new lane if it would handle only a handful of players.
   const rest=sorted.slice(2).reduce((sum,r)=>sum+r[1].length,0);
   const extra=capacity>=5&&rest>=400?2:1;
   const n=Math.min(2,capacity-2,large-1,Math.max(extra,lanes-1));
+=======
+  const n=Math.min(2,capacity-2,large-1,lanes-1);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(n<1){report('Single-thread regional mode. Small workload or limited CPU capacity.');return results;}
   const jobs=[];
   let rows,localRunning=false;

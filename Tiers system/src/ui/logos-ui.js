@@ -27,7 +27,11 @@
     if(hit){URL.revokeObjectURL(hit.url);handles.delete(n)}
     if(value.length>1024&&typeof URL!=='undefined'&&typeof URL.createObjectURL==='function'&&typeof atob==='function'){
       try{
+<<<<<<< HEAD
         const type=/^data:(image\/(?:png|jpeg|webp|gif|svg\+xml));base64,/i.exec(value);
+=======
+        const type=/^data:(image\/(?:png|jpeg|webp|gif));base64,/i.exec(value);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
         if(type){
           const raw=atob(value.slice(type[0].length)),bytes=new Uint8Array(raw.length);
           for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
@@ -78,6 +82,7 @@
       t = Object.assign({}, t, { logo: 'btier:' + t.name });
     return origCrest.call(this, t, cls);
   };
+<<<<<<< HEAD
   // Shadow trees do not inherit the host crest CSS or document image error listeners.
   const xml=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
   const onFailure=ev=>{
@@ -118,5 +123,7 @@
       (cached?.startsWith('blob:')?' data-cr-raw="'+xml(name)+'"':'')+(other?' data-cr-next="'+xml(other)+'"':'')+
       ' style="display:block;width:100%;height:100%;object-fit:contain;object-position:center" src="'+xml(url)+'">';
   };
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   try { if(!window.__crBoot)render(); } catch (e) { /* no career open yet */ }
 })();

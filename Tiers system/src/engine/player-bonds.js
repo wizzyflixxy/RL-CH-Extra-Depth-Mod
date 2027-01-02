@@ -157,7 +157,11 @@ function install(engine, log = () => {}) {
     const u = s.playerTalk || {};
     if (s.coach) {
       const b = R.bondOf(s, { kind: 'coach' }), gain = b >= R.CLOSE ? COACH_GAIN.close : b >= R.GOOD ? COACH_GAIN.good : 0;
+<<<<<<< HEAD
       const was = p.ratingExact == null ? p.rating : p.ratingExact, now = Math.min(was + gain, Math.max(was, Math.min(200, p.potential || 99)));
+=======
+      const was = p.ratingExact == null ? p.rating : p.ratingExact, now = Math.min(was + gain, Math.max(was, Math.min(99, p.potential || 99)));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       if (now > was) { p.ratingExact = Math.round(now * 100) / 100; p.rating = Math.floor(p.ratingExact); }
     }
     // people who like you speak well of you to the manager

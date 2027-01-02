@@ -175,10 +175,17 @@ function finish(state, held, boost, fade) {
       const n = s.slots.filter((x) => x === id).length;
       // boost: the club headquarters' training multiplier, at 35% strength for the Academy. Above potential: beta.34 slows training
       // down (fade); an older game stops it at potential + 1
+<<<<<<< HEAD
       const cap = !fade && p.potential ? Math.min(200, p.potential + 1) : 200;
       const next = Math.max(20, Math.min(200, Math.max(cur, Math.min(cap, cur + gainFor(s.days, n, cur) * (boost || 1) * (fade ? fade(p, cur) : 1)))));
       s.gains[id] = Math.round((next - cur) * 100) / 100;
       p.ratingExact = next; p.rating = Math.max(20, Math.min(200, Math.floor(next)));
+=======
+      const cap = !fade && p.potential ? Math.min(99, p.potential + 1) : 99;
+      const next = Math.max(20, Math.min(99, Math.max(cur, Math.min(cap, cur + gainFor(s.days, n, cur) * (boost || 1) * (fade ? fade(p, cur) : 1)))));
+      s.gains[id] = Math.round((next - cur) * 100) / 100;
+      p.ratingExact = next; p.rating = Math.max(20, Math.min(99, Math.floor(next)));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     }
     s.rewarded = true;
   }

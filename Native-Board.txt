@@ -1,5 +1,9 @@
+<<<<<<< HEAD
 CIRCUIT 04.6 | Native specification
 CLUB KICK-OFF OPEN | EU | LB ROUND 2
 Blue EX Team | wins 0 | logo
 Orange Friction | wins 1 | abbreviation
 Circuit 04.6 native texture replaced
+=======
+CIRCUIT 04.6 | Native scoreboard ready. Waiting for a fixture.
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

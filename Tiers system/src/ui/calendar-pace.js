@@ -50,6 +50,10 @@
     console.info('CircuitTime '+(fast?'PaceShort':'PaceProbe')+' '+at+' '+Math.min(999999,Math.max(0,now-at)));
    }
    return Reflect.apply(fn,this,values);
+<<<<<<< HEAD
   },fast?65:delay,...args);
+=======
+  },fast?220:delay,...args);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  };
 })();

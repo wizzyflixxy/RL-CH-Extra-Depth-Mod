@@ -13,7 +13,11 @@ function setup(){
 }
 test('two confirmed dates required, native callback arguments preserved',()=>{
  const x=setup();x.click();
+<<<<<<< HEAD
  for(const ms of [2000,1000,65,65]){
+=======
+ for(const ms of [2000,1000,220,220]){
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    const t=x.schedule(ms===2000?2000:1000);assert.equal(t.delay,ms);assert.equal(t.fire(),15);x.ack();
  }
  assert.equal(x.schedule(500).delay,500);

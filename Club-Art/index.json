@@ -419,9 +419,12 @@
     "file": "Pioneers.png",
     "old": "Pioneers.png",
     "region": "SSA"
+<<<<<<< HEAD
   },
   "Wildcard": {
     "file": "Wildcard.png",
     "region": "OCE"
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
 }

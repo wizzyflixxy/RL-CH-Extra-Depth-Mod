@@ -122,7 +122,11 @@ function install(engine, opts = {}) {
       e.counted = true;
       for (const id of e.field) {
         const t = engine.teamById(s, id);
+<<<<<<< HEAD
         if (!t || !t.orgless || t.lwDisbanded) continue;
+=======
+        if (!t || !t.orgless) continue;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
         const c = t.u64Top32 && t.u64Top32.season === s.season ? t.u64Top32 : (t.u64Top32 = { season: s.season, n: 0 });
         const row = (open.standings || []).find((x) => x.teamId === id);
         if (row && row.placement) c.best = Math.min(c.best || 99, row.placement);
@@ -136,7 +140,11 @@ function install(engine, opts = {}) {
 
   // ========================= sponsor offers =========================
   function makeOffers(s, results, until) {
+<<<<<<< HEAD
     const t = me(s), list = t && t.orgless && !t.lwDisbanded ? offersFor(results, t.u64Grant || 0) : [];
+=======
+    const t = me(s), list = t && t.orgless ? offersFor(results, t.u64Grant || 0) : [];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (!list.length) return;
     const first = (s.events || []).filter((e) => e.kind === 'open').map((e) => e.startDate).sort()[0];
     // a week before Open 1: the day before its Play-In is drawn

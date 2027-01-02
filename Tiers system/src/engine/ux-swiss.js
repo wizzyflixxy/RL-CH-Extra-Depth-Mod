@@ -109,11 +109,15 @@ function install(engine, opts = {}) {
     if (!memo.has(id)) memo.set(id, freshStrength(s, id));
     return memo.get(id);
   };
+<<<<<<< HEAD
   const regionsOf = s => {
     const counts=new Map();
     for(const t of s.teams)if(t.tier!=='B'&&!t.nation)counts.set(t.region,(counts.get(t.region)||0)+1);
     return (s.regions||[]).map(r=>r.id).filter(id=>counts.get(id)>GROUP);
   };
+=======
+  const regionsOf = (s) => (s.regions || []).map((r) => r.id).filter((id) => tierA(s, id).length > GROUP);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   const playInOf = (s, e) => (maj(s).events || []).find((x) => x.playin && x.openId === e.openId && x.region === e.region);
   const rawSim = engine.simulateFixture; // captured before this module wraps it
 
@@ -131,8 +135,11 @@ function install(engine, opts = {}) {
   // ---------- planning: one Swiss event per Open and per big region, in the days before the Open ----------
   function plan(s) {
     const u = ens(s);
+<<<<<<< HEAD
     // No eligibility scan when every native Open already has a plan.
     if (!(s.events || []).some(e => e.kind === 'open' && e.stage !== 'done' && !u.planned[e.id])) return;
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const regs = regionsOf(s);
     if (!regs.length) return;
     const evs = (s.events || []).filter((e) => e.kind === 'open' && e.stage !== 'done');

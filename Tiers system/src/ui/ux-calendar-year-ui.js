@@ -89,6 +89,7 @@
       if(box){box.open=false;box.querySelector('summary').focus();e.preventDefault();e.stopPropagation();}
     },true);
   }
+<<<<<<< HEAD
   let legendPending = false, renderLists = null;
   const oList = calEventList;
   calEventList = function () { // eslint-disable-line no-global-assign
@@ -97,15 +98,27 @@
       if (!renderLists.all) renderLists.all = oList.call(this);
       all = renderLists.all.slice();
     } else all = oList.apply(this, arguments);
+=======
+  let legendPending = false;
+  const oList = calEventList;
+  calEventList = function () { // eslint-disable-line no-global-assign
+    const all = oList.apply(this, arguments);
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if (!legendPending) return all;
     legendPending = false;
     legendEvents=seasonEvents(all); return legendEvents;
   };
   const oPage = calendarBigHtml;
   calendarBigHtml = function () { // eslint-disable-line no-global-assign
+<<<<<<< HEAD
     const previous = legendPending, priorEvents=legendEvents, previousLists=renderLists; renderLists={}; legendEvents=null;
     legendPending = true;
     try { const html=oPage.apply(this, arguments); return foldLegend(html,legendEvents); } finally { legendPending = previous; legendEvents=priorEvents; renderLists=previousLists; }
+=======
+    const previous = legendPending, priorEvents=legendEvents; legendEvents=null;
+    legendPending = true;
+    try { const html=oPage.apply(this, arguments); return foldLegend(html,legendEvents); } finally { legendPending = previous; legendEvents=priorEvents; }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   };
   try { if(!window.__crBoot)render(); } catch (e) { /* no career open yet */ }
 })();
@@ -145,7 +158,10 @@
    const target=input.hidden?{season:year+Number(mode.value)-1}:{date:input.value};
    running=go.disabled=input.disabled=mode.disabled=true;bar.hidden=false;stop.textContent='Stop';
    let status='Paused',count=0,stalls=0;
+<<<<<<< HEAD
    const samples=[];
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    const startTime=Date.now(),startDay=Date.parse(first);
    const length=target.date?(Date.parse(target.date)-startDay)/86400000:Math.max(1,(target.season-year+1)*365-((startDay-Date.parse(C().startDate||first))/86400000%365));
    try{
@@ -154,6 +170,7 @@
      const elapsed=(Date.now()-startTime)/1000,days=(Date.parse(from)-startDay)/86400000;
      const progress=Math.min(.99,Math.max(0,days/length));
      bar.max=1;bar.value=progress;
+<<<<<<< HEAD
      samples.push({days,elapsed});
      while(samples.length>2 && days-samples[1].days>=21)samples.shift();
      const windowDays=days-samples[0].days;
@@ -161,6 +178,11 @@
      const eta=days>=7 && count>=3 && speed>0?Math.ceil(Math.max(0,length-days)*speed):0;
      out.textContent='S'+c.season+'  /  '+from+'   ·   '+(target.season?'≈':'')+Math.floor(progress*100)+'%'+(eta>0?'   ·   ~'+Math.floor(eta/60)+'m '+Math.floor(eta%60)+'s left':days<7?'   ·   Estimating…':'');
      await new Promise(resolve=>setTimeout(resolve,0));
+=======
+     const eta=days>0&&elapsed>=2?Math.ceil((length-days)*elapsed/days):0;
+     out.textContent='S'+c.season+'  /  '+from+'   ·   '+(target.season?'≈':'')+Math.floor(progress*100)+'%'+(eta>0?'   ·   ~'+Math.floor(eta/60)+'m '+Math.floor(eta%60)+'s left':'');
+     await new Promise(resolve=>setTimeout(resolve,35));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
      if(cancel)break;
      const req={a:'calendar-run',from,careerSeason:c.season,...target};
      const r=await window.hub.placeBet({kind:'uxwatch:'+JSON.stringify(req),ref:0,teamId:0,stake:0});

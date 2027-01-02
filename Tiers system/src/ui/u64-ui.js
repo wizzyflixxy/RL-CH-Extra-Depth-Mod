@@ -23,21 +23,36 @@
     let half = 0; // page of 32 ranks: 0 = ranks 1-32, 1 = 33-64, 2 = 65-96, 3 = 97-128
     const unified = () => !!(typeof preRegionNow === 'function' && preRegionNow() && ((preRegionNow().clubs || [])[0] || {}).u64Rank);
     const inHalf = (c) => Math.floor((c.u64Rank - 1) / 32) === half;
+<<<<<<< HEAD
     const pages = () => Math.max(1, Math.ceil(preRegionNow().clubs.length / 32));
     const pageName = k => {
       const r=preRegionNow(), code=String(r.id||'').replace(/_b$/,'').toUpperCase();
       return code+(k===0?' Top 32':' 33+'+(pages()>1?' · '+(k*32+1)+'–'+Math.min(r.clubs.length,k*32+32):''));
+=======
+    const pages = () => Math.max(2, Math.ceil(Math.max(...preRegionNow().clubs.map((c) => c.u64Rank)) / 32));
+    const pageName = k => {
+      const r=preRegionNow(), code=String(r.id||'').replace(/_b$/,'').toUpperCase();
+      return code+(k===0?' Top 32':' 33+'+(pages()>2?' · '+(k*32+1)+'–'+Math.min(r.clubs.length,k*32+32):''));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     };
     const origPre = preClubHtml;
     preClubHtml = function () { // eslint-disable-line no-global-assign
       if (!unified()) return origPre.apply(this, arguments);
       const clubs = preRegionNow().clubs;
+<<<<<<< HEAD
       if (!clubs[preClub]) preClub=0;
       half=Math.floor(preClub/32);
       const c = clubs[preClub];
       let h = origPre.apply(this, arguments);
       h=h.replaceAll('data-action="pre-club"','data-action="circuit-club"');
       const tabs = pages()===1 ? "" : '<label style="display:flex;align-items:center;gap:8px;margin:6px 0">Rank range <select data-kickoff-pages style="background:#172437;color:white;border:1px solid #71819b;border-radius:6px;padding:7px;min-width:132px">'+Array.from({length:pages()},(_,k)=>'<option value="'+k+'"'+(half===k?' selected':'')+'>'+pageName(k)+'</option>').join('')+'</select></label>';
+=======
+      if (half >= pages()) half = 0; // the region chosen before had more clubs
+      if (!clubs[preClub] || !inHalf(clubs[preClub])) preClub = Math.max(0, clubs.findIndex(inHalf));
+      const c = clubs[preClub];
+      let h = origPre.apply(this, arguments);
+      const tabs = pages()>2 ? '<label style="display:flex;align-items:center;gap:8px;margin:6px 0">Rank range <select data-kickoff-pages style="background:#172437;color:white;border:1px solid #71819b;border-radius:6px;padding:7px;min-width:132px">'+Array.from({length:pages()},(_,k)=>'<option value="'+k+'"'+(half===k?' selected':'')+'>'+pageName(k)+'</option>').join('')+'</select></label>' : '<div class="ptabs u64-pick">' + Array.from({ length: pages() }, (_, k) => [pageName(k), k]).map(([n, k]) => '<button type="button" class="ptab' + (half === k ? ' active' : '') + '" data-action="u64-half" data-half="' + k + '">' + T(n) + '</button>').join('') + '</div>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       h = h.replace('<div class="pick-left">', '<div class="pick-left">' + tabs);
       h = h.replace(/(<div class="pick-club-name">[\s\S]*?)(<\/div>)/, (m, a, z) => a + '<span class="u64-tag">' + T('Top {n}', { n: c.u64Rank }) + (c.orgless ? ' · <b>' + T('Orgless') + '</b>' : '') + '</span>' + z);
       // an Orgless club has no board: say so instead of the five expectations
@@ -53,16 +68,24 @@
       render();
     },true);
     document.addEventListener('click', (e) => {
+<<<<<<< HEAD
       const el = e.target.closest && e.target.closest('[data-action="u64-half"],[data-action="pre-club"],[data-action="circuit-club"]');
+=======
+      const el = e.target.closest && e.target.closest('[data-action="u64-half"],[data-action="pre-club"]');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       if (!el || !unified()) return;
       e.stopImmediatePropagation(); e.preventDefault();
       const clubs = preRegionNow().clubs;
       if (el.dataset.action === 'u64-half') { half = Number(el.dataset.half); preClub = clubs.findIndex(inHalf); }
+<<<<<<< HEAD
       else {
         const step=Number(el.dataset.step)<0?-1:1;
         preClub=(Number(preClub)+clubs.length+step)%clubs.length;
         half=Math.floor(preClub/32);
       }
+=======
+      else { const idx = clubs.map((c, i) => (inHalf(c) ? i : -1)).filter((i) => i >= 0), at = Math.max(0, idx.indexOf(preClub)); preClub = idx[(at + idx.length + (parseInt(el.dataset.step, 10) || 1)) % idx.length]; }
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       render();
     }, true);
   }

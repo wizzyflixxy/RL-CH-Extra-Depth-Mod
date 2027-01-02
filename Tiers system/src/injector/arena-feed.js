@@ -26,7 +26,11 @@ function start(f,root){
      else if(unit==='m/s')d.GoalSpeed*=3.6;
     }
     view.update(msg.Event,d);
+<<<<<<< HEAD
     if(msg.Event==='MatchEnded')last=Date.now();
+=======
+    if(msg.Event==='MatchEnded'){visible=false;udp.send(encode([]),49146,'127.0.0.1')}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     if(msg.Event==='MatchDestroyed'){visible=false;udp.send(encode([]),49146,'127.0.0.1')}
    }catch(e){if(!online)log('Feed error '+e.message)}
   };

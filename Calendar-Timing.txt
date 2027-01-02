@@ -1,5 +1,6 @@
 CIRCUIT 04.6 STUDIO | milliseconds since launch | overlapping intervals, do not add
 Start .. End | duration | activity
+<<<<<<< HEAD
 237656 .. 238737 | 1081 | LongFrame
 237656 .. 237656 | 0 | ReportedScripts
 239674 .. 240220 | 546 | Other request
@@ -150,3 +151,155 @@ Start .. End | duration | activity
 2462968 .. 2462971 | 3 | Save request
 2465453 .. 2465454 | 1 | Save request
 2465706 .. 2465706 | 0 | Save request
+=======
+574724 .. 574840 | 116 | LongFrame
+574724 .. 574724 | 0 | ReportedScripts
+574732 .. 574840 | 108 | LongTask
+574839 .. 574840 | 1 | LayoutToFrameEnd
+578254 .. 578356 | 102 | LongFrame
+578254 .. 578254 | 0 | ReportedScripts
+578254 .. 578356 | 102 | LongTask
+578356 .. 578356 | 0 | LayoutToFrameEnd
+584970 .. 585072 | 102 | LongFrame
+584970 .. 584970 | 0 | ReportedScripts
+585072 .. 585072 | 0 | LayoutToFrameEnd
+588323 .. 588441 | 118 | LongFrame
+588323 .. 588323 | 0 | ReportedScripts
+588323 .. 588441 | 118 | LongTask
+588440 .. 588440 | 0 | LayoutToFrameEnd
+600697 .. 605491 | 4794 | Other request
+600711 .. 600931 | 220 | Engine | ranked 129 | days 1 | gap since last engine end 137545
+600931 .. 601209 | 278 | Engine | ranked 154 | days 1 | gap since last engine end 0
+600931 .. 605491 | 4560 | After engine | roster index off | process CPU ms 5109 | synchronous ms 4560
+601209 .. 601441 | 232 | Engine | ranked 130 | days 1 | gap since last engine end 0
+605549 .. 606161 | 612 | LongTask
+605549 .. 606163 | 614 | LongFrame
+605549 .. 605549 | 0 | ReportedScripts
+606201 .. 606424 | 223 | Engine | ranked 133 | days 1 | gap since last engine end 4760
+606201 .. 611247 | 5046 | Other request
+606424 .. 606607 | 183 | Engine | ranked 99 | days 1 | gap since last engine end 0
+606424 .. 611247 | 4823 | After engine | roster index off | process CPU ms 5234 | synchronous ms 4823
+606607 .. 606865 | 258 | Engine | ranked 121 | days 1 | gap since last engine end 0
+606865 .. 607054 | 189 | Engine | ranked 107 | days 1 | gap since last engine end 0
+611305 .. 611871 | 566 | LongTask
+611305 .. 611873 | 568 | LongFrame
+611305 .. 611305 | 0 | ReportedScripts
+611872 .. 611873 | 1 | LayoutToFrameEnd
+611906 .. 612273 | 367 | Engine | ranked 114 | days 1 | gap since last engine end 4852
+611906 .. 617332 | 5426 | Other request
+612273 .. 617332 | 5059 | After engine | roster index off | process CPU ms 5406 | synchronous ms 5059
+612274 .. 612517 | 243 | Engine | ranked 115 | days 1 | gap since last engine end 1
+612517 .. 612826 | 309 | Engine | ranked 165 | days 1 | gap since last engine end 0
+617394 .. 618037 | 643 | LongTask
+617394 .. 618039 | 645 | LongFrame
+617394 .. 617394 | 0 | ReportedScripts
+618038 .. 618038 | 0 | LayoutToFrameEnd
+618540 .. 618747 | 207 | Engine | ranked 121 | days 1 | gap since last engine end 5714
+618540 .. 623545 | 5005 | Other request
+618747 .. 618936 | 189 | Engine | ranked 108 | days 1 | gap since last engine end 0
+618747 .. 623545 | 4798 | After engine | roster index off | process CPU ms 5266 | synchronous ms 4798
+618936 .. 619167 | 231 | Engine | ranked 126 | days 1 | gap since last engine end 0
+619168 .. 619372 | 204 | Engine | ranked 120 | days 1 | gap since last engine end 1
+623610 .. 624963 | 1353 | LongTask
+625549 .. 625809 | 260 | Engine | ranked 112 | days 1 | gap since last engine end 6177
+625549 .. 630590 | 5041 | Other request
+625809 .. 626047 | 238 | Engine | ranked 113 | days 1 | gap since last engine end 0
+625809 .. 630590 | 4781 | After engine | roster index off | process CPU ms 5046 | synchronous ms 4781
+626047 .. 626255 | 208 | Engine | ranked 122 | days 1 | gap since last engine end 0
+630654 .. 631965 | 1311 | LongTask
+632547 .. 632747 | 200 | Engine | ranked 113 | days 1 | gap since last engine end 6292
+632547 .. 638794 | 6247 | Other request
+632747 .. 632975 | 228 | Engine | ranked 111 | days 1 | gap since last engine end 0
+632747 .. 638794 | 6047 | After engine | roster index off | process CPU ms 6391 | synchronous ms 6047
+632975 .. 633180 | 205 | Engine | ranked 121 | days 1 | gap since last engine end 0
+633179 .. 634274 | 1095 | Engine | ranked 116 | days 1 | gap since last engine end -1
+638910 .. 641217 | 2307 | LongTask
+641545 .. 641564 | 19 | Engine | ranked 0 | days 0 | gap since last engine end 7271
+641545 .. 648288 | 6743 | Other request
+641564 .. 648288 | 6724 | After engine | roster index off | process CPU ms 6765 | synchronous ms 6724
+648407 .. 651075 | 2668 | LongTask
+651537 .. 651556 | 19 | Engine | ranked 0 | days 0 | gap since last engine end 9973
+651537 .. 657020 | 5483 | Other request
+651556 .. 657020 | 5464 | After engine | roster index off | process CPU ms 5859 | synchronous ms 5464
+652021 .. 652499 | 478 | Engine | ranked 84 | days 1 | gap since last engine end 465
+657154 .. 660513 | 3359 | LongTask
+660549 .. 660569 | 20 | Engine | ranked 0 | days 0 | gap since last engine end 8050
+660549 .. 666528 | 5979 | Other request
+660569 .. 666528 | 5959 | After engine | roster index off | process CPU ms 6296 | synchronous ms 5959
+660866 .. 660883 | 17 | Engine | ranked 0 | days 0 | gap since last engine end 297
+660988 .. 661006 | 18 | Engine | ranked 0 | days 0 | gap since last engine end 105
+661030 .. 661295 | 265 | Engine | ranked 59 | days 1 | gap since last engine end 24
+666683 .. 668013 | 1330 | LongTask
+666683 .. 668015 | 1332 | LongFrame
+666683 .. 666683 | 0 | ReportedScripts
+668015 .. 668015 | 0 | LayoutToFrameEnd
+668550 .. 668569 | 19 | Engine | ranked 0 | days 0 | gap since last engine end 7255
+668550 .. 674215 | 5665 | Other request
+668569 .. 674215 | 5646 | After engine | roster index off | process CPU ms 6062 | synchronous ms 5646
+668585 .. 668600 | 15 | Engine | ranked 0 | days 0 | gap since last engine end 16
+668623 .. 668912 | 289 | Engine | ranked 181 | days 1 | gap since last engine end 23
+668913 .. 669110 | 197 | Engine | ranked 104 | days 1 | gap since last engine end 1
+669110 .. 669290 | 180 | Engine | ranked 93 | days 1 | gap since last engine end 0
+674360 .. 675699 | 1339 | LongTask
+676545 .. 676818 | 273 | Engine | ranked 159 | days 1 | gap since last engine end 7255
+676545 .. 682701 | 6156 | Other request
+676818 .. 682701 | 5883 | After engine | roster index off | process CPU ms 6141 | synchronous ms 5883
+676819 .. 677147 | 328 | Engine | ranked 127 | days 1 | gap since last engine end 1
+677153 .. 677170 | 17 | Engine | ranked 0 | days 0 | gap since last engine end 6
+677176 .. 677420 | 244 | Engine | ranked 123 | days 1 | gap since last engine end 6
+682913 .. 687617 | 4704 | LongTask
+688539 .. 693775 | 5236 | Other request
+688540 .. 688815 | 275 | Engine | ranked 132 | days 1 | gap since last engine end 11120
+688815 .. 693775 | 4960 | After engine | roster index off | process CPU ms 5125 | synchronous ms 4960
+688817 .. 688832 | 15 | Engine | ranked 0 | days 0 | gap since last engine end 2
+688840 .. 689065 | 225 | Engine | ranked 111 | days 1 | gap since last engine end 8
+689066 .. 689281 | 215 | Engine | ranked 113 | days 1 | gap since last engine end 1
+693877 .. 696315 | 2438 | LongTask
+696537 .. 696783 | 246 | Engine | ranked 136 | days 1 | gap since last engine end 7256
+696537 .. 701966 | 5429 | Other request
+696783 .. 697041 | 258 | Engine | ranked 127 | days 1 | gap since last engine end 0
+696783 .. 701966 | 5183 | After engine | roster index off | process CPU ms 5391 | synchronous ms 5183
+697041 .. 697276 | 235 | Engine | ranked 128 | days 1 | gap since last engine end 0
+702070 .. 704207 | 2137 | LongTask
+704300 .. 704629 | 329 | Engine | ranked 123 | days 1 | gap since last engine end 7024
+704300 .. 709703 | 5403 | Other request
+704630 .. 704871 | 241 | Engine | ranked 115 | days 1 | gap since last engine end 1
+704630 .. 709703 | 5073 | After engine | roster index off | process CPU ms 5312 | synchronous ms 5073
+704871 .. 705069 | 198 | Engine | ranked 105 | days 1 | gap since last engine end 0
+709813 .. 710791 | 978 | LongTask
+709813 .. 710793 | 980 | LongFrame
+709813 .. 709813 | 0 | ReportedScripts
+710793 .. 710793 | 0 | LayoutToFrameEnd
+710829 .. 711086 | 257 | Engine | ranked 143 | days 1 | gap since last engine end 5760
+710829 .. 716072 | 5243 | Other request
+711086 .. 711321 | 235 | Engine | ranked 123 | days 1 | gap since last engine end 0
+711086 .. 716072 | 4986 | After engine | roster index off | process CPU ms 5313 | synchronous ms 4986
+711322 .. 711576 | 254 | Engine | ranked 122 | days 1 | gap since last engine end 1
+716177 .. 717208 | 1031 | LongTask
+716177 .. 717215 | 1038 | LongFrame
+716177 .. 716177 | 0 | ReportedScripts
+717214 .. 717215 | 1 | LayoutToFrameEnd
+717242 .. 717288 | 46 | Render
+717288 .. 717314 | 26 | Frame
+726378 .. 730273 | 3895 | Other request
+730374 .. 731362 | 988 | LongFrame
+730374 .. 730412 | 38 | ReportedScripts
+731308 .. 735126 | 3818 | Other request
+731360 .. 731361 | 1 | LayoutToFrameEnd
+735224 .. 736214 | 990 | LongFrame
+735224 .. 735277 | 53 | ReportedScripts
+736142 .. 740063 | 3921 | Other request
+736146 .. 736198 | 52 | Render
+736198 .. 736215 | 17 | Frame
+736213 .. 736214 | 1 | LayoutToFrameEnd
+740165 .. 741146 | 981 | LongFrame
+740165 .. 740165 | 0 | ReportedScripts
+741140 .. 744964 | 3824 | Other request
+745066 .. 746044 | 978 | LongFrame
+745066 .. 745066 | 0 | ReportedScripts
+746044 .. 746044 | 0 | LayoutToFrameEnd
+868937 .. 868990 | 53 | Render
+868990 .. 869025 | 35 | Frame
+876271 .. 876322 | 51 | Render
+876322 .. 876345 | 23 | Frame
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

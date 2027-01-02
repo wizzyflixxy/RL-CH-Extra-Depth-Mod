@@ -98,7 +98,11 @@ body .cb-head ~ :is(div,section,nav):not(.cb-grid,.cb-head,.cb-art):has(+ .cb-gr
 }
 body .cb-head ~ :is(div,section,nav):has(+ .cb-grid):not(:has(.cb-cell,.cb-dow)):has(>:nth-child(6))>*{flex:none!important;white-space:nowrap!important}
 body .mod-version-label:after{content:"  /  ARENA 02"}
+<<<<<<< HEAD
 body .mod-version-label:after{content:"  /  Build 04.7  /  LOGOS " attr(data-crest-count) "/81"}
+=======
+body .mod-version-label:after{content:"  /  04.6 DevTest L5  /  LOGOS " attr(data-crest-count) "/80"}
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 .depth-dialog{width:min(880px,88vw);max-height:82vh;padding:0;border:1px solid #495564;border-radius:0;background:#111820;color:#eef3f8;font:15px/1.5 "Segoe UI",sans-serif}
 .depth-dialog::backdrop{background:#030609ce}
 .depth-dialog header{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;padding:12px 22px;background:#1c2633;border-left:4px solid #ee3548}
@@ -601,7 +605,11 @@ body dialog.circuit-history button{padding:8px 4px;font-size:13px}
 .circuit-history nav{gap:3px;flex-wrap:wrap}
 }
 
+<<<<<<< HEAD
 /* Build 04.7. Keep badge dimensions independent of native crest crops. */
+=======
+/* DevTest L5. Keep badge dimensions independent of native crest crops. */
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 body .tbl.c62-table .c62-name{display:inline-flex!important;align-items:center;vertical-align:middle;gap:8px;min-width:0}
 body .tbl.c62-table .c62-badge{--l1-size:16px;display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 20px!important;width:20px!important;height:20px!important;overflow:visible}
 body .stand-card .tbl.c62-table .c62-badge{--l1-size:14px;flex-basis:18px!important;width:18px!important;height:18px!important}
@@ -788,6 +796,7 @@ html body .season-screen .big-cal .cal-head button{height:22px}
 html body .season-screen .big-cal .cal-cell{gap:2px;padding:0 3px}
 html body .season-screen .big-cal .cal-grid{gap:2px!important}
 }
+<<<<<<< HEAD
 
 /* Circuit / World Editor */
 html body .pre.wed{
@@ -937,3 +946,5 @@ html body .d4 nav button.current{background:#24394e!important;box-shadow:inset 3
  html:not(.mod-still) body :is(.pre.pick,.pre.wed,.career-dark .career,.career:has(.navrow))::before{content:"";position:fixed;inset:0 0 -160px -320px;pointer-events:none;z-index:-1;background:repeating-linear-gradient(116.565deg,transparent 0 112px,#6ba4d30a 112px 142px,transparent 142px 150px,#fa375012 150px 152px,transparent 152px 357.771px);animation:r9move 15s linear infinite!important}
 }
 @media(max-height:780px){html body .pre.pick{padding:9vh 3vw 50px!important;gap:8px!important}html body .pre.wed{padding:54px 2vw 50px!important}html body .tn-page .tn-card{padding:12px}}
+=======
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf

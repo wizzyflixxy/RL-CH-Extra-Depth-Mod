@@ -3,7 +3,11 @@
 const D=window.__depth;
 const esc=x=>String(x??'—').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const avg=(v,n)=>n?(v/n).toFixed(1):'—',pct=(v,n)=>n?avg(v*100,n)+'%':'—';
+<<<<<<< HEAD
 const tabs=['Watch','Rankings','Teams','Players','H2H','Clubs','Market','Lineup','System','Power','Attributes','All-Stars','Chemistry','Profiles','World News','Recruitment','Scouting','Rivalries','Career History','Club History','World Records','Broadcast','Upcoming'];
+=======
+const tabs=['Watch','Rankings','Teams','Players','What if','H2H','Clubs','Market','Lineup','System'];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 const btn=(a,t,id='')=>'<button type="button" data-do="'+esc(a)+'" data-id="'+esc(id)+'">'+esc(t)+'</button>';
 const table=(heads,rows)=>'<table><thead><tr>'+heads.split('|').map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(rows.length?'':'<p>No results found</p>');
 const select=(key,items,val)=>'<select aria-label="'+key+'" data-set="'+key+'">'+items.map(([id,n])=>'<option value="'+esc(id)+'" '+(String(id)===String(val)?'selected':'')+'>'+esc(n)+'</option>').join('')+'</select>';
@@ -30,16 +34,25 @@ document.addEventListener('click',ev=>{
   }
  const club=id=>clubs.get(String(id)),name=id=>esc(club(id)?.name??id),region=t=>String(t?.region||'').replace(/_b$/,'');
  const search=v=>String(v).toLowerCase().includes(opt.q.toLowerCase());
+<<<<<<< HEAD
  let meetings=new Map(),bonds,cached=null,page=0,powerRows,attrRows,stars;
  function sync(){cached=null;
   s=C();clubs=new Map(s.teams.map(t=>[String(t.id),t]));players=new Map(s.players.map(t=>[String(t.id),t]));
   events=(s.customTournaments?.events||[]).filter(x=>x.stages?.length).sort((a,b)=>b.startDate.localeCompare(a.startDate));
   e=events.find(x=>String(x.id)===opt.event)||events.find(x=>x.status==='live')||events[0];
   meetings.clear();ranks=bonds=powerRows=attrRows=stars=null;regions=[['','All regions'],...[...new Set(s.teams.map(region))].filter(Boolean).sort().map(v=>[v,v.toUpperCase()])];
+=======
+ function sync(){
+  s=C();clubs=new Map(s.teams.map(t=>[String(t.id),t]));players=new Map(s.players.map(t=>[String(t.id),t]));
+  events=(s.customTournaments?.events||[]).filter(x=>x.stages?.length).sort((a,b)=>b.startDate.localeCompare(a.startDate));
+  e=events.find(x=>String(x.id)===opt.event)||events.find(x=>x.status==='live')||events[0];
+  ranks=D.ranks(s);regions=[['','All regions'],...[...new Set(s.teams.map(region))].filter(Boolean).sort().map(v=>[v,v.toUpperCase()])];
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
  }
  function body(){
   const p=s.depthWatch||{queue:[],teams:[],events:[]},d=s.depth4||{},ok=id=>!opt.region||region(club(id))===opt.region;
   const follow=t=>btn('teams',p.teams.includes(t.id)?'Following':'Follow',t.id);
+<<<<<<< HEAD
   function paged(rows,heads,make){
    const pages=Math.max(1,Math.ceil(rows.length/50));
    page=Math.max(0,Math.min(pages-1,page));
@@ -155,6 +168,22 @@ document.addEventListener('click',ev=>{
 
    }
    const list=(ranks??=D.ranks(s)).map((r,i)=>({...r,i})).filter(r=>ok(r.id)&&search(club(r.id)?.name));
+=======
+  if(opt.tab==='Rankings'){
+   const menu=select('ranking',[['','RLCS season'],['top','Top 32'],['plus','33+'],['elo','World Elo']],opt.ranking||'');
+   if(opt.ranking!=='elo'){
+    const ranked=D.coefficient(s),odds=D.potOdds(s,ranked);
+    const monthly=r=>{
+     if(!D.monthlyPots[r.region])return '—';
+     if(r.rank<=12)return '<span style="color:#ff7988">Ineligible</span>';
+     const p=odds.get(r.id);
+     return p?'<span style="color:'+['#c2a5ff','#74bcff','#5fe3b7','#ffd669','#ff9965','#c6d6ee'][p.pot-1]+'">Pot '+p.pot+' · '+(100*p.chance).toFixed(2)+'%</span>':'Roster incomplete';
+    };
+    const rows=ranked.filter(r=>ok(r.id)&&search(club(r.id)?.name)&&(opt.ranking==='top'?r.rank<=32:opt.ranking==='plus'?r.rank>32:true));
+    return menu+'<details><summary>How season points work</summary><p>Swiss entry +1. Swiss groups add 3 / 2 / 1 / 0 for each band of four places. GSL entry +4. GSL groups add 3 / 2 / 1 / 0 for each pair of places. Playoffs add 4 for 7th–8th, 6 for 5th–6th, 10 for 3rd–4th or 14 for 2nd.</p><p>An Open title or direct berth sets that Open to 30 total. Kick-Off LAN awards 90–200, Regional League 8–50 and Club Finale 220–380. LAN placement replaces the participation minimum. No points per game. Monthlies and EWC are excluded.</p><p>Ties use best finish, latest finish and opening order. Open titles and direct berths are equal. Monthly draws lock at bracket creation. Redirect draws 111 EU teams and Frost draws 52 NA teams. Ranks 1–12 are excluded. Odds are equal within each pot. The highest selected seeds receive byes.</p></details>'+table('Rank|Region|Club|Total|Kick-Off Open|Kick-Off LAN|League Open|League|Club Finale|Monthly draw',rows.map(r=>[r.rank,esc(r.region.toUpperCase())+(r.rank<=32?' Top 32':' 33+'),rankingName(club(r.id)),'<b>'+r.points+'</b>',r.open,r.kick,r.leagueOpen,r.league,r.finale,monthly(r)]));
+   }
+   const list=ranks.map((r,i)=>({...r,i})).filter(r=>ok(r.id)&&search(club(r.id)?.name));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
    return menu+'<p>Global movement and peaks update at event close. Points decay toward 1,000 after 30 idle days.</p>'+table('Rank|World|Club|Points|Move|Peak|W–L|Form|LAN series|Same lineup|History',list.slice(0,100).map(({id,points,t,i},k)=>[k+1,i+1,name(id),points.toFixed(1),t.move??'—',t.best??'—',t.w+'–'+t.l,t.form,t.lan,t.run||'—','<details><summary>Last 8</summary>'+ (t.history||[]).map(h=>esc(h.join(' · '))).join('<br>')+'</details>']).filter(r=>search(r[2])));
   }
   if(opt.tab==='H2H'){
@@ -196,6 +225,7 @@ document.addEventListener('click',ev=>{
    }else{
     text+='<p>Cost planner · Local estimates only. Enter amounts in career currency.</p>'+['Buyout or loan fee','Wages over term','Bonus per win','Expected wins'].map((v,i)=>'<label>'+v+' <input style="width:100px" type="number" min="0" data-cost="'+i+'" value="'+opt.offer[i]+'"></label>').join('')+'<p id="cost">Total '+(opt.offer[0]+opt.offer[1]+opt.offer[2]*opt.offer[3])+'</p>';
    }
+<<<<<<< HEAD
    if(!trial&&window.__livingWorld?.circuit(s)){
     const bid=s.livingWorld?.bid;
     const pending=bid?' · Reported interest from '+name(bid.to)+' in '+esc(players.get(String(bid.player))?.name):'';
@@ -205,11 +235,19 @@ document.addEventListener('click',ev=>{
    }
    const candidates=s.players.filter(x=>!x.retired&&search(x.name)&&(opt.kind==='all'||opt.kind==='expiring'&&x.contractSeasons===1||opt.kind==='mine'&&x.teamId===t.id||!opt.kind&&(x.freeAgent||x.teamId===-1))).sort((a,b)=>b.rating-a.rating);
    return text+select('kind',[['','Free agents'],['all','All players'],['mine','My squad'],['expiring','One season left']],opt.kind)+table('Player|Club|Age|OVR|Potential|Term|Wage|Recent points|Trial',candidates.slice(0,100).map(x=>[esc(x.name),name(x.teamId),esc(x.age),esc(reported(x)),report(x).traits?esc(x.potential):'—',esc(x.contractSeasons),esc(x.wage),d.players?.[x.id]?.[18]??'—',btn('try','Try',x.id)]));
+=======
+   const candidates=s.players.filter(x=>!x.retired&&search(x.name)&&(opt.kind==='all'||opt.kind==='expiring'&&x.contractSeasons===1||opt.kind==='mine'&&x.teamId===t.id||!opt.kind&&(x.freeAgent||x.teamId===-1))).sort((a,b)=>b.rating-a.rating);
+   return text+select('kind',[['','Free agents'],['all','All players'],['mine','My squad'],['expiring','One season left']],opt.kind)+table('Player|Club|Age|OVR|Potential|Term|Wage|Recent points|Trial',candidates.slice(0,100).map(x=>[esc(x.name),name(x.teamId),esc(x.age),esc(x.rating),esc(x.potential),esc(x.contractSeasons),esc(x.wage),d.players?.[x.id]?.[18]??'—',btn('try','Try',x.id)]));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
   if(opt.tab==='System'){
    const art=window.__circuitCache;
    const panel=art?'<h3>Shared club logos</h3><p>'+art.available+' of '+art.total+' clubs have artwork · '+(art.stored||0)+' shared files · '+art.imported+' imported this launch</p><p>'+esc(art.dir)+'</p><p>'+esc(art.errors?.[0]||'Drag an older mod folder onto Check-Logos.cmd to import more artwork. Restart Circuit to refresh.')+'</p>':'';
+<<<<<<< HEAD
    return panel+btn('measure','Measure save data')+'<p id="measurement"></p>';
+=======
+   return panel+'<p>Optional AI custom 3v3 effects · '+(s.depthEffects?'On':'Off')+'</p>'+btn('effects',s.depthEffects?'Disable effects':'Enable effects')+'<p>First recorded LAN games −1, 20+ games +1. Eight series with the same lineup and three wins in the last five +1. Applied during supported simulations only. Odds remain roster based.</p>'+btn('measure','Measure save data')+'<p id="measurement"></p>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
   if(opt.tab==='Players'){
    const pool=opt.scope==='event'?e?.depthPlayers:d.players;
@@ -255,9 +293,15 @@ document.addEventListener('click',ev=>{
   return '<p>Scenario only · Qualification if the table ended here. Position bounds use wins, allowing ties both ways. Nothing is saved.</p>'+btn('reset','Clear scores')+table('Place|Club|Wins|Position bounds|Projected outcome',order.map((id,k)=>[k+1,name(id),wins.get(id),1+order.filter(x=>wins.get(x)>wins.get(id)+left.get(id)).length+'–'+(order.length-order.filter(x=>wins.get(x)+left.get(x)<wins.get(id)).length),routes.label(id)]))+fixtures;
  }
  function draw(){
+<<<<<<< HEAD
   const regional=['Rankings','Teams','Players','Watch','Clubs','Power','Attributes','All-Stars','Chemistry'].includes(opt.tab);
   const event=['Watch','Players','Teams','All-Stars','Broadcast'].includes(opt.tab);
   box.innerHTML='<header><b>MATCH CENTRE &nbsp; / &nbsp; '+esc(s.currentDate)+'</b>'+btn('exit','Close')+'</header><main><nav aria-label="Match Centre">'+[['Competition',0,2],['Analysis',2,5],['Management',5,8],['Performance',9,14],['Living World',14,23],['Settings',8,9]].map(([label,a,b])=>'<div><strong>'+label+'</strong>'+tabs.slice(a,b).map(t=>btn('tab',t,t)).join('')+'</div>').join('')+'</nav><div class="d44-content"><p role="status">'+esc(msg)+'</p>'+(event?select('event',[...(opt.tab==='Watch'?[['','All events']]:[]),...events.map(x=>[x.id,x.name+' · '+x.startDate])],opt.event|| (opt.tab==='Watch'?'':e?.id)):'')+(regional?select('region',regions,opt.region):'')+(!['System'].includes(opt.tab)?'<input placeholder="Search…" aria-label="Search" value="'+esc(opt.q)+'">':'')+'<section>'+body()+'</section></div></main>';
+=======
+  const regional=['Rankings','Teams','Players','Watch','Clubs'].includes(opt.tab);
+  const event=['Watch','Players','Teams','What if'].includes(opt.tab);
+  box.innerHTML='<header><b>MATCH CENTRE &nbsp; / &nbsp; '+esc(s.currentDate)+'</b>'+btn('exit','Close')+'</header><main><nav aria-label="Match Centre">'+[['Competition',0,2],['Analysis',2,6],['Management',6,9],['Settings',9,10]].map(([label,a,b])=>'<div><strong>'+label+'</strong>'+tabs.slice(a,b).map(t=>btn('tab',t,t)).join('')+'</div>').join('')+'</nav><div class="d44-content"><p role="status">'+esc(msg)+'</p>'+(event?select('event',[...(opt.tab==='Watch'?[['','All events']]:[]),...events.map(x=>[x.id,x.name+' · '+x.startDate])],opt.event|| (opt.tab==='Watch'?'':e?.id)):'')+(regional?select('region',regions,opt.region):'')+(!['System','What if'].includes(opt.tab)?'<input placeholder="Search…" aria-label="Search" value="'+esc(opt.q)+'">':'')+'<section>'+body()+'</section></div></main>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   box.querySelector('nav [data-id="'+opt.tab+'"]').className='current';
  }
  box.oninput=ev=>{
@@ -265,11 +309,19 @@ document.addEventListener('click',ev=>{
     const v=opt.offer;v[ev.target.dataset.cost]=Math.max(0,Math.min(1e10,Number(ev.target.value)||0));
     box.querySelector('#cost').textContent='Total '+(v[0]+v[1]+v[2]*v[3]).toLocaleString();return;
   }
+<<<<<<< HEAD
   if(ev.target.tagName==='INPUT'){page=0;opt.q=ev.target.value;delete opt.person49;delete opt.club49;box.querySelector('section').innerHTML=body();}};
  box.onchange=ev=>{
   const k=ev.target.dataset.set,v=ev.target.value;if(!k)return;
   if(k.startsWith('pick'))opt.picks[k.slice(4)]=v?v.split(',').map(Number):null;
   else opt[k]=v;page=0;
+=======
+  if(ev.target.tagName==='INPUT'){opt.q=ev.target.value;box.querySelector('section').innerHTML=body();}};
+ box.onchange=ev=>{
+  const k=ev.target.dataset.set,v=ev.target.value;if(!k)return;
+  if(k.startsWith('pick'))opt.picks[k.slice(4)]=v?v.split(',').map(Number):null;
+  else opt[k]=v;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(k==='event'){opt.picks={};sync();}
   draw();
  };
@@ -280,6 +332,7 @@ document.addEventListener('click',ev=>{
     if(a==='board')window.__depthCastStart?.(id);else console.info('DepthCast/'+a+'/0');
     return;
   }
+<<<<<<< HEAD
   if(a==='profile48'||a==='compare48'||a==='clear48'){
    if(a==='profile48')opt.primary=id;
    if(a==='compare48')opt.compare=id;
@@ -298,6 +351,9 @@ document.addEventListener('click',ev=>{
   }
   if(a==='prev9'||a==='next9'){page+=a==='next9'?1:-1;draw();return;}
   if(a==='tab')page=0;
+=======
+  if(a==='exit')return box.close();
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   if(a==='tab')Object.assign(opt,{tab:id,q:'',kind:'',region:''});
   else if(a==='slot')opt.slot=Number(id);
   else if(a==='restore')opt.trial=[];
@@ -316,7 +372,11 @@ document.addEventListener('click',ev=>{
    if(a==='sim-one'&&!confirm('Simulate this series now?'))return;
    busy=true;
    try{
+<<<<<<< HEAD
     const req=a?.startsWith('lw-')?{a:'living-world',key:a.slice(3),id}:a==='focus48'?{a,id,key:box.querySelector('[data-set="focus'+id+'"]').value}:a==='watch'?{a,fixtureId:id}:['effects','sim-one'].includes(a)?{a,id}:{a:'desk',key:a,id};
+=======
+    const req=a==='watch'?{a,fixtureId:id}:['effects','sim-one'].includes(a)?{a,id}:{a:'desk',key:a,id};
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const r=await window.hub.placeBet({kind:'uxwatch:'+JSON.stringify(req),ref:0,teamId:0,stake:0});
     if(!r?.ok)throw Error(r?.error||'Update failed');
     if(r.career)S=r;

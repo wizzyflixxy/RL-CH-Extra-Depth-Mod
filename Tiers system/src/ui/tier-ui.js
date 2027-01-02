@@ -43,9 +43,15 @@
   const circ = () => { try { return window.__lateCircuit ? window.__lateCircuit() : null; } catch (e) { return null; } };
   let autoI = null;
   const syncDiv = () => { const h = hosted(), cl = circ(), key = h ? h.key : cl && cl.live ? cl.live : null; if (key) { if (autoI !== key) { autoI = key; div = h ? 'I' : 'C'; } } else { if (autoI && (div === 'I' || div === 'C')) div = 'A'; autoI = null; if (div === 'I') div = 'A'; } if (div === 'C' && !circ()) div = 'A'; return h; };
+<<<<<<< HEAD
   const regionalMode=()=>!!(window.__depth?.coefficient&&C()?.userRegion&&(C().u64 || C().customTournaments?.defs?.some(x=>/monthly/i.test(x.name))));
   const buttons = () => { const h = hosted(), tabs = (C()?.u64?.normal32?['A']:['A','B']).concat(h ? ['I'] : []).concat(circ() ? ['C'] : []); return '<span class="ptabs btier-div' + (tabs.length > 2 ? ' btier-div3' : '') + '">' + tabs.map((d) =>
     '<button type="button" class="ptab' + (div === d ? ' active' : '') + '" data-action="btier-div" data-div="' + d + '">' + (d === 'I' ? esc(tl(h.label)) : d === 'C' ? esc(circ().label) : esc(r9id().toUpperCase()+(d==='A'?' Top 32':' 33+'))) + '</button>').join('') + '</span>'; };
+=======
+  const regionalMode=()=>!!(window.__depth?.coefficient&&C()?.userRegion&&C().customTournaments?.defs?.some(x=>/monthly/i.test(x.name)));
+  const buttons = () => { const h = hosted(), tabs = ['A', 'B'].concat(regionalMode()?['S']:[]).concat(h ? ['I'] : []).concat(circ() ? ['C'] : []); return '<span class="ptabs btier-div' + (tabs.length > 2 ? ' btier-div3' : '') + '">' + tabs.map((d) =>
+    '<button type="button" class="ptab' + (div === d ? ' active' : '') + '" data-action="btier-div" data-div="' + d + '">' + (d === 'S' ? 'Stats' : d === 'I' ? esc(tl(h.label)) : d === 'C' ? esc(circ().label) : esc((C().userRegion||'').replace(/_b$/,'').toUpperCase()+(d==='A'?' Top 32':' 33+'))) + '</button>').join('') + '</span>'; };
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 
   // Regional Tier B table for this season, same order rules as the engine (btier-season.js standings()).
   function table(r, history) {
@@ -244,6 +250,7 @@
     return html.replace(/<td class="pos([^"]*)">(\d+)<\/td>/g, (m, cls, num) => (+num > n - 4 ? '<td class="pos' + cls + ' btier-down">' + num + '</td>' : m));
   }
 
+<<<<<<< HEAD
   let r9reg='',r9page=null;
   window.__openRegion9=id=>{
     r9reg=String(id||'').replace(/_b$/,'');div='A';touched=true;r9page=0;
@@ -263,6 +270,11 @@
     const c=C(), reg=r9id();
     if(c?.u64?.normal32 && div==='B')div='A';
     if(!['A','B'].includes(div)||!reg||!window.__depth?.coefficient||!(c.u64 || c.customTournaments?.defs?.some(x=>/monthly/i.test(x.name))))return null;
+=======
+  function regionalView(){
+    const c=C(), reg=(c.userRegion||'').replace(/_b$/,'');
+    if(!['A','B'].includes(div)||!reg||!window.__depth?.coefficient||!c.customTournaments?.defs?.some(x=>/monthly/i.test(x.name)))return null;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const teams=new Map(c.teams.map(t=>[t.id,t]));
     const ranked=window.__depth.coefficient(c,'9999-12-31',reg).filter(r=>r.region===reg);
     if(!touched){touched=true;div=ranked.find(r=>r.id===c.userTeamId)?.rank>32?'B':'A';}
@@ -279,6 +291,7 @@
     const mark=typeof crest==='function'?crest(t,'small'):'';
     return '<span class="c62-name"><span class="c62-badge" aria-hidden="true">'+(mark||esc(String(t.abbrev||t.name||'').slice(0,3)))+'</span><span>'+esc(t.name)+'</span></span>';
   }
+<<<<<<< HEAD
     const D=window.__depth,bands=D.routes(c).bands(reg);
     const renderRows=list=>'<table class="tbl roomy c62-table r9-table"><thead><tr><th>#</th><th class="l">Club</th><th>RLCS pts</th></tr></thead><tbody>'+list.map(r=>{
       const b=bands.find(x=>r.rank<=x[1]);
@@ -289,10 +302,19 @@
     const nav=()=>'<div class="r9-nav">'+['eu','na','mena','sam','oce','apac','ssa'].map(id=>'<button data-r9="'+id+'" aria-pressed="'+(id===reg)+'">'+id.toUpperCase()+'</button>').join('')+
     (rows.length>48?'<span></span><button aria-label="Previous page" data-p9="'+(page-1)+'" '+(!page?'disabled':'')+'>‹</button><b>'+(page+1)+' / '+Math.ceil(rows.length/48)+'</b><button aria-label="Next page" data-p9="'+(page+1)+'" '+((page+1)*48>=rows.length?'disabled':'')+'>›</button>':'')+'</div>';
     return {name:title,pick:nav,card:()=>renderRows(rows.slice(start,start+8)),body:()=>renderRows(rows.slice(page*48,page*48+48)),fixtures:()=>'<div class="r9-key">'+bands.map(([a,b,label,color])=>'<div style="--zone:'+color+'"><b>'+(a===b?a:a+(b===Infinity?'+':'–'+b))+'</b>'+label+'</div>').join('')+'</div>',regional:true};
+=======
+    const renderRows=list=>'<table class="tbl roomy c62-table"><thead><tr><th>#</th><th class="l">Club</th><th>RLCS pts</th></tr></thead><tbody>'+list.map(r=>'<tr data-team="'+esc(String(r.id))+'"'+(r.id===c.userTeamId?' style="color:#52e0cf"':'')+'><td>'+r.rank+'</td><td class="l">'+rankingName(teams.get(r.id))+'</td><td class="pts">'+r.points+'</td></tr>').join('')+'</tbody></table>';
+    const start=Math.max(0,Math.min(rows.length-8,rows.findIndex(r=>r.id===c.userTeamId)-3));
+    return {name:title,card:()=>renderRows(rows.slice(start,start+8)),body:()=>renderRows(rows),fixtures:()=>'<p>Open or direct berth up to 30 · League 8–50 · Kick-Off LAN 90–200 · Club Finale 220–380</p><p>EU and NA clubs ranked 13th or lower enter the monthly draw. Monthly results award no RLCS points.</p><p>See Match Centre → Rankings for every region.</p>',regional:true};
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   }
   const origCard = standingsCardHtml;
   standingsCardHtml = function () { // eslint-disable-line no-global-assign
     if (!hasB() && !regionalMode()) return origCard();
+<<<<<<< HEAD
+=======
+    if(div==='S')return origCard().replace(/(<div class="(?:card-h|tb-title)">[^<]*)/,(_,head)=>head+buttons());
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const hx0 = syncDiv(), hx = regionalView() || (div === 'C' ? circ() : hx0);
     if ((div === 'I' || div === 'C' || hx?.regional) && hx) return cardOpen('stand-card', 'stand-open') + '<div class="card-h">' + tl('Standings') + buttons() + '</div>' + (hx.tabs ? hx.tabs() : '') + '<div class="card-b stand-clip">' + hx.card() + '</div></div>';
     if (div === 'A') return markRelegation(tierAOnly(origCard)).replace('<div class="card-h">' + tl('Standings') + '</div>', '<div class="card-h">' + tl('Standings') + buttons() + '</div>');
@@ -308,11 +330,19 @@
   const origWin = standWindowHtml;
   standWindowHtml = function () { // eslint-disable-line no-global-assign
     if (!hasB() && !regionalMode()) return origWin();
+<<<<<<< HEAD
+=======
+    if(div==='S')return origWin().replace(/(<div class="(?:card-h|tb-title)">[^<]*)/,(_,head)=>head+buttons());
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const hx0 = syncDiv(), hx = regionalView() || (div === 'C' ? circ() : hx0);
     if ((div === 'I' || div === 'C' || hx?.regional) && hx) return '<div class="office-window ow-standings" role="dialog" aria-label="' + esc(tl('Standings')) + '"><div class="ow-panel"><div class="ow-body"><div class="ow-screen"><div class="two-blocks stand-screen">' +
       '<button class="ow-close tb-close" data-action="stand-close" aria-label="' + esc(tl('Close')) + '">&times;</button>' +
       '<div class="tb-light"><div class="tb-col"><div class="tb-title">' + tl('Standings') + buttons() + '</div><div class="tb-pick">' + (hx.pick ? hx.pick() : '') + '</div></div><div class="sb-left">' + hx.body() + '</div></div>' +
+<<<<<<< HEAD
       '<div class="tb-dark"><div class="tb-scroll"><div class="tb-head">' + esc(hx.name) + '</div><div class="tb-sechead">' + (hx.regional?'Qualification legend':tl('Next fixtures')) + '</div>' + hx.fixtures() + '</div></div></div></div></div></div></div>';
+=======
+      '<div class="tb-dark"><div class="tb-scroll"><div class="tb-head">' + esc(hx.name) + '</div><div class="tb-sechead">' + (hx.regional?'Season points':tl('Next fixtures')) + '</div>' + hx.fixtures() + '</div></div></div></div></div></div></div>';
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     const title = '<div class="tb-title">' + tl('Standings') + '</div>';
     const h = div === 'A' ? markRelegation(tierAOnly(origWin)) : origWin();
     if (div === 'A') return h.replace(title, '<div class="tb-title">' + tl('Standings') + buttons() + '</div>');
@@ -548,7 +578,11 @@
     e.stopImmediatePropagation(); e.preventDefault();
     const open = typeof standWindowOpen !== 'undefined' && standWindowOpen;
     let back = false;
+<<<<<<< HEAD
     if (el.dataset.action === 'btier-div') {if(!['A','B','I','C'].includes(el.dataset.div))return;div = el.dataset.div;r9page=null;}
+=======
+    if (el.dataset.action === 'btier-div') div = el.dataset.div;
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     else { const ids = viewsB().map((v) => v[0]); back = ids.indexOf(el.dataset.view) < ids.indexOf(bView); bView = el.dataset.view; }
     if (open) renderWindows(); else render();
     // same slide the game plays when its own Standings tabs change

@@ -23,7 +23,11 @@
     (poty?tile('Player of the Year',poty,''):'')+
     '</div><details style="padding:10px;background:#0d141e"><summary style="cursor:pointer;color:#f6d486;font-weight:700">MVP standings &amp; award history · '+season.history.length+' completed LAN events</summary>'+
     (season.partial?'<p>Partial season totals. Older combined scores cannot be split. Only separately retained LAN results count.</p>':'')+
+<<<<<<< HEAD
     '<p>Recorded awards take priority. Circuit standings use game points ÷ 100, goals, 0.6 per assist, 0.5 per save and 3 per series MVP. First, second, top four and top eight earn 10, 6, 3 or 1 bonus points. Only Club Kick-Off LAN, Club Finale and the EWC main event count for Season MVP. Each enters the standings when it ends. Player of the Year uses these LAN results plus 100 / 60 / 30 / 10 for those finishes and 25 per event MVP.</p>'+
+=======
+    '<p>Recorded awards take priority. Circuit standings use game points ÷ 100, goals, 0.6 per assist, 0.5 per save and 3 per series MVP. First, second, top four and top eight earn 10, 6, 3 or 1 bonus points. Only Club Kick-Off LAN, Club Finale and the EWC main event count for Season MVP. Each enters the standings when it ends. Career Hub awards Player of the Year separately.</p>'+
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
     (e?.awards||[]).filter(a=>a.type!=='mvp').map(a=>'<p><b>'+esc(a.label||a.type)+'</b> · '+esc(a.name)+'</p>').join('')+
     leaderboard('Tournament performance · Top 10',event)+leaderboard('LAN season standings · Top 10',season.top)+
     (season.history.length?'<h3>LAN tournament MVPs</h3>'+season.history.slice().reverse().map(h=>'<p>'+esc(h.date)+' · '+esc(h.event)+' · <b>'+player(h)+'</b> · '+club(h)+'</p>').join(''):'')+

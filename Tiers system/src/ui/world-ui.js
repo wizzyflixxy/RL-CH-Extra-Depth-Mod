@@ -124,6 +124,7 @@
   };
   wPickListHtml = function () { // eslint-disable-line no-global-assign
     const query = wQuery.trim().toLowerCase(), placement = wPlacement();
+<<<<<<< HEAD
     // Filter lightweight records first. Resolve faces and metadata only for visible results.
     let count = 0;
     const matches = [];
@@ -139,6 +140,13 @@
     for(const r of wEd.base) for(const t of r.teams) for(const p of t.players) collect(p.ref,p.name);
     for(const p of wEd.freeAgents||[]) collect(p.ref,p.name);
     const rows = matches.map((p) => {
+=======
+    const refs = wEd.world.players.map((p) => 'c:' + p.id)
+      .concat(wEd.base.flatMap((r) => r.teams.flatMap((t) => t.players.map((p) => p.ref))))
+      .concat((wEd.freeAgents || []).map((p) => p.ref));
+    const matches = refs.map((ref) => wPlayerView(ref)).filter((p) => p && (!query || p.name.toLowerCase().includes(query)));
+    const rows = matches.slice(0, 80).map((p) => {
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
       const gone = removed().includes(p.ref), place = placement.get(p.ref);
       const detail = gone ? tl('Removed from world') : place ? wTeamName(place.team) :
         p.made || p.freeAgent || p.ref.startsWith('f:') || released().includes(p.ref) ? tl('Free agent') : tl('Left the game');
@@ -149,7 +157,11 @@
       return '<div class="wed-acts">' + (select || '<span>' + esc(p.name + ' · ' + detail) + '</span>') + action + '</div>';
     }).join('');
     return (rows || '<div class="wed-empty">' + esc(tl('Nobody by that name.')) + '</div>') +
+<<<<<<< HEAD
       (count > 80 ? '<div class="pre-note">' + esc(tl('{n} more · type more of a name to find them.', { n: count - 80 })) + '</div>' : '');
+=======
+      (matches.length > 80 ? '<div class="pre-note">' + esc(tl('{n} more · type more of a name to find them.', { n: matches.length - 80 })) + '</div>' : '');
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
   };
 
   document.addEventListener('click', (event) => {

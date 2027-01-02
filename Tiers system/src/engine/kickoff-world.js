@@ -13,12 +13,20 @@ function split(base){
     if(r.teams.length!==(sizes[r.id]||L.activeOf(r.id)))throw Error('Incorrect Kickoff field size for '+r.id);
     rows.push({...r,teams:r.teams.slice(0,32)},{id:r.id+'_b',short:r.id.toUpperCase()+' 33+',name:r.id.toUpperCase()+' 33+',teams:r.teams.slice(32)});
   }
+<<<<<<< HEAD
   return rows.map(r=>({...r,teams:r.teams.map(require('./lan-update').updateTeam).map(require('./global-ratings').club)}));
+=======
+  return rows.map(r=>({...r,teams:r.teams.map(require('./lan-update').updateTeam)}));
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 }
 function replace(base,original){
   const rows=split(base);
   if(!rows)throw Error('Kickoff roster check failed. Review RLCS-Kickoff-check.json');
+<<<<<<< HEAD
   return {...original,__kickoffSplit:true,regions:original.regions.map(r=>rows.find(x=>x.id===r.id)||{...r,teams:r.teams.map(require('./lan-update').updateTeam).map(require('./global-ratings').club)})};
+=======
+  return {...original,__kickoffSplit:true,regions:original.regions.map(r=>rows.find(x=>x.id===r.id)||{...r,teams:r.teams.map(require('./lan-update').updateTeam)})};
+>>>>>>> bc0da9bff8500f58e6d7098748ba25c75613c1cf
 }
 function combined(base,pool){
   if(!base.__kickoffSplit)return pool;
