@@ -1,0 +1,89 @@
+1770 rated clubs including reserves, 5797 database ratings. 1600 source teams, 5272 player entries, 5079 missing age or nationality fields. 0 errors, 87 review flags.
+Tag matches are not proof of duplicate identities. Team IDs may reflect seeding. Review edits manually.
+Player tag Abdullah in mena-02 and mena-38
+Player tag Saud in mena-49 and mena-58
+Team We don't know in mena-15 and eu-175
+Team Team Vision in mena-01 and eu-280
+Player tag saMi in mena-24 and eu-373
+Player tag Aalltrac in eu-186 and eu-503
+Player tag Roma in eu-311 and eu-521
+Team NO FAKE JUST MISS-2 in eu-485 and eu-558
+Team Chill Guys-1 in eu-270 and eu-609
+Player tag novaa in eu-065 and eu-674
+Team No Fake Just Miss-2 in eu-485 and eu-746
+Player tag Dark in mena-52 and eu-760
+Player tag . in eu-790 and eu-790
+Player tag KenZ in eu-122 and eu-837
+Player tag SJ. in eu-636 and eu-866
+Player tag Void in eu-663 and eu-871
+Team Team Mentality in eu-240 and eu-873
+Team Electium eS in eu-413 and eu-896
+Team No Fake Just Miss in eu-596 and eu-920
+Player tag Mago in eu-56 and sam-11
+Team VORTEX in eu-881 and sam-17
+Player tag shadow in eu-702 and sam-18
+Team Losh Tresh in eu-159 and sam-24
+Team Corta Pa in sam-27 and sam-51
+Player tag Sketch in eu-213 and na-29
+Player tag Guard in na-56 and na-069
+Player tag gio in eu-480 and na-074
+Player tag Demonic in na-29 and na-081
+Player tag pingu in eu-267 and na-101
+Player tag Flare in sam-16 and na-108
+Player tag Pika in na-34 and na-114
+Player tag Skyrex in eu-40 and na-128
+Team Retirement Home in eu-224 and na-149
+Team Ascend in eu-911 and na-150
+Player tag Jay in na-28 and na-156
+Player tag Jakey in eu-597 and na-161
+Team Ascend in eu-911 and na-190
+Player tag Nate in na-120 and na-191
+Player tag killua in eu-588 and na-198
+Player tag Varo in eu-224 and na-200
+Player tag stew in na-180 and na-202
+Player tag Bluey in eu-223 and na-212
+Player tag Alpha in sam-39 and na-219
+Player tag Kaiser in na-61 and na-225
+Player tag Ice in eu-237 and na-228
+Team Oblivion in eu-169 and na-236
+Player tag icy in eu-876 and na-244
+Player tag dolphin in eu-486 and na-252
+Player tag Leo in na-208 and na-262
+Player tag Duck in na-170 and na-264
+Player tag truth in na-252 and na-264
+Player tag Hydro in na-01 and na-265
+Player tag Matt in eu-549 and na-281
+Player tag Spooky in eu-252 and na-285
+Player tag Mini in na-096 and na-287
+Team The boys in sam-37 and na-289
+Player tag Tang in eu-530 and na-294
+Team The Avengers in eu-373 and na-295
+Player tag Havoc in na-238 and na-302
+Player tag luca in eu-658 and na-304
+Player tag josh in na-261 and na-310
+Player tag Savage in na-206 and na-315
+Player tag HK in eu-428 and na-317
+Player tag Lok in na-175 and na-362
+Player tag . in eu-790 and na-366
+Player tag Reign in na-238 and na-367
+Player tag sway in eu-379 and na-376
+Team Apex Genesis Vanguard in eu-619 and na-378
+Player tag Sneak in sam-14 and na-405
+Team MR8 in eu-793 and na-433
+Player tag fdwwx in eu-793 and na-433
+Player tag bbccw in eu-793 and na-433
+Player tag Oth_ir7 in eu-793 and na-433
+Player tag imLofr in eu-793 and na-433
+Player tag Ben in na-121 and na-440
+Team No fake just miss in eu-596 and na-442
+Player tag Dash in eu-074 and na-447
+Team TRINITY in eu-621 and na-470
+Team Phantom in eu-886 and na-473
+Player tag lethal in eu-61 and na-492
+Player tag Souly in eu-28 and na-496
+Player tag PinGu in eu-267 and ssa-06
+Team Void Esports in na-173 and ssa-14
+Player tag Nakow in eu-296 and ssa-21
+Player tag Janto in eu-795 and ssa-24
+Player tag Tox in eu-02 and ssa-24
+Team Vortex in eu-881 and ssa-34

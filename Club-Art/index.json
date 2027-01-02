@@ -1,0 +1,427 @@
+{
+  "NRG": {
+    "file": "NRG.png",
+    "old": "NRG.png",
+    "region": "NA"
+  },
+  "Phoenix Esports": {
+    "file": "eu-18.png",
+    "old": "7f3c78b43a32fc8e14cc",
+    "ref": "e5dbf621fc6514201ca0",
+    "c6": "f77960eb01091004c096",
+    "region": "EU"
+  },
+  "BIG": {
+    "file": "eu-02.png",
+    "old": "84fde0d9cf03b962b838",
+    "ref": "f3733e914ac8acc57362",
+    "region": "EU"
+  },
+  "Team Heretics": {
+    "file": "heretics.png",
+    "old": "35cfa9502c1adc70b8d7",
+    "ref": "31f2b1ae009f656e9bda",
+    "region": "EU"
+  },
+  "WLT Gaming": {
+    "file": "eu-07.png",
+    "old": "35bd5dd2a1bf251ab853",
+    "ref": "6ba98f41da76a48dc18d",
+    "region": "EU"
+  },
+  "OGC FC": {
+    "file": "eu-14.png",
+    "old": "70768884c54f21eae843",
+    "ref": "2c37cbb0ee8b3ce6101e",
+    "region": "EU"
+  },
+  "Frites Esports Club": {
+    "file": "eu-13.png",
+    "old": "714286b82f4bc2c72fc6",
+    "ref": "edaa3d76cc9ad2dfa458",
+    "c3": "bd803ef2d80cc31ca7e2",
+    "region": "EU"
+  },
+  "Rotation Station": {
+    "file": "eu-05.png",
+    "old": "04a48f5ded68464aa939",
+    "ref": "3c11e063c145dedcbe84",
+    "region": "EU"
+  },
+  "Oxalys Bunch": {
+    "file": "eu-11.png",
+    "old": "8ffead0646ada1f4b20b",
+    "ref": "704baa01b4566acde24c",
+    "region": "EU"
+  },
+  "FLY5 Esports": {
+    "file": "eu-073.png",
+    "old": "13bcf5d149ce4b989dda",
+    "ref": "d30feca0afdce477617d",
+    "region": "EU"
+  },
+  "Seleçao": {
+    "file": "eu-17.png",
+    "old": "2ae093829836ab992eb9",
+    "ref": "878bae624c480962ccd1",
+    "region": "EU"
+  },
+  "Wooka Esport": {
+    "file": "eu-074.png",
+    "old": "a4bfb8e57aa002f6acaa",
+    "ref": "284dbe8404f0ed9b2277",
+    "region": "EU"
+  },
+  "IceHorde": {
+    "file": "eu-068.png",
+    "old": "5118fe5a65fabbe23da4",
+    "ref": "d730ec2327016ecbbaaa",
+    "region": "EU"
+  },
+  "Godalions": {
+    "file": "eu-072.png",
+    "old": "14df194f14648c948639",
+    "ref": "7702aaa37dfa3cdbe74d",
+    "region": "EU"
+  },
+  "DSQ Esports": {
+    "file": "eu-099.png",
+    "old": "d33424960e87947019f6",
+    "ref": "352c737a586912836e6d",
+    "region": "EU"
+  },
+  "Rex Esports": {
+    "file": "Rex.png",
+    "old": "f0b0ad78d20c96a965d1",
+    "ref": "e104e9990dd9d3d06c5c",
+    "c6": "9f7b8d381d13554bcf60",
+    "region": "EU"
+  },
+  "ZURA E-Sports": {
+    "file": "eu-132.png",
+    "old": "dbdcae2beacd8c7de0ac",
+    "ref": "819b5c4e8d85d9533a8e",
+    "region": "EU"
+  },
+  "DAWN": {
+    "file": "eu-164.png",
+    "old": "a5098a07f04b70842b47",
+    "ref": "8bdb1fceeca6bc851ade",
+    "region": "EU"
+  },
+  "Team Falcons": {
+    "file": "TeamFalcons.png",
+    "old": "TeamFalcons.png",
+    "region": "MENA"
+  },
+  "Team Vision": {
+    "file": "mena-01.png",
+    "old": "mena-01.png",
+    "region": "MENA"
+  },
+  "Karmine Corp": {
+    "file": "KarmineCorp.png",
+    "old": "KarmineCorp.png",
+    "region": "EU"
+  },
+  "Shopify Rebellion": {
+    "file": "ShopifyRebellion.png",
+    "old": "ShopifyRebellion.png",
+    "region": "NA"
+  },
+  "Gen.G Mobil1 Racing": {
+    "file": "GenGMobil1Racing.png",
+    "old": "GenGMobil1Racing.png",
+    "region": "NA"
+  },
+  "Team Vitality": {
+    "file": "TeamVitality.png",
+    "old": "TeamVitality.png",
+    "region": "EU"
+  },
+  "Twisted Minds": {
+    "file": "TwistedMinds.png",
+    "old": "TwistedMinds.png",
+    "region": "MENA"
+  },
+  "FURIA": {
+    "file": "FURIA.png",
+    "old": "FURIA.png",
+    "region": "SAM"
+  },
+  "Man City Esports": {
+    "file": "ManCityEsports.png",
+    "old": "ManCityEsports.png",
+    "region": "EU"
+  },
+  "All Gamers Global": {
+    "file": "AllGamersGlobal.png",
+    "old": "AllGamersGlobal.png",
+    "region": "EU"
+  },
+  "NOVO Esports": {
+    "file": "NOVOEsports.png",
+    "old": "NOVOEsports.png",
+    "region": "EU"
+  },
+  "Next2Nu Esports": {
+    "file": "na-06.png",
+    "old": "na-06.png",
+    "region": "NA"
+  },
+  "Nokar Esports": {
+    "file": "eu-22.png",
+    "old": "f928b82f119f583731f9",
+    "ref": "c2aa92596e5d331b9f19",
+    "region": "EU"
+  },
+  "Ninjas in Pyjamas": {
+    "file": "NinjasinPyjamas.png",
+    "old": "NinjasinPyjamas.png",
+    "region": "EU"
+  },
+  "Spacestation Gaming": {
+    "file": "SpacestationGaming.png",
+    "old": "SpacestationGaming.png",
+    "region": "NA"
+  },
+  "ABS Esports": {
+    "file": "eu-62.png",
+    "old": "eu-62.png",
+    "region": "EU"
+  },
+  "Team X": {
+    "file": "mena-03.png",
+    "old": "mena-03.png",
+    "region": "MENA"
+  },
+  "Blackout": {
+    "file": "na-13.png",
+    "old": "na-13.png",
+    "region": "NA"
+  },
+  "Gentlemen": {
+    "file": "na-36.png",
+    "old": "na-36.png",
+    "region": "NA"
+  },
+  "Virtus.Bro": {
+    "file": "na-181.png",
+    "old": "na-181.png",
+    "region": "NA"
+  },
+  "Oklahoma": {
+    "file": "na-268.png",
+    "old": "na-268.png",
+    "region": "NA"
+  },
+  "Solar Gravity": {
+    "file": "na-282.png",
+    "old": "na-282.png",
+    "region": "NA"
+  },
+  "Brock U": {
+    "file": "na-325.png",
+    "old": "na-325.png",
+    "region": "NA"
+  },
+  "Galaxy esports": {
+    "file": "na-343.png",
+    "old": "na-343.png",
+    "region": "NA"
+  },
+  "CBOSNK": {
+    "file": "na-364.png",
+    "old": "na-364.png",
+    "region": "NA"
+  },
+  "Apex Genesis Vanguard": {
+    "file": "na-378.png",
+    "old": "na-378.png",
+    "region": "NA"
+  },
+  "Gentle Mates [na-387]": {
+    "file": "na-387.png",
+    "old": "na-387.png",
+    "region": "NA"
+  },
+  "Waypoint United": {
+    "file": "na-402.png",
+    "old": "na-402.png",
+    "region": "NA"
+  },
+  "Cristobal Colon": {
+    "file": "ssa-06.png",
+    "old": "ssa-06.png",
+    "region": "SSA"
+  },
+  "Super Sneaky Strikers (SSS)": {
+    "file": "ssa-18.png",
+    "old": "ssa-18.png",
+    "region": "SSA"
+  },
+  "SSA IS A CHALLENGE": {
+    "file": "ssa-23.png",
+    "old": "ssa-23.png",
+    "region": "SSA"
+  },
+  "Wonderer Esports": {
+    "file": "ssa-28.png",
+    "old": "ssa-28.png",
+    "region": "SSA"
+  },
+  "FUT Esports": {
+    "file": "FUTEsports.png",
+    "old": "FUTEsports.png",
+    "region": "NA"
+  },
+  "FaZe Clan": {
+    "file": "FaZeClan.png",
+    "old": "FaZeClan.png",
+    "region": "SAM"
+  },
+  "True Neutral": {
+    "file": "sam-02.png",
+    "old": "sam-02.png",
+    "region": "SAM"
+  },
+  "MIBR": {
+    "file": "sam-04.png",
+    "old": "MIBR.png",
+    "region": "SAM"
+  },
+  "Dreamstation": {
+    "file": "sam-16.png",
+    "old": "Dreamstation.png",
+    "region": "SAM"
+  },
+  "Bad Way": {
+    "file": "sam-38.png",
+    "old": "sam-38.png",
+    "region": "SAM"
+  },
+  "Black Boost": {
+    "file": "sam-50.png",
+    "old": "sam-50.png",
+    "region": "SAM"
+  },
+  "7T": {
+    "file": "7T.png",
+    "old": "7T.png",
+    "region": "SAM"
+  },
+  "Crunchyzz": {
+    "file": "eu-40.png",
+    "old": "eu-40.png",
+    "region": "EU"
+  },
+  "RB Corp": {
+    "file": "eu-45.png",
+    "old": "eu-45.png",
+    "region": "EU"
+  },
+  "Enisorail": {
+    "file": "eu-52.png",
+    "old": "eu-52.png",
+    "region": "EU"
+  },
+  "Silent Reign": {
+    "file": "eu-60.png",
+    "old": "eu-60.png",
+    "region": "EU"
+  },
+  "Team Silenced": {
+    "file": "na-11.png",
+    "old": "TeamSilenced.png",
+    "region": "NA"
+  },
+  "NTX Esports": {
+    "file": "na-42.png",
+    "old": "na-42.png",
+    "region": "NA"
+  },
+  "Overlooked": {
+    "file": "na-106.png",
+    "old": "na-106.png",
+    "region": "NA"
+  },
+  "5Head": {
+    "file": "mena-02.png",
+    "old": "5Head.png",
+    "region": "MENA"
+  },
+  "ΞØN Esports": {
+    "file": "mena-09.png",
+    "old": "mena-09.png",
+    "region": "MENA"
+  },
+  "White Rabbit Gaming": {
+    "file": "ssa-04.png",
+    "old": "WhiteRabbitGaming.png",
+    "region": "SSA"
+  },
+  "PxR Team": {
+    "file": "eu-28.png",
+    "old": "eu-28.png",
+    "region": "EU"
+  },
+  "NVS EV8": {
+    "file": "eu-29.png",
+    "old": "eu-29.png",
+    "region": "EU"
+  },
+  "Omen reapers": {
+    "file": "eu-48.png",
+    "old": "eu-48.png",
+    "region": "EU"
+  },
+  "Toon esport": {
+    "file": "eu-41.png",
+    "old": "eu-41.png",
+    "region": "EU"
+  },
+  "Ruthless Unity": {
+    "file": "eu-61.png",
+    "old": "eu-61.png",
+    "region": "EU"
+  },
+  "Space Bound Cowboys": {
+    "file": "na-18.png",
+    "old": "SpaceBoundCowboys.png",
+    "region": "NA"
+  },
+  "Eighty6 Esports": {
+    "file": "sam-21.png",
+    "old": "sam-21.png",
+    "region": "SAM"
+  },
+  "PCS Stride": {
+    "file": "sam-01.png",
+    "old": "sam-01.png",
+    "region": "SAM"
+  },
+  "Ascend": {
+    "file": "na-150.png",
+    "old": "na-150.png",
+    "region": "NA"
+  },
+  "Université de Sherbrooke White": {
+    "file": "na-405.png",
+    "old": "na-405.png",
+    "region": "NA"
+  },
+  "SP Sins": {
+    "file": "na-178.png",
+    "old": "na-178.png",
+    "region": "NA"
+  },
+  "Pioneers": {
+    "file": "Pioneers.png",
+    "old": "Pioneers.png",
+    "region": "SSA"
+  },
+  "Wildcard": {
+    "file": "Wildcard.png",
+    "region": "OCE"
+  }
+}

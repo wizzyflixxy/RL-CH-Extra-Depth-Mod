@@ -1,0 +1,33 @@
+RLCH Circuit Build 04.6.2 DevTest
+Beta.38 test build | 31 December 2026
+
+Keep a separate backup before opening a career. Use a fresh mod folder.
+The 200 ceiling applies to OVR and potential. It does not convert 99 to 200.
+Player Career keeps a default of 60. The world editor keeps its age checks.
+Only custom players and new careers need new inputs to start above 99.
+
+Balance choices
+Under neutral settings, extra strength starts from the old 99 baseline and
+adds 0.020 simulation strength per additional mapped bot-rating point.
+The base weekly wage in the real economy rises linearly above 99, reaching
+three times the 99 base at 200. Age, contracts and club minimums still apply.
+The native training multiplier at 200 is half its value at 99.
+Form, fatigue and morale can change effective ratings up to the ceiling.
+Existing watched-match bots keep their native mechanics and limits.
+
+Development test
+Each row represents 10,000 simulated 3v3 games with all six players assigned
+the listed ratings, zero form and 50 morale, using a seed of 17 for the run.
+These are observed outcomes in this test, not guarantees for a career.
+
+Team OVR     Opponent    Wins    Avg goals for / against (including OT)
+ 99              99       4940        3.67 / 3.70
+150              99       8851        5.69 / 2.46
+200              99       9876        7.59 / 1.59
+
+The neutral simulation strength increased at every step from 99 through 200.
+A player started at 200, advanced one day and held 200 after JSON reload
+and migration. World validation retained 175 OVR and 200 potential.
+One existing ranked calibration test produced 1664 top 1v1 MMR at its first
+checkpoint, below its target range of 1710–2090, also on Build 04.6.1.
+No full Windows or live Rocket League session was tested.

@@ -1,0 +1,25 @@
+Latest engine calls in milliseconds. Excludes UI and disk saves.
+Days 1 | Engine 371 | Ranked 291 | Other engine 80 | standard searches
+Days 1 | Engine 264 | Ranked 211 | Other engine 53 | standard searches
+Days 1 | Engine 228 | Ranked 187 | Other engine 42 | standard searches
+Days 1 | Engine 224 | Ranked 185 | Other engine 38 | standard searches
+Days 1 | Engine 248 | Ranked 191 | Other engine 57 | standard searches
+Days 1 | Engine 238 | Ranked 199 | Other engine 40 | standard searches
+Days 1 | Engine 232 | Ranked 187 | Other engine 44 | standard searches
+Days 1 | Engine 217 | Ranked 184 | Other engine 34 | standard searches
+Days 1 | Engine 251 | Ranked 185 | Other engine 66 | standard searches
+Days 1 | Engine 213 | Ranked 174 | Other engine 38 | standard searches
+Days 1 | Engine 352 | Ranked 183 | Other engine 169 | standard searches
+Days 1 | Engine 263 | Ranked 199 | Other engine 65 | standard searches
+Days 1 | Engine 250 | Ranked 206 | Other engine 44 | standard searches
+Days 1 | Engine 231 | Ranked 193 | Other engine 38 | standard searches
+Days 1 | Engine 216 | Ranked 182 | Other engine 34 | standard searches
+Days 1 | Engine 287 | Ranked 242 | Other engine 45 | standard searches
+Days 1 | Engine 225 | Ranked 187 | Other engine 39 | standard searches
+Days 1 | Engine 278 | Ranked 187 | Other engine 91 | standard searches
+Days 1 | Engine 240 | Ranked 189 | Other engine 51 | standard searches
+Days 1 | Engine 230 | Ranked 187 | Other engine 43 | standard searches
+Days 1 | Engine 214 | Ranked 184 | Other engine 31 | standard searches
+Days 1 | Engine 230 | Ranked 184 | Other engine 46 | standard searches
+Days 1 | Engine 227 | Ranked 191 | Other engine 36 | standard searches
+Days 1 | Engine 804 | Ranked 198 | Other engine 606 | standard searches

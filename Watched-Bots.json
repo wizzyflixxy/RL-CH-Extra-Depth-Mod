@@ -1,0 +1,219 @@
+[
+  {
+    "time": "2027-01-02T13:37:30.485Z",
+    "entry": {
+      "player": "Woky",
+      "ovr": 20,
+      "effective": 40,
+      "system": "switching",
+      "target": 74.76,
+      "bot": "ducky",
+      "settings": {
+        "delay": 18,
+        "hesitate": 0,
+        "rating": 74.8
+      },
+      "rotation": [
+        "ducky",
+        "ripple-1.1"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T13:37:30.509Z",
+    "entry": {
+      "player": "OgY 74",
+      "ovr": 19,
+      "effective": 19,
+      "system": "switching",
+      "target": 74.14,
+      "bot": "megabyte",
+      "settings": {
+        "delay": 43,
+        "hesitate": 0,
+        "rating": 74.1
+      },
+      "rotation": [
+        "megabyte",
+        "rain",
+        "seerv6"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T13:37:30.520Z",
+    "entry": {
+      "player": "nazeus",
+      "ovr": 24,
+      "effective": 40,
+      "system": "switching",
+      "target": 77.24,
+      "bot": "ripple-1.1",
+      "settings": {
+        "blend": 0.34,
+        "temperature": 1,
+        "delay": 24,
+        "hesitate": 0,
+        "rating": 77.2
+      },
+      "rotation": [
+        "ripple-1.1",
+        "ripple-1.0",
+        "chronos",
+        "dice"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T13:37:30.548Z",
+    "entry": {
+      "player": "progamer",
+      "ovr": 24,
+      "effective": 40,
+      "system": "switching",
+      "target": 77.24,
+      "bot": "rain",
+      "settings": {
+        "delay": 31,
+        "hesitate": 0,
+        "rating": 77.2
+      },
+      "rotation": [
+        "rain",
+        "megabyte",
+        "seerv6"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T13:37:30.556Z",
+    "entry": {
+      "player": "JEEVAX",
+      "ovr": 23,
+      "effective": 40,
+      "system": "switching",
+      "target": 76.62,
+      "bot": "ripple-1.0",
+      "settings": {
+        "blend": 0.55,
+        "temperature": 1,
+        "delay": 23,
+        "hesitate": 0,
+        "rating": 76.6
+      },
+      "rotation": [
+        "ripple-1.0",
+        "ripple-1.1",
+        "chronos",
+        "dice"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T14:00:28.517Z",
+    "entry": {
+      "player": "Woky",
+      "ovr": 20,
+      "effective": 40,
+      "system": "switching",
+      "target": 74.76,
+      "bot": "ducky",
+      "settings": {
+        "delay": 18,
+        "hesitate": 0,
+        "rating": 74.8
+      },
+      "rotation": [
+        "ducky",
+        "ripple-1.1"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T14:00:28.523Z",
+    "entry": {
+      "player": "OgY 74",
+      "ovr": 19,
+      "effective": 18,
+      "system": "switching",
+      "target": 74.14,
+      "bot": "megabyte",
+      "settings": {
+        "delay": 43,
+        "hesitate": 0,
+        "rating": 74.1
+      },
+      "rotation": [
+        "megabyte",
+        "rain",
+        "seerv6"
+      ]
+    }
+  },
+  {
+    "time": "2027-01-02T14:00:28.530Z",
+    "entry": {
+      "player": "Essence.rl",
+      "ovr": 58,
+      "effective": 57,
+      "system": "switching",
+      "target": 90.831,
+      "modifier": 2.127,
+      "chemistry": 65,
+      "trickster": true,
+      "rotation": [
+        "galactus"
+      ],
+      "bot": "galactus",
+      "settings": {
+        "delay": 28,
+        "hesitate": 0,
+        "rating": 90.8
+      }
+    }
+  },
+  {
+    "time": "2027-01-02T14:00:28.534Z",
+    "entry": {
+      "player": "Faesterr",
+      "ovr": 57,
+      "effective": 56,
+      "system": "switching",
+      "target": 90.276,
+      "modifier": 0.773,
+      "chemistry": 65,
+      "trickster": true,
+      "rotation": [
+        "galactus"
+      ],
+      "bot": "galactus",
+      "settings": {
+        "delay": 28,
+        "hesitate": 0,
+        "rating": 90.3
+      }
+    }
+  },
+  {
+    "time": "2027-01-02T14:00:28.539Z",
+    "entry": {
+      "player": "Steven [eu-243]",
+      "ovr": 55,
+      "effective": 54,
+      "system": "switching",
+      "target": 89.846,
+      "modifier": 1.718,
+      "chemistry": 65,
+      "trickster": true,
+      "rotation": [
+        "galactus"
+      ],
+      "bot": "galactus",
+      "settings": {
+        "delay": 29,
+        "hesitate": 0,
+        "rating": 89.8
+      }
+    }
+  }
+]

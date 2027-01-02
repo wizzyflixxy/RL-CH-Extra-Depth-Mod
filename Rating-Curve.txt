@@ -1,0 +1,27 @@
+Circuit 04.6.9e | How team ratings work
+
+Each regional Open finish group starts at its midpoint. Stronger rosters and
+better recorded series results can move teams past nearby finish groups.
+The roster estimate averages the three strongest players. Each player gets
+65% of their legacy score plus 35% of their Open rating and 0.6 points per
+available historical entry. EU-881 and EU-247 use their Open records directly.
+Series form is (wins + 1) / (wins + losses + 2). Unavailable form is neutral.
+Opponent histories were incomplete, so no opponent weights were applied.
+
+Within each finish group, standardize strength and form using minimum standard
+deviations of 0.24 and 0.07 respectively. Limit each result to +/-2.25.
+Subtract group size times (0.265 x strength + 0.20 x form) from the midpoint.
+Sort by that result and share the average position for ties. Interpolate
+between these regional targets (curve position -> team OVR).
+
+EU  5 -> 130, 8 -> 124, 16 -> 115, 32 -> 103, 64 -> 89, 128 -> 74, 256 -> 56, 385 -> 42, 513 -> 31, 769 -> 12, 922 -> 1
+NA  2 -> 158, 8 -> 137, 16 -> 127, 32 -> 112, 64 -> 95, 128 -> 76, 256 -> 53, 385 -> 20, 514 -> 1
+SAM  2 -> 155, 8 -> 133, 16 -> 123, 32 -> 109, 62 -> 94
+MENA  2 -> 154, 8 -> 132, 16 -> 122, 32 -> 108, 62 -> 93
+SSA  1 -> 134, 4 -> 115, 8 -> 101, 16 -> 80, 24 -> 63, 36 -> 37
+
+Each player receives the team target plus 1.55 times their difference from
+the top-three estimate, limited to -12 through +9, rounded with a floor of 1.
+Actual team averages can differ slightly from targets. Rex Esports counts
+toward EU positions but retains its benchmark roster ratings. LAN clubs,
+BIG, Ikkaku, Radosin Corp, APAC and OCE retain their 04.6.9d ratings.

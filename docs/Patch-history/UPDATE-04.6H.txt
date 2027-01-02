@@ -1,0 +1,19 @@
+04.6H | Broadcast and interface update for RL Career Hub 0.2.0-beta.38
+
+Close Rocket League and Career Hub. Back up your mod folder and career.
+Extract into the existing 04.6 folder beside Start-Circuit.cmd. Merge the folders,
+replace files and use Play-Circuit-46.cmd. The existing DLL remains compatible.
+No save migration. This patch does not install or update the base game.
+
+- Speeds use supplied units. Untagged speeds below 500 are assumed to be km/h,
+  larger values are treated as legacy cm/s.
+- Larger clock, red OT clock and red digits. The HUD clears when the match ends.
+- Event artwork for goal, assist, demolition, save and epic save.
+- Game score, OT time when captured and series win markers during loading.
+  OT seconds come from the live session. Older saves can lack precise durations.
+- Compact ranked queues and notifications, expandable auto-queue settings.
+- Motion for menus, navigation, selections, focus, clicks and hover.
+  Original artwork retained. Windows reduced motion is respected.
+- Preview includes simulated gameplay, loading, overtime and example controls.
+- Restore the previous backed-up folder to revert. To restore earlier art launch
+  the earlier build once with Rocket League closed.

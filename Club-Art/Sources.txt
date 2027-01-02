@@ -1,0 +1,99 @@
+Circuit 04.6 Studio C4 | Logo audit
+Matched the uploaded world artwork against active clubs. ZURA and DAWN had unused images in the C2 world. Original sources remain the property of their respective owners.
+
+Phoenix Esports | 762 x 768 | https://liquipedia.net/commons/images/9/96/Phoenix_Esports_UK_full_darkmode.png
+BIG | 535 x 768 | https://liquipedia.net/commons/images/6/69/BIG_2020_darkmode.png
+Team Heretics | 614 x 768 | https://liquipedia.net/commons/images/a/a9/Team_Heretics_2024_allmode.png
+WLT Gaming | 402 x 402 | https://liquipedia.net/commons/images/2/2a/WLT_Gaming_darkmode.png
+OGC FC | 276 x 302 | https://liquipedia.net/commons/images/c/c5/OGC_FC_allmode.png
+Frites Esports Club | 824 x 1000 | https://liquipedia.net/commons/images/8/8e/Frites_Esports_Club_darkmode.png
+Rotation Station | 768 x 754 | https://liquipedia.net/commons/images/b/b5/Rotation_Station_darkmode.png
+Oxalys Bunch | 768 x 672 | https://liquipedia.net/commons/images/8/86/Oxalys_Bunch_allmode.png
+FLY5 Esports | 768 x 768 | https://liquipedia.net/commons/images/f/fb/Fly5_darkmode.png
+Seleçao | 500 x 500 | https://liquipedia.net/commons/images/d/d5/Selecao_2026_allmode.png
+Wooka Esport | 303 x 299 | https://liquipedia.net/commons/images/f/f7/Wooka_Esport_darkmode.png
+IceHorde | 768 x 680 | https://liquipedia.net/commons/images/7/74/IceHorde_2022_allmode.png
+Godalions | 591 x 768 | https://liquipedia.net/commons/images/d/d9/Godalions_2022_darkmode.png
+DSQ Esports | 612 x 768 | https://liquipedia.net/commons/images/7/78/DSQ_Esports_allmode.png
+Rex Esports | 579 x 768 | Traced from supplied artwork
+Nokar Esports | 394 x 396 | https://liquipedia.net/commons/images/b/b2/NOKAR_Esport_darkmode.png
+ZURA E-Sports | 679 x 768 | https://liquipedia.net/commons/images/b/b6/ZURA_E-Sports_darkmode.png
+DAWN | 768 x 396 | Traced from supplied artwork
+NRG | User-supplied PNG retained
+
+Team Falcons | 827 x 1000 | Symbol from supplied Beta.38 TeamFalcons.png
+Team Vision | 600 x 583 | Symbol from the MENA artwork in Logos/Sources.txt
+
+Studio C7
+Karmine Corp | User-supplied artwork
+Shopify Rebellion | User-supplied artwork
+Gen.G Mobil1 Racing | User-supplied artwork
+Team Vitality | User-supplied artwork
+Twisted Minds | https://liquipedia.net/commons/images/2/24/Twisted_Minds_2023_allmode.png
+FURIA | Symbol from existing club crest
+Wildcard | Symbol from existing club crest
+Man City Esports | Symbol from existing club crest
+All Gamers Global | Symbol from existing club crest
+NOVO Esports | https://liquipedia.net/commons/images/0/04/NOVO_Esports_2024_allmode.png
+Next2Nu Esports | https://liquipedia.net/commons/images/5/54/Next2Nu_Esports_2026_darkmode.png
+Phoenix Esports | Symbol from existing club crest
+Rex Esports | Symbol from existing club crest
+Heartless Esports | Symbol from existing club crest
+
+C8 | Wildcard and Heartless reverted. NOKAR is EU only.
+Ninjas in Pyjamas | User upload
+Spacestation Gaming | User upload
+Gen.G Mobil1 Racing | https://liquipedia.net/commons/images/b/ba/Gen.G_Esports_darkmode.png
+ABS Esports | https://liquipedia.net/commons/images/7/7c/ABS_Esports_lightmode.png
+Team X | https://liquipedia.net/commons/images/5/57/Team_X_RL_lightmode.png
+Blackout | https://liquipedia.net/commons/images/5/54/BlackoutTeam.png
+Gentlemen | https://liquipedia.net/commons/images/e/e7/Gentlemen_allmode.png
+Virtus.Bro | https://images.start.gg/images/team/3217974/image-e5e80b0efe88c10b290957757b64e2d1-optimized.png
+Oklahoma | https://images.start.gg/images/team/3172315/image-79f3ed06d716b13d00b533b7cfbac344-optimized.png
+Solar Gravity | https://images.start.gg/images/team/3057763/image-9e193278bba4103ff01adbd5607b974f-optimized.png
+Brock U | https://images.start.gg/images/team/3215333/image-857b711fa5eadb9b6da2cf4125cea3e2-optimized.jpg
+Galaxy esports | https://images.start.gg/images/team/2871532/image-d8c2189d01607a974207ed25927b5d5b-optimized.png
+CBOSNK | https://images.start.gg/images/team/3207442/image-74fa91a99493184b998ddc2612476204-optimized.png
+Apex Genesis Vanguard | https://images.start.gg/images/team/3216310/image-9f2c4ef90af292683408f3e9c77ceb46-optimized.png
+Gentle Mates [na-387] | https://images.start.gg/images/team/3218148/image-ce401c049dd4ad8aa48a2c45095c9eaa-optimized.jpg
+Waypoint United | https://images.start.gg/images/team/3217625/image-49951b821776b9a5c86bd265642f4ace-optimized.png
+Cristobal Colon | https://images.start.gg/images/team/3231734/image-0a01f7f357532808ec8b505d5e08cda4-optimized.png
+Super Sneaky Strikers (SSS) | https://images.start.gg/images/team/3235431/image-e036c76bd8fabeb15e4303c470312a5a-optimized.png
+SSA IS A CHALLENGE | https://images.start.gg/images/team/3235143/image-ddfcbd762162d3e102c2d69f2cfe75cb-optimized.png
+Wonderer Esports | https://images.start.gg/images/team/3232244/image-d2cc297e9fa14fe000de257f77d35806-optimized.jpg
+
+C9 | FUT Esports (NA) | User-supplied 106px-Futbolist_2021_darkmode.png
+
+C11 | FaZe Clan (SAM) | User-supplied 452px-FaZe_Clan_2021_lightmode.png
+
+C12 | Dark-background adaptations
+True Neutral | https://liquipedia.net/commons/images/4/47/True_Neutral_2020_lightmode.png
+MIBR | https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png
+Dreamstation | https://liquipedia.net/commons/images/8/84/Dreamstation_2025_lightmode.png
+Bad Way | https://liquipedia.net/commons/images/4/4f/Bad_Way_lightmode.png
+Black Boost | https://liquipedia.net/commons/images/d/dd/Black_Boost_lightmode.png
+7T | Existing club artwork
+Crunchyzz | https://liquipedia.net/commons/images/5/5f/Crunchyzz_2026_lightmode.png
+RB Corp | https://liquipedia.net/commons/images/e/e8/RBCORP_lightmode.png
+Enisorail | https://liquipedia.net/commons/images/d/df/Enisorail_2025_oct_lightmode.png
+Silent Reign | https://liquipedia.net/commons/images/d/d4/Silent_Reign_lightmode.svg
+Team Silenced | https://liquipedia.net/commons/images/8/8c/Team_Silenced_lightmode.png
+NTX Esports | https://liquipedia.net/commons/images/1/16/NTX_Esports_lightmode.png
+Overlooked | https://images.start.gg/images/team/3212775/image-4f096ef181c315c625138bdc2dc50c4c-optimized.png
+5Head | https://liquipedia.net/commons/images/7/7e/5Head_lightmode.png
+ΞØN Esports | https://liquipedia.net/commons/images/1/14/EON_Esports_lightmode.png
+White Rabbit Gaming | https://liquipedia.net/commons/images/5/56/White_Rabbit_Gaming_2022_lightmode.png
+PxR Team | https://liquipedia.net/commons/images/7/7b/PxR_Team_lightmode.png
+NVS EV8 | https://liquipedia.net/commons/images/5/59/NVS_EV8_lightmode.png
+Omen reapers | https://liquipedia.net/commons/images/3/38/Omen_Reapers_allmode.png
+Toon esport | https://liquipedia.net/commons/images/f/f4/TOON_Esport_lightmode.png
+Ruthless Unity | https://liquipedia.net/commons/images/b/ba/Ruthless_Unity_lightmode.png
+ABS Esports | Existing club artwork
+Space Bound Cowboys | https://liquipedia.net/commons/images/a/ae/Space_Bound_Cowboys_lightmode.png
+Eighty6 Esports | https://liquipedia.net/commons/images/1/1c/Eighty6_Esports_lightmode.png
+PCS Stride | https://liquipedia.net/commons/images/8/82/Project_Conquerors_lightmode.png
+Ascend | https://images.start.gg/images/team/3217565/image-316278d5a85785c1f2157a23c220b677-optimized.png
+Université de Sherbrooke White | https://images.start.gg/images/team/3217103/image-92d1e78a375f61844726161f09dbe905-optimized.png
+SP Sins | https://images.start.gg/images/team/3218406/image-e39ae61c3a2c56772730f2042effb0ea-optimized.png
+Pioneers | Existing club artwork
+FURIA | Existing club artwork

@@ -1,0 +1,284 @@
+CIRCUIT Build 04.7   /   RL CAREER HUB 0.2.0-beta.38
+Windows offline career mod   |   Cumulative release through Build 04.7
+
+## Build 04.7 | Living Esports World
+
+1. Close Career Hub and keep a copy of your existing career save.
+2. Extract the entire ZIP into a fresh folder.
+3. Double-click Play-Circuit-46.cmd in that folder with Career Hub beta.38 installed.
+4. Check for Build 04.7 on the menu. Continue your existing career.
+   Use Kickoff-2027-Full.rlworld only when starting a new Circuit career.
+5. Open Season > Tournaments > Match Centre. Living World contains World News,
+   Recruitment, Scouting, Rivalries, Career History, Club History, World Records,
+   Broadcast and Upcoming. Market shows recent transfers and active buyout rumours.
+
+Player Career calendar hotfix. Reopen your existing save from this build and
+use Advance. Events without your club simulate in the background. Your own
+matches and individually queued watches still pause the calendar.
+
+If you reach the top 32 of a Circuit Open and played at least three games,
+a stronger club can offer a trial at any OVR. Accept it in Recruitment.
+Once your event is over and the window opens, review any contract offer in
+the standard Player Career transfer screen.
+
+New achievements accumulate during play. Use Club History to load an older
+season's roster from the career's existing archive. Past earnings, rivalry
+records and performance history are available when the save recorded them.
+
+Watched bot selection is automatic. Every player at 55 OVR or above uses
+Galactus V2 for the entire game when the pack is installed and usable.
+Circuit falls back to available bots if it is missing. Below 55 OVR, the
+game uses its usual bot selection. The bot pickers are hidden.
+
+The Arena comparison, MVP race and series recap use the existing Circuit
+Arena plugin and local Rocket League telemetry. Enable the plugin as before.
+
+If you enabled backups with Enable-Backup.cmd, the launcher validates the
+configured save and creates a separate recovered copy if a readable backup
+exists. Load the recovered file from the Career Hub save menu.
+
+Upcoming: organisation replacements and disbanding, including the
+200-organisation shortlist. Existing organisations stay active until the
+game can bring in replacements.
+
+Previous builds (historical)
+## 04.8 | Player Identity & Team Chemistry
+
+Close Career Hub and back up your save. Extract the update over a copy of
+Circuit 04.7 and replace files, or use the full ZIP in a fresh folder.
+Launch Play-Circuit-46.cmd with Career Hub beta.38 installed. The menu
+should show Build 04.8. Continue your existing career. No roster import is
+needed. The new history begins as you complete custom 3v3 tournaments.
+
+Open Season > Tournaments > Match Centre > Performance.
+
+1. Switching from 55 OVR pairs the original assigned bot with GalactusV2
+   when both are available. The generated profile influences which is
+   offered first. The percentage is a starting preference, not time on
+   the pitch. The host controls actual transitions. Each bot has a native
+   skill ceiling. A weaker bot may make an elite player less dominant.
+   Players mode keeps Galactus from 55 when available. Classic stays
+   native. Below 55, native selections remain. Check Watched-Bots.json
+   for the actual rotation offered. No bot packs are included.
+2. Chemistry scores the current trio from 0 to 100 using lineup continuity,
+   role variety, teamwork and win streaks. Changes break the shared run.
+3. Form has five levels from Slumping to Exceptional, driven by results
+   and individual points relative to teammates. It does not rewrite OVR.
+4. In simulated Circuit 3v3, form, chemistry, speed and consistency affect
+   scoring rates. Composure, LAN experience and close-game history shape
+   pressure in decisive games 5 and 7, finals, elimination series and OT.
+   Watched packs use pregame adjustments when lineup context is available.
+   The game engine controls live OT and actual car decisions.
+5. Attributes shows ten generated estimates, each capped at 200. Shooting,
+   mechanics, positioning, defense, playmaking, teamwork and aggression
+   influence simulated stat weights. Aggression changes shot tendency.
+   No live bot model or demolition logic is retrained.
+6. Profiles compares players on a radar chart. Search by club or player.
+   It shows recorded career stats, peak, form, last 12 tournament and club
+   entries, 24 recent awards and meetings with retained starting lineups.
+7. Set focus in Profiles for your player or managed squad. Tracked games
+   grow the selected skill up to +12, with different development speeds.
+   After age 25, mechanics and speed gradually lose ground while positioning
+   and composure benefit. A young player (23 or younger) with six wins
+   and strong form can break through once per season (+2 focus, +2 potential).
+   The first 12 series trigger a potential review (+1 for at least nine
+   wins, -1 for three or fewer). Potential stays between current OVR and 200.
+   Native development continues. Starting OVR data and recruitment are unchanged.
+
+Previous builds (historical)
+## Original 04.7 test | Competitive Realism
+
+Close Career Hub first. For the update, extract over a backup copy of 04.6.9e,
+replacing files. For the full release, use a fresh folder. Launch with
+Play-Circuit-46.cmd. Existing 04.6.9e careers can continue. Keep beta.38 installed.
+
+Open Season > Tournaments > Match Centre > Performance.
+* Power combines the current lineup, decaying world Elo and the last five
+  tracked series. Each 10 Elo above or below 1000 adds or removes one point.
+  Wins add 0.7 and losses subtract 0.7. Unplayed teams start at lineup OVR.
+* Attributes shows four estimates generated from the player name and OVR.
+  The four values average to the player's rating. Shooting affects goal and
+  shot weights, mechanics affects goals and assists, positioning affects
+  assists and saves, and defense affects saves in beta.38 simulated games.
+  They change individual stats, not match scores or live car controls.
+* All-Stars shows the event's leading trio, performance ranking, shooting
+  accuracy and recorded official MVP where available. Select a drawn event.
+  The trio uses the existing Circuit award scoring formula.
+* Tables show 50 rows per page. Ranking calculations are deferred until
+  needed and reused during searches. Player profile caching is weakly held
+  and refreshed on rating or name changes. Ranked volume is unchanged.
+
+Watched matches use GalactusV2 (Trickster+) from base 55 OVR in Players and
+Switching when installed and usable. Switching pins eligible players to that
+one bot. Below 55, native selections remain available, including Galactus.
+Classic keeps Nexto/Ripple. Missing packs retain normal selection and fallback.
+Check Watched-Bots.json after launch. No bot packs are distributed.
+No recruitment, roster, OVR data or career save format changes in 04.7.
+
+Earlier build instructions and database notes
+1. Close Rocket League and Career Hub. Back up your save and keep your old
+   mod folder until you have checked the new copy.
+2. Extract the entire ZIP into a fresh folder. No other Circuit patches needed.
+3. Double-click Play-Circuit-46.cmd in THIS folder. An old desktop shortcut
+   may still launch the old build. Keep your existing career and logo cache.
+4. Check for Build 04.7 DevTest / LOGOS 81/81 on the menu. For a new world only, the
+   included file is Kickoff-2027-Full.rlworld. No reimport for an existing save.
+
+Build 04.6.9e DevTest | Global ratings
+Start a new career with Kickoff-2027-Full.rlworld to load the full database.
+Existing saves keep their stored rosters. The bot curve applies when playing.
+For the update ZIP, extract over a copy of 04.6.4 through 04.6.9e and replace files.
+For the full ZIP, extract into a fresh folder.
+
+Open Circuit-0469e-All-Teams.html for ratings, methodology and team search.
+All-Clubs.csv and All-Players.csv contain the full data.
+Curve-Audit.csv compares the 1,588 recalculated clubs with 04.6.9d.
+See Rating-Curve.txt for the placement and roster calculations.
+1 OVR now requests the old 20 strength. 40 and above keep the same curve.
+Rex Esports now has Oh Win in decayyy's slot. Wildcard uses the icon without text.
+Player Career retains the matchday stop for newly created Open fixtures.
+The previous build notes below are historical.
+
+Build 04.6.8 DevTest — All bot systems
+Classic Ripple uses its native minimum target of 70 when the 40 OVR
+anchor exceeds 70. All other systems use 40. When a difficulty already
+puts 40 OVR at minimum strength, there is no further range to use.
+For an update, extract into a copy of 04.6.4 through 04.6.7.
+
+Build 04.6.7 DevTest — Watched bot strength
+1 OVR requests the engine floor of 40. Strength increases evenly to
+the existing 40 OVR target for your difficulty. Watch the same teams
+again and compare Watched-Bots.json. Existing saves need no conversion.
+
+Build 04.6.6 DevTest — Manual OVR test
+Choose a starting rating from 1 to 200 in new Player Careers. Custom
+players in the World Editor also accept 1 to 200. Existing rosters and
+the default start are unchanged. Use a copy of your world for testing.
+For the update ZIP, copy your 04.6.4 through 04.6.7 folder first and extract
+the update into that copy, replacing matching files. Then follow step 3.
+
+Build 04.6.5 DevTest — Player Career
+Advance now opens matchday when a custom bracket creates your match
+during the day update. This also applies when advancing to the next event.
+
+Build 04.6.4 DevTest — watched bots
+Watched players above 99 effective and base OVR can use higher-rated bots.
+Players at 99 or below retain their original settings. The simulation curve
+and main Kickoff world are unchanged. Choose V2 or V3 to use Galactus V2
+when installed and healthy. Bot packs are separate. See BOT-LAB.txt for
+the optional test world, setup and how to check the requested bot.
+
+Build 04.6.3 DevTest — launcher fix
+Close Career Hub completely before starting this version. Use Play-Circuit-46.cmd
+in this fresh folder. The normal beta screen can appear before Circuit loads.
+After it loads, look for Build 04.7 DevTest on the menu before opening a save.
+If missing, close the game and check %TEMP%\btier-injector.log.
+The startup check now verifies the menu script list before opening the game.
+
+Build 04.6.2 DevTest — 200 OVR
+Use a separate test save. Older builds may reduce ratings above 99 when loading.
+Player Career — choose up to 200 at character creation.
+World Editor — set Rating and Potential up to 200 under Your Players.
+Add the player to a club and start a career with the edited world.
+Existing roster files keep their original scale. No bulk rerating is needed.
+Simulation, growth, scouting and the real-money wage curve support higher ratings.
+The installed live Rocket League bots keep their own skill limits.
+See OVR-200.txt for assumptions and test results.
+
+Build 04.6.1 DevTest
+Restored L12 Select and Back sounds. Kept the shared Player and Manager club picker.
+
+L13 CHANGES
+Player and Manager use the same full regional club picker. Pick a region,
+jump with Rank range or use the club arrows. Arrows cross range boundaries.
+No Normal or Extended toggle. Unsackable remains a manager option.
+The menu mute setting is preserved. No new career or world import is needed.
+Standings no longer has the Stats tab. Player records are preserved.
+
+L9 CHANGES
+Select a region in Standings or open its table from the world map.
+Purple marks projected Kick-Off LAN invitations from the season standings.
+Red marks an Open route without a monthly draw. EU and NA show monthly pots
+from 13th down. A pot makes a club eligible for the draw, not guaranteed entry.
+Monthly titles can be collected but give no RLCS points or annual MVP credit.
+
+The Trophy Room shows calendar events. Recorded wins remain after old brackets
+are removed. Old saves can display results only while records still exist.
+Player of the Year is awarded at rollover for Kickoff Full. Each LAN adds its
+individual score and placement bonus, plus 100 for winning, 60 for second,
+30 for top four or 10 for top eight, and 25 for the event MVP. Only Kick-Off
+LAN, Club Finale and the EWC main event count. Previously awarded years remain.
+The Season menu opens Tournaments. The regional league still runs.
+Modifier Settings includes Menu sound. Animations can also be disabled there.
+The in-game Devlog has been removed. Older reports retain their original labels.
+
+L7 SAVE SAFETY
+Close Career Hub first. To keep a verified copy on each launch, drag your career
+JSON onto Enable-Backup.cmd in this folder once. The setting is per mod folder.
+If a save breaks, close the game and drag that original JSON onto Recover-Save.cmd.
+The tool checks .bak, .tmp and the selected file's verified Circuit backups.
+It creates a separate recovered-*.json beside the original. Check the printed
+season and date. The game may show the same career name for both copies.
+Keep the previous folder and its Save-backups until you confirm the recovered save.
+If you used L6 backups, copy its Save-backups folder into this folder first.
+The original file is never overwritten. An existing readable backup is required.
+
+REQUIREMENTS
+Use your existing RL Career Hub beta.38, Rocket League, community bots,
+BakkesMod with its career plugin, and Node.js 24. The launcher checks
+the installed CircuitArena.dll and configures its automatic startup.
+If that DLL is missing, run Build-Arena.cmd once with Rocket League closed.
+The source is included. Compiling requires the BakkesMod SDK and Visual
+Studio 2022 C++ Build Tools with MSVC x64 and a Windows SDK.
+Keep your existing stats feed. If needed, use Setup-Scoreboard.cmd once.
+If your port differs from 49124 put it in Scoreboard-Port.txt.
+For a custom Hub location drag RL Career Hub.exe onto Play-Circuit-46.cmd.
+
+LOGOS
+The shared cache is %LOCALAPPDATA%\RLCH Circuit\Logo-cache.
+If art is missing, drag your previous mod folder onto Check-Logos.cmd.
+Check Logo-Report.txt and restart. Keep custom originals backed up.
+
+GUIDE
+See docs/Technical-history.md for older technical notes. See Monthly-Draw.txt,
+Regional-33Plus.txt and Club-Run-Readme.txt for rules and controls.
+The files in docs/Patch-history are historical only. Ignore their install steps.
+To revert, close both games and restore the old folder and backup save.
+
+DISCORD PREVIEW
+Open Circuit-Motion-Preview.html in a desktop browser. Press F11 to go full screen and S to start the simulated showcase. Use left and right arrows to switch scenes, Esc to return. No career is opened.
+
+Build 04.6.8 DevTest
+The Showcase folder contains square comparison sheets for the 80 changed
+club crests and the latest 30 dark-background changes. Both use the active
+Kickoff 2027 Full roster. APAC and OCE have no crest overrides.
+See All-Clubs.csv and All-Players.csv for the roster exports.
+The ZIP contains the mod, source and setup tools. Games, plugins, personal
+saves and your local logo cache are separate.
+
+
+L4 calendar
+On Home or in the full career calendar, select Sim to… then a future date or a season preset.
+Two seasons includes the remainder of this season and the next season.
+Start simulation advances your save and simulates your own matches.
+Stop takes effect between batches. Keep a backup. Finish a queued match before starting.
+Calendar simulation uses the normal daily engine and can take time.
+See Scoreboard-Labels.csv for the round names. Byes may leave some rounds empty.
+
+Previous L6 update
+Advance once in an existing Kickoff 2027 Full career to apply eligible player updates.
+The original world export stays intact. See RLCH-Circuit-04.6-DevTest-L8-Player-Audit.csv for the profile changes.
+Ambiguous handles were held for review. OCE and APAC updates remain deferred.
+If parallel mode is slower on your PC, close the game and run Single-Thread.cmd.
+Use Enable-Parallel.cmd to restore the default. Stop takes effect between batches.
+
+Engine benchmark on a seeded 24-day career, October 1 to 25, 2026
+1,741 teams and 8,431 players. L5 took 19.737 seconds in 17 batches.
+L6 took 10.858 seconds in 7 batches with the original profiles and 11.046 seconds
+with updated profiles. The performance-only comparison had identical final state.
+These runs exclude Windows UI and disk saves. See the L7 verification notes for the multi-season run.
+
+L7 TEST REPORT
+See RLCH-Circuit-04.6-DevTest-L7-Verification.txt for benchmark limits and
+RLCH-Circuit-04.6-DevTest-L7-Tournament-Audit.csv for all five seasons.
+L8 rechecked matched profiles on 31 December 2026. Source revision dates appear in the player audit.

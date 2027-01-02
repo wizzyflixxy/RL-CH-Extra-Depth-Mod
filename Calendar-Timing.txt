@@ -1,0 +1,152 @@
+CIRCUIT 04.6 STUDIO | milliseconds since launch | overlapping intervals, do not add
+Start .. End | duration | activity
+237656 .. 238737 | 1081 | LongFrame
+237656 .. 237656 | 0 | ReportedScripts
+239674 .. 240220 | 546 | Other request
+241783 .. 242250 | 467 | Other request
+242394 .. 243378 | 984 | LongFrame
+242394 .. 242394 | 0 | ReportedScripts
+264811 .. 265397 | 586 | Other request
+265558 .. 267179 | 1621 | LongFrame
+265558 .. 265558 | 0 | ReportedScripts
+267179 .. 267179 | 0 | LayoutToFrameEnd
+295268 .. 296055 | 787 | Other request
+315800 .. 316720 | 920 | Other request
+320669 .. 321607 | 938 | Other request
+321876 .. 323734 | 1858 | LongFrame
+321876 .. 321876 | 0 | ReportedScripts
+321877 .. 322715 | 838 | Other request
+323734 .. 323734 | 0 | LayoutToFrameEnd
+323735 .. 325247 | 1512 | LongFrame
+323735 .. 323735 | 0 | ReportedScripts
+325247 .. 325247 | 0 | LayoutToFrameEnd
+667023 .. 668015 | 992 | Other request
+668310 .. 670328 | 2018 | LongFrame
+668310 .. 668310 | 0 | ReportedScripts
+669427 .. 670155 | 728 | Other request
+670328 .. 670328 | 0 | LayoutToFrameEnd
+673426 .. 674557 | 1131 | LongTask
+673426 .. 674568 | 1142 | LongFrame
+673426 .. 673426 | 0 | ReportedScripts
+674200 .. 674201 | 1 | Ready
+674204 .. 674204 | 0 | FrameDetailReady
+674204 .. 674533 | 329 | Render
+674533 .. 674579 | 46 | Frame
+674559 .. 674568 | 9 | LayoutToFrameEnd
+685794 .. 686645 | 851 | Other request
+686872 .. 688575 | 1703 | LongFrame
+686872 .. 686872 | 0 | ReportedScripts
+686876 .. 687594 | 718 | Other request
+688575 .. 688575 | 0 | LayoutToFrameEnd
+688576 .. 690069 | 1493 | LongFrame
+688576 .. 688576 | 0 | ReportedScripts
+690068 .. 690068 | 0 | LayoutToFrameEnd
+1081097 .. 1081902 | 805 | Other request
+1082118 .. 1084053 | 1935 | LongFrame
+1082118 .. 1082118 | 0 | ReportedScripts
+1082976 .. 1083749 | 773 | Other request
+1084051 .. 1084053 | 2 | LayoutToFrameEnd
+1086449 .. 1087359 | 910 | LongTask
+1086449 .. 1087366 | 917 | LongFrame
+1086449 .. 1086449 | 0 | ReportedScripts
+1087015 .. 1087015 | 0 | Ready
+1087015 .. 1087015 | 0 | FrameDetailReady
+1087015 .. 1087344 | 329 | Render
+1087344 .. 1087372 | 28 | Frame
+1087360 .. 1087366 | 6 | LayoutToFrameEnd
+1098187 .. 1099069 | 882 | Other request
+1099326 .. 1101036 | 1710 | LongFrame
+1099326 .. 1099326 | 0 | ReportedScripts
+1099331 .. 1100010 | 679 | Other request
+1101035 .. 1101036 | 1 | LayoutToFrameEnd
+1101036 .. 1102598 | 1562 | LongFrame
+1101036 .. 1101036 | 0 | ReportedScripts
+1567038 .. 1567997 | 959 | Other request
+1568251 .. 1570309 | 2058 | LongFrame
+1568251 .. 1568251 | 0 | ReportedScripts
+1568916 .. 1569646 | 730 | Other request
+1570308 .. 1570309 | 1 | LayoutToFrameEnd
+1570310 .. 1570633 | 323 | LongTask
+1570311 .. 1570439 | 128 | Render
+1570439 .. 1575277 | 4838 | Frame
+1570440 .. 1570633 | 193 | Render
+1570633 .. 1575278 | 4645 | Frame
+1571925 .. 1572620 | 695 | LongTask
+1571925 .. 1572624 | 699 | LongFrame
+1571925 .. 1571925 | 0 | ReportedScripts
+1572450 .. 1572450 | 0 | Ready
+1572450 .. 1572450 | 0 | FrameDetailReady
+1572450 .. 1572607 | 157 | Render
+1572607 .. 1572629 | 22 | Frame
+1572621 .. 1572624 | 3 | LayoutToFrameEnd
+1585210 .. 1585345 | 135 | LongTask
+1585210 .. 1585350 | 140 | LongFrame
+1585210 .. 1585341 | 131 | ReportedScripts
+1585212 .. 1585342 | 130 | Render
+1585342 .. 1585358 | 16 | Frame
+1585348 .. 1585350 | 2 | LayoutToFrameEnd
+1612215 .. 1612579 | 364 | Other request
+1612590 .. 1613079 | 489 | Other request
+1613224 .. 1614323 | 1099 | LongFrame
+1613224 .. 1613224 | 0 | ReportedScripts
+1613225 .. 1613671 | 446 | Other request
+1614323 .. 1615425 | 1102 | LongFrame
+1614323 .. 1614323 | 0 | ReportedScripts
+1614323 .. 1615421 | 1098 | LongTask
+1615425 .. 1615894 | 469 | Other request
+1615425 .. 1615425 | 0 | LayoutToFrameEnd
+1616095 .. 1617240 | 1145 | LongFrame
+1616095 .. 1616095 | 0 | ReportedScripts
+1617329 .. 1617784 | 455 | Other request
+1617933 .. 1619052 | 1119 | LongFrame
+1617933 .. 1617933 | 0 | ReportedScripts
+1619052 .. 1619052 | 0 | LayoutToFrameEnd
+1619057 .. 1619474 | 417 | Other request
+1619092 .. 1620758 | 1666 | LongFrame
+1619092 .. 1619092 | 0 | ReportedScripts
+1635842 .. 1636501 | 659 | Other request
+1636677 .. 1638048 | 1371 | LongFrame
+1636677 .. 1636677 | 0 | ReportedScripts
+1638047 .. 1638048 | 1 | LayoutToFrameEnd
+1657004 .. 1657658 | 654 | Other request
+1686342 .. 1687404 | 1062 | Other request
+1687717 .. 1689717 | 2000 | LongFrame
+1687717 .. 1687717 | 0 | ReportedScripts
+1700556 .. 1701446 | 890 | Other request
+1701736 .. 1703724 | 1988 | LongFrame
+1701736 .. 1701736 | 0 | ReportedScripts
+1703724 .. 1703724 | 0 | LayoutToFrameEnd
+1703727 .. 1704653 | 926 | Other request
+1704936 .. 1706937 | 2001 | LongFrame
+1704936 .. 1704936 | 0 | ReportedScripts
+1704945 .. 1705734 | 789 | Other request
+1706937 .. 1706937 | 0 | LayoutToFrameEnd
+1706938 .. 1708744 | 1806 | LongFrame
+1706938 .. 1706938 | 0 | ReportedScripts
+2142857 .. 2143795 | 938 | Other request
+2144119 .. 2146427 | 2308 | LongFrame
+2144119 .. 2144119 | 0 | ReportedScripts
+2145618 .. 2146432 | 814 | Other request
+2147136 .. 2148047 | 911 | Other request
+2148294 .. 2150557 | 2263 | LongFrame
+2148294 .. 2148294 | 0 | ReportedScripts
+2149318 .. 2150362 | 1044 | LongTask
+2149318 .. 2150369 | 1051 | LongFrame
+2149318 .. 2149318 | 0 | ReportedScripts
+2150093 .. 2150093 | 0 | Ready
+2150093 .. 2150093 | 0 | FrameDetailReady
+2150093 .. 2150347 | 254 | Render
+2150347 .. 2150376 | 29 | Frame
+2150364 .. 2150370 | 6 | LayoutToFrameEnd
+2160425 .. 2161194 | 769 | Other request
+2161452 .. 2162200 | 748 | Other request
+2452774 .. 2453444 | 670 | Other request
+2457017 .. 2457141 | 124 | Render
+2457017 .. 2457141 | 124 | LongTask
+2457017 .. 2457154 | 137 | LongFrame
+2457017 .. 2457017 | 0 | ReportedScripts
+2457141 .. 2457166 | 25 | Frame
+2457151 .. 2457154 | 3 | LayoutToFrameEnd
+2462968 .. 2462971 | 3 | Save request
+2465453 .. 2465454 | 1 | Save request
+2465706 .. 2465706 | 0 | Save request

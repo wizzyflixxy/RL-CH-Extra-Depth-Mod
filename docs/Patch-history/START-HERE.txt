@@ -1,0 +1,63 @@
+RLCH Circuit Mod 04.6 TEST | Career Hub Beta.38 | 28 December 2026
+
+Experimental Windows source build for offline career fixtures
+--------------------------------------------------------------
+This ZIP contains the mod, C++ source and a local build script. No compiled DLL is included.
+The base board works independently of the companion. The moving parts need the companion.
+No OBS, Rocket Cast, browser display or desktop HUD. Leave rlcareermode.dll and app.asar alone.
+
+1. Back up your save. Close Rocket League, Career Hub and previous Circuit sessions.
+   Extract into a fresh folder. Copy your Originals and personal Logos folders into it.
+   Use your existing 04.5 career. No rating migration or world import is needed.
+2. Keep the existing BakkesMod career plugin, community bots and Node.js 24.
+   Confirm local stats are enabled. If already set up on port 49124, skip Setup-Scoreboard.cmd.
+   For a different enabled port, put that number in Scoreboard-Port.txt.
+3. Build-Arena.cmd requires Visual Studio 2022 Build Tools with Desktop development with C++,
+   MSVC x64 and Windows SDK, and a matching BakkesMod SDK with headers and pluginsdk.lib.
+   It looks under %APPDATA%\bakkesmod\bakkesmod\bakkesmodsdk.
+   Override BAKKESMOD_DIR (folder containing plugins) or BAKKESMOD_SDK (folder containing
+   include and lib) as environment variables for custom paths.
+4. Double-click Build-Arena.cmd with Rocket League closed. It builds CircuitArena.dll and
+   copies it to BakkesMod's plugins folder. An existing DLL of this name is backed up once.
+   A successful copy creates Arena.enabled. Check Native\Build.log for compiler errors.
+5. Start BakkesMod and Rocket League for offline play. Open F6 and enter
+   plugin load CircuitArena
+   Look for Circuit Arena 04.6 ready. Repeat after restarting Rocket League.
+   Leave the existing Career Hub plugin loaded. Use Start-Circuit.cmd to start the mod.
+6. Test an offline 3v3 career match or Custom Watch on a copy of your save.
+   Match the team names and score before playing. Try regulation, a goal, replay and overtime.
+   The HUD is aligned for the 1920 x 1080 layout shown in the reference at default HUD scale.
+   Other aspect ratios or HUD scales may offset it. Check for overlap with native spectator UI.
+
+Diagnostics
+Native-Board.txt reports the offscreen base texture replacement.
+Arena-Feed.txt reports fixture recognition and frame sending. It cannot confirm game rendering.
+The launcher starts a hidden Node stats reader per board when Arena.enabled exists.
+It sends drawing commands over loopback UDP 49146. No desktop window is created.
+Both sides must match team or roster names. Unknown bot aliases can leave the board compact.
+If the game was started from a previous launcher, close it fully and use Start-Circuit.cmd.
+On missing data the extra drawing expires. A failed texture capture keeps the default board.
+
+Optional art
+Place your own PNGs in BakkesMod's data\CircuitArena folder before loading the plugin.
+Use 16:9 photos named for players, e.g. ZEN.png. Drop spaces and punctuation except _ and -.
+Use SPONSOR1.png and SPONSOR2.png at approximately 4:1. Keep files under 4 MiB each,
+at most 64 total. This requires the SDK ImageWrapper header. Use opaque images.
+The fallback is player initials, name and stats, with Circuit and series text for sponsor slots.
+There are no live webcam feeds. Font, badges and camera treatments differ from the recording.
+
+Rollback
+Use F6 and plugin unload CircuitArena, then close both games. Remove Arena.enabled.
+Remove only CircuitArena.dll from BakkesMod's plugins directory and restore its .previous copy
+if you had one. You can reopen your previous mod folder and backed-up save.
+
+04.4 navigation
+Use Season > Tournaments. Filter by season and region. Type a name or date in Find event
+and press Enter for the first match, or pick a tournament from the filtered list.
+Choose the stage in the top row. A future stage shows its scheduled date and draw status.
+Results opens the final table. All stages restores the long bracket view.
+Use Ctrl+K outside text fields to find available tabs. Expand Watch a match for the queue.
+Open Scoreboard-Labels.pdf on your phone. Scoreboard-Labels.csv includes group and pool variants.
+The December 2026 LAN uses the 2027 Club Kick-Off seed list in Kickoff-Seeds.csv. The four qualifying slots follow your career results.
+Draw changes apply to future draws. To replay a drawn event under the new rules, use a separate save from before the draw. Check the overall # and region in match predictions.
+

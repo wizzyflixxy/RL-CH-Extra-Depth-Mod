@@ -1,0 +1,43 @@
+CIRCUIT BUILD 04.7 VERIFICATION
+Target: RL Career Hub 0.2.0-beta.38
+
+Old career: Real beta.38 engine resumed an existing 04.7-era career with
+1,741 clubs and 8,431 players. Its 922-club EU Open completed 1,890 fixtures,
+wrote a Circuit archive record, and survived serialization/reload.
+The standalone Open test advanced tournament dates directly. It does not
+measure full calendar advance or include ranked fixtures.
+
+New tests: scouting ranges, reputation, native Player Career offers after
+a 1-OVR Open run, organisation retention at rollover, rivalry history,
+transfer rumours and buyout completion, Arena rollover and recap cleanup.
+Galactus V2 assignment at 55 OVR was checked across all ten native bot
+assignments and all stored bot preferences, including absent preferences.
+The test also checks normal selection at 54 OVR and missing-pack fallback.
+
+UI: Chromium loaded Market and all nine Living World tabs. Verified the
+scouting action and checked the renderer for exceptions.
+
+Balance: actual beta.38 simulation, seeded, 100 games per scenario.
+                              Native expected   Circuit expected   Observed
+Equal OVR                               50.0%             50.0%        55%
+20 OVR advantage                        68.7%             68.2%        65%
+40 OVR advantage                        91.6%             90.9%        92%
+20 OVR disadvantage                     31.3%             31.8%        41%
+Lineup continuity at equal OVR          50.0%             57.0%        66%
+These are simulation samples. Live bot performance depends on installed packs.
+
+Database validation: 0 errors, 87 existing review flags.
+The legacy global43 and u64-pool assertions also fail in unmodified 04.8.
+They expect superseded rating limits and regional team counts.
+Windows Rocket League launch and live plugin rendering still need a Windows test.
+
+Player Career calendar: reproduced Redirect Monthly #1 blocking Advance with
+Custom Watch enabled. With the fix the event completed and Advance passed
+its matchday while the user club was outside the field. Day and next-event
+checks preserve the player’s matchday and explicitly queued watches.
+
+The beta.38 Advance command also returned an error while refreshing Player
+Career after the first fixtures appeared. Fixed the transfer calendar
+lookup and verified the command and durable saves from October 16 through
+October 19 with EX Team outside the Redirect field. Added coverage for
+older saves with first-round fixtures and no retained season calendar.

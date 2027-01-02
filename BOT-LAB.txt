@@ -1,0 +1,34 @@
+CIRCUIT 04.6.4 DevTest   /   WATCHED MATCH TEST
+
+1. Keep your normal career separate. Import Circuit-04.6.4-Bot-Lab.rlworld
+   in World Editor and select that world for a new Manager career.
+2. Manage an unrelated club such as Karmine Corp. Select Professional and
+   the V2 player bot system. Use Custom Watch to spectate both teams.
+3. Start with Team Vitality against Gentle Mates. Repeat with sides swapped.
+   Check Watched-Bots.json in the mod folder after setting up the match.
+   It records recent configuration requests in this session. It cannot
+   confirm what happened in Rocket League after launch.
+4. Try the two equal-rating matchups, then compare the four intermediate
+   teams to Gentle Mates. Use the same settings throughout. Record wins
+   and goal differences over repeated games on both sides.
+
+Lab clubs in Europe           OVR    Neutral target    Delay setting
+Gentle Mates                   99        84.382            35
+Ninjas in Pyjamas              99        84.382            35
+Geekay Esports                110        88.109            31
+All Gamers Global             125        93.191            25
+Ikkaku                        150       101.660            19
+Phoenix Esports               175       110.130            11
+Team Vitality                 200       118.600             0
+Man City Esports              200       118.600             0
+
+The lab assigns Galactus to the test trios to compare one bot family.
+These offline setup results assume a healthy Galactus V2 pack. Live form
+and fatigue can change the target. Delay settings round to discrete steps.
+The target is a bot calibration value, not a win probability or player OVR.
+At 200 effective OVR the maximum Galactus setting adds no delay or hesitation.
+
+In regular careers V2 and V3 can promote a player above 99 to a stronger
+available bot if their own bot cannot reach the target. V3 can rotate
+compatible bots. Missing packs limit the ceiling. Classic uses its own bots.
+No bot models are bundled. The old OVR-200.txt results cover simulation only.

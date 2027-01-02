@@ -1,0 +1,61 @@
+RL:CH CIRCUIT MOD 04.6 DevTest L7 • beta.38 • 31 December 2026
+
+Five-season reference
+Geekay Esports, Kickoff 2027 Full. A seeded beta.38 Node engine run began
+on 1 October 2026 with 1,741 teams and 8,431 players. No changes were made to
+personal saves. The test read a fresh simulation checkpoint and ran through
+five seasons, including team matches, ranked and transfers. It ran alongside
+other tests. The clock includes test checkpoint writes. It excludes Electron,
+the native autosave cycle and live Rocket League matches.
+
+Season 5 stopped on 22 September 2031 after 734 batches. Elapsed time was
+21 min 51.65 s. All 210 event editions finished with a recorded champion.
+The later free agent queue and rating precision changes were tested separately.
+
+The tournament CSV lists simulated results. A champion ID of zero is valid.
+The 42 events per cycle cover Kick-Off Opens, Kick-Off, League Opens,
+Regional Leagues, Finals, 20 monthlies, EWC qualification and EWC.
+The reference run began on the entering L6 engine before the L7 edits.
+It confirms schedule continuity. It is not a five-season time for the final
+Windows ZIP. A separate one-season run during development verified all
+42 champions belonged to their events. Tests below cover the later edits.
+
+Performance and compatibility
+Two 24-day trials per build (engine plus JSON serialization, no disk writes)
+ran under varying shared CPU load. L6 took 19.84 and 27.79 s. L7 took 29.52
+and 20.36 s. No consistent wall-clock improvement was demonstrated.
+L7 included the 978 free agents that lacked regions and were omitted in L6.
+All 978 had ratings for 1v1, 2v2 and 3v3 on the first day. They have a
+separate background queue without changing official region assignments.
+This increases work and can change future simulation results.
+Two trims to overhead are fewer scans during Swiss planning and calendar
+date ranges reused between redraws. Long simulation batches can take about
+three seconds, plus time to finish a heavy day and save. Stop waits for the
+current batch. Queued and unfinished fixtures still take priority.
+
+A real simulated Season 2 state on 30 April 2028 went from 56,477,415 bytes
+with one-space indentation to 27,535,697 compact. Both decoded to identical
+state data. Compact writing targets matching full-world synchronous save
+calls. Other game writes can retain the original indentation. Native file
+rotation and snapshots are unchanged.
+A truncated primary and incomplete temporary file were tested with a
+verified backup. The separate recovered file matched the backup. Two L7
+replays to 4 May produced byte-identical states. Existing saves without
+any usable backup cannot be reconstructed by this tool.
+
+Visual checks
+Chromium decoded all 80 packed replacements, rendered saved EU Open
+bracket and Team Run crests at opening and closing positions, and tested
+a 922-club bracket with search, zoom, drag and match queuing.
+Missing original assets still require a usable local cache or custom logo.
+The embedded beta.38 scorebug module and simulated fixture copies were
+tested for manager mismatch and side order. Launching the Windows app,
+personal caches, BakkesMod telemetry and a real OS crash remain untested.
+
+Testing notes
+59 targeted tests passed. The wider historical suite was still running when this report was prepared.
+Two outdated checks now expect the expanded EU editor list and title-case
+bracket labels. A legacy board test now supplies an explicit dismissal and
+controlled Swiss finishes to test the warning and target cutoffs without
+assuming fixed results from a random seed. The test passed. A separate
+precision regression test passed after the club chemistry fix.

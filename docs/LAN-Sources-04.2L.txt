@@ -1,0 +1,86 @@
+2025-26 FORM UPDATE  /  Kick-Off 2027
+Existing careers: Season > Tournaments > Apply two-year ratings.
+Back up first. Previously patched saves get the OVR difference once, retaining
+progress within the 40-99 range. Unpatched saves get the new absolute ratings.
+New Kickoff careers use the new values automatically. See LAN-Ratings.csv.
+
+2025 and 2026 results through 26 December 2026
+Each grade is an editorial assessment, not an official statistic. We considered
+3v3 Majors, Worlds, EWC, repeat appearances, regional results and selected MVP
+awards. Recent international performances carry more weight. A team finish alone
+does not measure individual impact. Limited evidence means fewer than two
+appearances identified in the eight historical events. Regional samples are
+illustrative and incomplete. Blank cells mean no verified result in this review,
+never a last-place result. Boston combines 9th through 16th because its source
+duplicates one placement band. Player histories follow players across teams.
+
+New OVR = round(0.8 x history grade + 0.2 x previous Kick-Off patch OVR).
+Vatira anchors 99 and Pioneers retain their 80.0 average by design.
+The floor applies to starting team averages. Reserves are unchanged.
+History grades are judgement calls, especially for emerging players.
+Individual game statistics are not available for every historical series.
+
+Birmingham 25 https://www.esportsearnings.com/tournaments/72065-rlcs-2025-birmingham-major
+Raleigh 25 https://www.esportsearnings.com/tournaments/72568-rlcs-2025-raleigh-major
+EWC 25 https://www.esportsearnings.com/tournaments/73149-esports-world-cup-2025-rl
+Worlds 25 https://www.esportsearnings.com/tournaments/73245-rlcs-2025-world-championship
+Boston 26 https://www.esportsearnings.com/tournaments/73824-rlcs-2026-boston-major
+Paris 26 https://www.esportsearnings.com/tournaments/74198-rlcs-2026-paris-major
+EWC 26 https://www.esportsearnings.com/tournaments/74510-esports-world-cup-2026-rocket-league
+Worlds 26 https://www.esportsearnings.com/tournaments/74771-rlcs-2026-world-championship
+Worlds awards https://insider-gaming.com/team-falcons-win-rocket-league-world-championshiop-2026/
+
+Previous patch method for the Kick-Off component only
+Kick-Off 2027 / Rating notes
+
+Community estimates. Three LAN starters per team. Bench ratings are unchanged.
+Individual performance (80%) uses BLAST series ratings weighted by games, scaled from 70 to 99 over this field. Placement (20%) uses 99 / 97 / 95 / 93 / 91 / 89 / 86 / 82 / 76 for the nine placement bands, highest to lowest. Rounded to whole ratings.
+
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027
+
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/588a228d/m8-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/959c6325/gen-g-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/a679af11/vitality-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/52b6b26f/falcons-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/501c3475/furia-vitality
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/f5ecbf68/gen-g-m8
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/f5cdb025/vitality-nip
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/aaa76643/twistedminds-heretics
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6505fc7f/falcons-gen-g
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/f1f4f986/furia-m8
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/8938b198/vitality-shopify
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/5c36fc34/nip-fut
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6455a65e/twistedminds-vision
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/5ffb385e/nrg-heretics
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/224b52ab/shopify-geekay
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/13bd4ead/agg-fut
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6ecbc5ff/heretics-m80
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/a82eee1f/pcs-vision
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/82fb6da1/fut-mancity
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/75c49fc5/shopify-wlv
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/8ff115c2/vision-wildcard
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/f59a5c14/agg-faze
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6d416096/spacestation-heretics
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/2a94557d/kc-pcs
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/dd9c779d/pioneers-m80
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/0ddf0bcf/pwr-geekay
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/38bdc328/gen-g-vitality
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/e9be9fbe/nrg-furia
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/96290a3e/m8-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/7a16eb8b/falcons-nip
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/dabd8bb6/nip-spacestation
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/78e85b04/shopify-twistedminds
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/7b1ba8dd/vitality-kc
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6c787e0d/fut-nrg
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/0bb03a23/m8-pwr
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/8c699f3e/gen-g-vision
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/1bee9413/falcons-pioneers
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/428483eb/agg-furia
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/641f0324/twistedminds-m80
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6f931aa3/spacestation-geekay
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/b44f483c/mancity-kc
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/6bfcd369/nrg-pcs
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/4086eb57/furia-wildcard
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/ce0727a9/pwr-heretics
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/f707cc45/wlv-pioneers
+https://rocketleague.blast.tv/tournaments/rlcs-club-championship-kick-off-2027/series/b3182c07/faze-vision
